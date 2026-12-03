@@ -1,0 +1,33 @@
+{
+ "duration": 566.44,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_bank",
+   "start": 78.0
+  },
+  {
+   "key": "ch2_heist",
+   "start": 137.028
+  },
+  {
+   "key": "ch3_line",
+   "start": 216.944
+  },
+  {
+   "key": "ch4_courts",
+   "start": 332.386
+  },
+  {
+   "key": "ch5_today",
+   "start": 380.146
+  },
+  {
+   "key": "ch6_you",
+   "start": 447.672
+  }
+ ]
+}

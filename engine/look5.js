@@ -352,5 +352,88 @@ function disclaimer(ui, text = 'General information, not financial advice') {
   const e = el('div', { class: 'abs' }, ui, text); e.style.cssText += `left:56px;top:1012px;font:700 26px/1 'Barlow';color:rgba(255,255,255,.85);background:rgba(10,8,30,.45);padding:9px 16px;border-radius:10px;white-space:nowrap;`; return e;
 }
 
-C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer };
+// ---------------- added 3 Dec 2026 (main14 VBS): real logo cards and props for banking stories ----------------
+/** real company logo on a clean card (identify only, never as a sponsor): the file is shown whole with its own margin (object-fit
+ *  contain), never recoloured or cropped; the card slides in from `from` ('left'|'right'|'up') and floats; an optional caption line
+ *  under the card (e.g. 'IN LIQUIDATION SINCE NOV 2018'). Keep w under ~45% of the frame. */
+function logo(ui, src, { x = 960, y = 540, w = 560, h = 300, bg = '#ffffff', caption = '', capCol = '#ffffff', from = 'up', rot = -1.2 } = {}) {
+  const box = el('div', { class: 'abs' }, ui); box.style.cssText += `left:${x}px;top:${y}px;width:${w}px;height:${h}px;border-radius:30px;background:${bg};box-shadow:0 28px 70px rgba(0,0,0,.45), 0 0 0 8px rgba(255,255,255,.14);transform-origin:50% 50%;`;
+  const im = el('div', { class: 'abs' }, box); im.style.cssText += `left:${w * .07}px;top:${h * .09}px;width:${w * .86}px;height:${h * .82}px;background:url('${src}') center/contain no-repeat;`;
+  let cap = null; if (caption) { cap = el('div', { class: 'abs' }, box, caption); cap.style.cssText += `left:0;top:${h + 22}px;width:${w}px;text-align:center;font:800 34px/1 ${FONT};letter-spacing:.06em;color:${capCol};text-shadow:0 4px 18px rgba(0,0,0,.5);white-space:nowrap;`; }
+  const dx = from === 'left' ? -700 : from === 'right' ? 700 : 0, dy = from === 'up' ? 120 : 0;
+  box.set = (lt, a, { out = 1e9 } = {}) => { const k = clamp((lt - a) / .55); const kk = E.outB(k); const oq = 1 - clamp((lt - out) / .3); box.style.opacity = Math.min(k * 2.5, oq);
+    box.style.transform = `translate(-50%,-50%) translate(${((1 - kk) * dx).toFixed(1)}px,${((1 - kk) * dy + Math.sin(lt * 1.4) * 5).toFixed(1)}px) rotate(${(rot + Math.sin(lt * .8) * .6).toFixed(2)}deg) scale(${(.88 + .12 * kk).toFixed(4)})`; };
+  box.style.opacity = 0; return box;
+}
+/** generic bank front (columns, steps, a blank sign panel; never a real brand drawn) */
+function bankFront(L, { x = 960, y = 900, s = 1, w = 620, h = 440, col = '#e9e4ff', roof = '#3a4fd0', door = '#2a1f5a', lights = true } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); longShadow(g, defs, -w / 2, -h, w, h, { len: 220, a: .22 });
+  sv('rect', { x: -w / 2 - 30, y: -36, width: w + 60, height: 36, rx: 8, fill: fill(defs, dk(col, .12)) }, g); sv('rect', { x: -w / 2 - 14, y: -64, width: w + 28, height: 30, rx: 8, fill: fill(defs, dk(col, .05)) }, g);
+  sv('rect', { x: -w / 2, y: -h, width: w, height: h - 64, rx: 10, fill: fill(defs, col) }, g);
+  sv('path', { d: `M${-w / 2 - 44},${-h + 6} L0,${-h - 150} L${w / 2 + 44},${-h + 6}Z`, fill: fill(defs, roof) }, g);
+  sv('rect', { x: -w * .3, y: -h + 22, width: w * .6, height: 64, rx: 12, fill: dk(col, .35) }, g);
+  for (let i = 0; i < 4; i++) { const cx = -w * .36 + i * w * .24; sv('rect', { x: cx - 20, y: -h + 100, width: 40, height: h - 170, rx: 14, fill: fill(defs, lit(col, .1)) }, g); }
+  const dr = sv('rect', { x: -60, y: -230, width: 120, height: 166, rx: 60, fill: fill(defs, door) }, g);
+  const glow = sv('circle', { cx: 0, cy: -160, r: 120, fill: orbFill(defs, '#ffd84a', .35) }, g);
+  g.tick = t => glow.setAttribute('opacity', lights ? (.6 + .4 * Math.sin(t * 1.3)).toFixed(3) : 0); g.door = dr; g.glow = glow; return g;
+}
+/** round vault door (dial spins) */
+function vault(L, { x = 960, y = 540, s = 1, r = 260, col = '#9aa6c8' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); sv('circle', { cx: 18, cy: 26, r: r + 30, fill: '#000', opacity: .28 }, g);
+  sv('circle', { cx: 0, cy: 0, r: r + 30, fill: fill(defs, dk(col, .25)) }, g); sv('circle', { cx: 0, cy: 0, r, fill: ballFill(defs, col) }, g);
+  for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; sv('circle', { cx: Math.cos(a) * r * .86, cy: Math.sin(a) * r * .86, r: r * .06, fill: lit(col, .3) }, g); }
+  const dial = sv('g', {}, g); sv('circle', { cx: 0, cy: 0, r: r * .38, fill: fill(defs, dk(col, .1)) }, dial);
+  for (let i = 0; i < 3; i++) sv('rect', { x: -r * .05, y: -r * .62, width: r * .1, height: r * 1.24, rx: r * .05, fill: lit(col, .15), transform: `rotate(${i * 60})` }, dial);
+  sv('circle', { cx: 0, cy: 0, r: r * .12, fill: dk(col, .4) }, dial);
+  g.tick = (t, spin = 0) => dial.setAttribute('transform', `rotate(${(spin + Math.sin(t * .7) * 6).toFixed(2)})`); g.dial = dial; return g;
+}
+/** deposit-cover shield with a label (e.g. 'R100 000') */
+function shield(L, { x = 960, y = 540, s = 1, col = '#3fe6c8', label = '', fs = 92, tc = '#06303a' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); sv('circle', { cx: 0, cy: 0, r: 330, fill: orbFill(defs, col, .35) }, g);
+  const p = 'M0,-230 Q120,-170 200,-180 Q210,60 0,240 Q-210,60 -200,-180 Q-120,-170 0,-230Z';
+  sv('path', { d: p, fill: dk(col, .35), transform: 'translate(14,20)' }, g); sv('path', { d: p, fill: fill(defs, col) }, g);
+  sv('path', { d: 'M0,-190 Q100,-140 165,-148 Q172,40 0,196', fill: 'none', stroke: lit(col, .45), 'stroke-width': 10, opacity: .6, 'stroke-linecap': 'round' }, g);
+  if (label) g.label = txt(g, label, { x: 0, y: fs * .35, 'font-size': fs, fill: tc }); return g;
+}
+/** an empty chair with a nameplate (how we show a real person: never drawn) */
+function chair(L, { x = 960, y = 900, s = 1, col = '#5a3ad0', name = '' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, 220, 30, .35);
+  sv('rect', { x: -130, y: -560, width: 260, height: 330, rx: 50, fill: fill(defs, col) }, g); sv('rect', { x: -150, y: -250, width: 300, height: 70, rx: 30, fill: fill(defs, lit(col, .1)) }, g);
+  [-110, 110].forEach(dx => sv('rect', { x: dx - 14, y: -190, width: 28, height: 190, rx: 12, fill: dk(col, .35) }, g));
+  if (name) { const pl = sv('g', { transform: 'translate(0,-40)' }, g); sv('rect', { x: -230, y: -46, width: 460, height: 92, rx: 16, fill: fill(defs, '#f7be33') }, pl); txt(pl, name, { x: 0, y: 18, 'font-size': 50, fill: '#2a1a05' }); g.plate = pl; }
+  return g;
+}
+/** judge's gavel; g.hit(lt, a) swings it down at a */
+function gavel(L, { x = 960, y = 600, s = 1 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const base = sv('rect', { x: -150, y: 40, width: 300, height: 56, rx: 20, fill: fill(defs, '#8a5a34') }, g);
+  const arm = sv('g', {}, g); sv('rect', { x: -10, y: -220, width: 30, height: 230, rx: 14, fill: fill(defs, '#c98a4a'), transform: 'rotate(60 0 0)' }, arm);
+  sv('rect', { x: -110, y: -60, width: 150, height: 90, rx: 30, fill: fill(defs, '#a86a34'), transform: 'rotate(-30)' }, arm);
+  g.hit = (lt, a) => { const q = lt < a ? -25 * clamp((lt - a + .5) / .5) : -25 * (1 - clamp((lt - a) / .12)) + Math.sin((lt - a) * 14) * 4 * Math.exp(-(lt - a) * 4); arm.setAttribute('transform', `rotate(${q.toFixed(2)} 0 60)`); };
+  return g;
+}
+/** a spreadsheet card: grid of cells; cells can flicker (being edited) */
+function sheet(L, { x = 960, y = 540, s = 1, cols = 6, rows = 8, cw = 120, ch = 46, col = '#2fb36a' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const W2 = cols * cw, H2 = rows * ch + 60;
+  sv('rect', { x: -W2 / 2 + 16, y: -H2 / 2 + 22, width: W2, height: H2, rx: 18, fill: '#000', opacity: .3 }, g);
+  sv('rect', { x: -W2 / 2, y: -H2 / 2, width: W2, height: H2, rx: 18, fill: '#f6fbf7' }, g); sv('rect', { x: -W2 / 2, y: -H2 / 2, width: W2, height: 60, rx: 18, fill: col }, g); sv('rect', { x: -W2 / 2, y: -H2 / 2 + 40, width: W2, height: 20, fill: col }, g);
+  const cells = []; for (let r2 = 0; r2 < rows; r2++) for (let c = 0; c < cols; c++) { const e = sv('rect', { x: -W2 / 2 + c * cw + 6, y: -H2 / 2 + 66 + r2 * ch, width: cw - 12, height: ch - 10, rx: 6, fill: c === 0 ? '#dcefe2' : '#e9f2ec' }, g); cells.push(e); }
+  g.cells = cells; g.tick = (t, hot = .0) => cells.forEach((e, i) => { const on = hot > 0 && Math.sin(t * 3 + i * 1.7) > 1 - hot * 2; e.setAttribute('fill', on ? '#ffd84a' : (i % cols === 0 ? '#dcefe2' : '#e9f2ec')); }); return g;
+}
+/** a frost/ice sheet over a prop: 'frozen' account */
+function ice(L, { x = 960, y = 540, w = 500, h = 600, s = 1 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); sv('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx: 40, fill: grad(defs, [[0, '#dff6ff', .85], [1, '#8fd8ff', .55]]) }, g);
+  for (let i = 0; i < 6; i++) sv('path', { d: `M${-w / 2 + 40 + i * 70},${-h / 2 + 30} l40,90 l-30,60 l50,110`, stroke: '#ffffff', 'stroke-width': 5, fill: 'none', opacity: .7, 'stroke-linecap': 'round' }, g);
+  return g;
+}
+/** a rope barrier line with posts: 'the R100 000 line' */
+function rope(L, { x1 = 200, x2 = 1720, y = 760, col = '#f7be33', posts = 5 } = {}) {
+  const defs = L.defs; const g = sv('g', {}, L.svg); const ps = [];
+  for (let i = 0; i < posts; i++) { const x = lerp(x1, x2, i / (posts - 1)); const p = grp(L, x, y, 1); sv('rect', { x: -14, y: -150, width: 28, height: 150, rx: 12, fill: fill(defs, '#d8dcf0') }, p); sv('circle', { cx: 0, cy: -156, r: 22, fill: ballFill(defs, col) }, p); ps.push(p); }
+  const ropes = []; for (let i = 0; i < posts - 1; i++) ropes.push(sv('path', { fill: 'none', stroke: '#ff3d5a', 'stroke-width': 14, 'stroke-linecap': 'round' }, L.svg));
+  g.tick = (t, k = 1) => ropes.forEach((r2, i) => { const xa = lerp(x1, x2, i / (posts - 1)), xb = lerp(x1, x2, (i + 1) / (posts - 1)); const xm = lerp(xa, xb, clamp(k * (posts - 1) - i)); const sag = 40 + Math.sin(t * 2 + i) * 6; r2.setAttribute('d', `M${xa},${y - 140} Q${(xa + xm) / 2},${y - 140 + sag} ${xm},${y - 140}`); });
+  g.posts = ps; return g;
+}
+
+C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer,
+  logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope };
 })();

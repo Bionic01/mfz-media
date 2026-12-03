@@ -29,7 +29,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 7. **HOW-TO: How the petrol price is set each month, and how to spend less on fuel (SA).** Suggested slot: **Wed 2 Dec** (the December pump-price change; mid-month data pointed to petrol about R1.80/l down and diesel up, EWN 10 Nov: predictions only). Explain the parts of the price (basic fuel price, fuel levy, RAF levy, margins) as a lesson, then what a 50-litre tank costs; use the official DMPR figures only if they are out, otherwise keep it evergreen. Assets: Rodney's pump-counter clip.
 8. MADE (main12, Wed 2 Dec, scheduled) ~~**STORY: Stokvels: how ordinary people move billions.** Suggested slot: **Fri 4 Dec** (December payouts). Lesson: how to protect your stokvel money (a written constitution, a group bank account with two signatories; NASASA).~~
 9. MADE (main13, Fri 4 Dec, scheduled) ~~**HOW-TO: Festive season on a budget: how not to start January broke.** Suggested slot: **Mon 7 Dec**. This also seeds the January-reset topic.~~
-10. **STORY: VBS Mutual Bank: how a bank for ordinary people was looted.** Suggested slot: **Wed 9 Dec**. Lesson: what deposit insurance (CODI) covers today and how to check your bank.
+10. MADE (main14, Mon 7 Dec, scheduled) ~~**STORY: VBS Mutual Bank: how a bank for ordinary people was looted.** Suggested slot: **Wed 9 Dec**. Lesson: what deposit insurance (CODI) covers today and how to check your bank.~~
 11. **HOW-TO: Your credit score in South Africa: how to check it free and how to improve it.** Moved up 15 Nov ("check credit score free" is an in-demand search; debt stress before December: TransUnion Q2 2026, 39% expect to miss a payment). Suggested slot: **Fri 11 Dec**.
 12. **STORY: How Pep and Mr Price sell so cheap.** Suggested slot: **Mon 14 Dec** (festive shopping). (Pep's owner Pepkor plans a bank launch in 2027: News24 31 Mar 2026; verify.) Lesson: how to tell cheap from good value.
 13. **HOW-TO: Savings account vs money market vs fixed deposit: where your cash earns most (SA).** Suggested slot: **Wed 16 Dec** (bonus season). Use the rates on the day (after the 19 Nov decision) and say what deposit insurance (CODI) covers (R100,000 per person per bank; verify on the SARB site). Worked example: R10,000 for a year in each.
@@ -59,7 +59,13 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 
 ## Published long videos (don't repeat)
 - TFSA complete guide (main01), two-pot retirement system (main02), emergency fund from zero (main03, 11 Nov 2026), Capitec story + bank fees (main04, 13 Nov 2026), Black Friday and store cards (main05, 16 Nov 2026), the repo rate explained (main06, 18 Nov 2026), Steinhoff story (main07, 20 Nov 2026)
-- Made and scheduled: debt review vs consolidation (main08, 23 Nov), Shoprite story (main09, 25 Nov), bonus/13th cheque tax (main10, 27 Nov), Eskom story (main11, 30 Nov), stokvels (main12, 2 Dec), festive budget (main13, 4 Dec)
+- Made and scheduled: debt review vs consolidation (main08, 23 Nov), Shoprite story (main09, 25 Nov), bonus/13th cheque tax (main10, 27 Nov), Eskom story (main11, 30 Nov), stokvels (main12, 2 Dec), festive budget (main13, 4 Dec), VBS Mutual Bank story + CODI R100,000 rule (main14, 7 Dec)
+
+## Shorts from main14 (VBS, live 7 Dec 16:00)
+- Built: R250,000 in a failed bank: R138,400 back, R111,600 still missing (frame 1: R100 000 LINE / R111 600 GONE).
+- Built: your stokvel has R180,000 in one account? Only R100,000 is covered (CODI FAQ).
+- Built: is your bank covered? 35 banks, look for the CODI sign (resbank.co.za/codi).
+- Re-cut only if the line stands alone: 'If your bank failed tomorrow, the most you're sure to get back is R100,000' (0:00-0:12).
 
 ## Shorts from main07 (Steinhoff, live 20 Nov 16:00)
 - R100,000 in one share became R21,900 in two days; split over 20 companies it stays about R96,100 (calc in main07 facts.md).

@@ -1,0 +1,740 @@
+1
+00:00:00,400 --> 00:00:06,240
+If your bank failed tomorrow, the most
+you're sure to get back is R100,000.
+
+2
+00:00:06,400 --> 00:00:12,080
+Not a rand more. One South African bank
+shows exactly what that line means.
+
+3
+00:00:12,160 --> 00:00:15,840
+March 2018. Thohoyandou, in Limpopo.
+
+4
+00:00:15,960 --> 00:00:18,960
+Meet Gogo Masindi.
+She's a retired teacher,
+
+5
+00:00:19,000 --> 00:00:23,680
+and she has R250,000
+saved at VBS Mutual Bank.
+
+6
+00:00:23,720 --> 00:00:25,680
+It's her whole retirement.
+
+7
+00:00:25,760 --> 00:00:30,560
+On Sunday, the eleventh of March, the
+Reserve Bank takes control of her bank.
+
+8
+00:00:30,640 --> 00:00:32,560
+Her account is frozen.
+
+9
+00:00:32,640 --> 00:00:36,240
+Four months later, she gets R100,000 back.
+
+10
+00:00:36,280 --> 00:00:38,640
+And the other R150,000?
+
+11
+00:00:38,720 --> 00:00:43,920
+More than eight years later,
+she has got back R38,400 of it.
+
+12
+00:00:44,160 --> 00:00:45,280
+Remember that number.
+
+13
+00:00:45,440 --> 00:00:46,640
+We'll come back to it.
+
+14
+00:00:46,960 --> 00:00:50,560
+So how was a bank built for
+ordinary people emptied?
+
+15
+00:00:50,640 --> 00:00:52,000
+Where did the money go?
+
+16
+00:00:52,080 --> 00:00:55,360
+And why did one number, R100,000,
+
+17
+00:00:55,480 --> 00:00:58,320
+decide who lost nothing
+and who lost a lot?
+
+18
+00:00:58,800 --> 00:01:04,080
+Here's the answer up front: your bank
+savings are protected up to R100,000,
+
+19
+00:01:04,160 --> 00:01:05,600
+per person, per bank.
+
+20
+00:01:05,920 --> 00:01:08,080
+Above that line, you wait in a queue.
+
+21
+00:01:08,480 --> 00:01:12,240
+By the end of this video, you'll know
+how to check your bank in two minutes,
+
+22
+00:01:12,320 --> 00:01:15,840
+and how to keep every rand of
+your savings inside that line.
+
+23
+00:01:16,320 --> 00:01:17,520
+Let's start from zero.
+
+24
+00:01:18,000 --> 00:01:22,320
+VBS started in 1982 as the
+Venda Building Society,
+
+25
+00:01:22,400 --> 00:01:25,040
+and became a mutual bank ten years later.
+
+26
+00:01:25,120 --> 00:01:28,240
+Most of its branches and
+its clients were in Limpopo.
+
+27
+00:01:28,320 --> 00:01:31,920
+By 2016, it had about
+thirty thousand depositors.
+
+28
+00:01:32,053 --> 00:01:34,080
+Pensioners. Burial societies.
+
+29
+00:01:34,160 --> 00:01:37,120
+Stokvels. Teachers like Gogo Masindi.
+
+30
+00:01:37,200 --> 00:01:41,040
+They banked there because it was close,
+and because it felt like theirs.
+
+31
+00:01:41,240 --> 00:01:43,680
+Then much bigger money started arriving.
+
+32
+00:01:43,813 --> 00:01:47,960
+Municipalities, the councils that pay
+for a town's water and electricity,
+
+33
+00:01:48,000 --> 00:01:50,160
+moved their money into VBS.
+
+34
+00:01:50,240 --> 00:01:53,520
+Fifteen of them, in Limpopo,
+North West and Gauteng,
+
+35
+00:01:53,600 --> 00:01:56,880
+deposited about R1.6 billion.
+
+36
+00:01:57,000 --> 00:01:59,360
+That money should never have been there.
+
+37
+00:01:59,400 --> 00:02:03,280
+The Public Protector later found these
+deposits went against the law that governs
+
+38
+00:02:03,360 --> 00:02:07,920
+municipal money, and that National Treasury
+had told municipalities not to make
+
+39
+00:02:08,000 --> 00:02:11,920
+them. So why would a town put
+its water money in a small bank?
+
+40
+00:02:12,320 --> 00:02:16,080
+Hold that question. The answer
+is the heart of this story.
+
+41
+00:02:17,028 --> 00:02:18,868
+In October 2018,
+
+42
+00:02:18,908 --> 00:02:23,188
+the Reserve Bank published a forensic
+report by Advocate Terry Motau.
+
+43
+00:02:23,268 --> 00:02:26,068
+Its title: The Great Bank Heist.
+
+44
+00:02:26,148 --> 00:02:30,468
+It found that R1.89
+billion was, in its words,
+
+45
+00:02:30,495 --> 00:02:35,348
+"gratuitously received" from VBS by
+fifty-three people and companies,
+
+46
+00:02:35,508 --> 00:02:38,948
+between March 2015 and June 2018.
+
+47
+00:02:39,028 --> 00:02:43,428
+Later estimates put the total
+lost at about R2.3 billion.
+
+48
+00:02:43,508 --> 00:02:45,908
+Here's how it worked, in simple terms.
+
+49
+00:02:45,948 --> 00:02:48,308
+Savers and towns put money in.
+
+50
+00:02:48,388 --> 00:02:50,601
+Insiders and their friends took it out,
+
+51
+00:02:50,655 --> 00:02:55,028
+as loans that were never properly
+approved, and as payments for nothing.
+
+52
+00:02:55,108 --> 00:02:58,428
+A large part of the loan book
+wasn't even in the bank's system.
+
+53
+00:02:58,468 --> 00:03:01,855
+It sat in an Excel spreadsheet,
+which, the report said,
+
+54
+00:03:01,881 --> 00:03:04,068
+"could be manipulated with ease".
+
+55
+00:03:04,148 --> 00:03:08,548
+And the towns? The bank's treasurer told
+the investigators that every municipal
+
+56
+00:03:08,868 --> 00:03:11,228
+deposit came with a
+so-called "commission",
+
+57
+00:03:11,268 --> 00:03:15,548
+in some cases 2% of the money
+deposited, paid to middlemen.
+
+58
+00:03:15,588 --> 00:03:18,495
+Some of it, he said,
+reached municipal officials.
+
+59
+00:03:18,521 --> 00:03:23,508
+The report said VBS and an investment
+company tied to it were run as "a single
+
+60
+00:03:23,588 --> 00:03:25,241
+criminal enterprise".
+
+61
+00:03:25,295 --> 00:03:28,895
+By March 2018, the bank
+couldn't pay what it owed.
+
+62
+00:03:28,921 --> 00:03:32,108
+On the eleventh of March,
+it was placed under curatorship.
+
+63
+00:03:32,148 --> 00:03:34,281
+Every account was frozen.
+
+64
+00:03:34,575 --> 00:03:35,988
+Including Gogo Masindi's.
+
+65
+00:03:36,944 --> 00:03:39,424
+Now here's the part that
+matters for your money.
+
+66
+00:03:39,664 --> 00:03:43,744
+In 2018, South Africa had
+no deposit insurance at all.
+
+67
+00:03:44,144 --> 00:03:48,224
+When a bank failed, government
+decided case by case who got paid,
+
+68
+00:03:48,264 --> 00:03:50,224
+and taxpayers carried the cost.
+
+69
+00:03:50,464 --> 00:03:54,464
+At first, the Reserve Bank
+guaranteed R50,000 per person.
+
+70
+00:03:54,864 --> 00:03:59,744
+In July, with Treasury's guarantee,
+it raised that to R100,000.
+
+71
+00:03:59,984 --> 00:04:04,224
+From the thirteenth of July 2018,
+four months after the freeze,
+
+72
+00:04:04,304 --> 00:04:09,664
+17,894 savers could collect their
+money at another bank's branches.
+
+73
+00:04:09,984 --> 00:04:15,744
+About R261 million.
+Over 97% of VBS's ordinary
+
+74
+00:04:15,824 --> 00:04:17,664
+savers got everything back.
+
+75
+00:04:17,904 --> 00:04:23,744
+But not everyone. 171 people
+had more than R100,000 at VBS.
+
+76
+00:04:24,144 --> 00:04:27,424
+So did 240 burial societies and stokvels.
+
+77
+00:04:27,744 --> 00:04:29,344
+Gogo Masindi is one of them.
+
+78
+00:04:29,744 --> 00:04:34,184
+In November 2018, a court put
+VBS into final liquidation.
+
+79
+00:04:34,384 --> 00:04:38,944
+Her extra R150,000 became
+a claim, in a queue,
+
+80
+00:04:39,024 --> 00:04:41,424
+waiting for whatever the
+liquidator could recover.
+
+81
+00:04:41,824 --> 00:04:45,824
+The first payout, in 2022,
+was 7 cents in the rand.
+
+82
+00:04:46,144 --> 00:04:51,184
+The second, at the start of 2025,
+was 20 cents in the rand on what was left.
+
+83
+00:04:51,504 --> 00:04:54,864
+Together, about 25.6% so far.
+
+84
+00:04:55,264 --> 00:04:56,464
+So let's do her numbers.
+
+85
+00:04:56,784 --> 00:05:01,664
+R250,000 in. R100,000
+back from the guarantee.
+
+86
+00:05:01,784 --> 00:05:05,424
+25.6% of R150,000 is
+
+87
+00:05:05,504 --> 00:05:11,504
+R38,400. That's R138,400 back.
+
+88
+00:05:11,584 --> 00:05:15,184
+R111,600 still missing.
+
+89
+00:05:15,224 --> 00:05:16,864
+And the towns lost too.
+
+90
+00:05:16,944 --> 00:05:21,264
+Fourteen municipalities
+wrote off about R1.6 billion.
+
+91
+00:05:21,304 --> 00:05:23,824
+In Vhembe, the auditor-general reported,
+
+92
+00:05:23,904 --> 00:05:27,424
+money meant for fixing water
+pipes and boreholes was gone.
+
+93
+00:05:27,464 --> 00:05:31,424
+In Fetakgomo Tubatse, villages
+weren't electrified as planned.
+
+94
+00:05:32,386 --> 00:05:34,306
+So where does it stand today?
+
+95
+00:05:34,786 --> 00:05:38,866
+In July 2024, the former
+chairman, Tshifhiwa Matodzi,
+
+96
+00:05:38,906 --> 00:05:43,186
+pleaded guilty to thirty-three
+counts, including fraud, theft,
+
+97
+00:05:43,266 --> 00:05:44,946
+corruption and racketeering.
+
+98
+00:05:45,426 --> 00:05:47,906
+He is serving an effective fifteen years.
+
+99
+00:05:48,386 --> 00:05:52,946
+The former finance chief also pleaded
+guilty, and is already out on parole.
+
+100
+00:05:53,266 --> 00:05:57,266
+Thirteen others, among them former
+bank executives and politicians,
+
+101
+00:05:57,346 --> 00:06:00,466
+still face charges. They
+have not been convicted,
+
+102
+00:06:00,546 --> 00:06:02,466
+and their trial keeps being delayed.
+
+103
+00:06:03,026 --> 00:06:04,866
+In October 2026,
+
+104
+00:06:04,906 --> 00:06:09,266
+the Supreme Court of Appeal turned down
+the prosecutors' latest appeal in the case.
+
+105
+00:06:09,746 --> 00:06:13,426
+The liquidator has recovered
+about R730 million.
+
+106
+00:06:13,906 --> 00:06:19,106
+But for savers above R100,000, much of
+their money is likely never coming home.
+
+107
+00:06:20,146 --> 00:06:22,786
+So what if your bank failed today?
+
+108
+00:06:22,866 --> 00:06:24,106
+Here's the good news.
+
+109
+00:06:24,146 --> 00:06:29,266
+On the first of April 2024, South
+Africa switched on deposit insurance:
+
+110
+00:06:29,346 --> 00:06:33,186
+the Corporation for
+Deposit Insurance, or CODI.
+
+111
+00:06:33,226 --> 00:06:35,386
+The banks pay for it, not you.
+
+112
+00:06:35,506 --> 00:06:37,986
+And it's automatic. You don't apply.
+
+113
+00:06:38,066 --> 00:06:43,266
+It covers up to R100,000 per person,
+per bank, interest included.
+
+114
+00:06:43,426 --> 00:06:47,546
+That's your savings account, your cheque
+account, fixed and notice deposits,
+
+115
+00:06:47,666 --> 00:06:50,146
+and money market deposits held at a bank.
+
+116
+00:06:50,226 --> 00:06:53,826
+It does not cover unit
+trusts, shares, ETFs,
+
+117
+00:06:53,986 --> 00:06:56,786
+retirement annuities
+or insurance policies.
+
+118
+00:06:57,026 --> 00:06:59,746
+Those are investments, not deposits.
+
+119
+00:06:59,986 --> 00:07:01,746
+And it has been tested.
+
+120
+00:07:01,826 --> 00:07:07,426
+In August 2025, a small co-operative bank
+in Lichtenburg, in North West, failed.
+
+121
+00:07:07,586 --> 00:07:10,386
+This time, the savers
+didn't wait four months.
+
+122
+00:07:10,466 --> 00:07:15,506
+CODI paid out about R7 million
+inside the twenty days the law sets,
+
+123
+00:07:15,586 --> 00:07:19,426
+and about 99% of its savers
+were covered in full.
+
+124
+00:07:19,506 --> 00:07:21,346
+But notice what didn't change.
+
+125
+00:07:21,426 --> 00:07:24,226
+The line is still R100,000.
+
+126
+00:07:24,546 --> 00:07:26,706
+Anything above it still
+goes into the queue.
+
+127
+00:07:27,672 --> 00:07:29,352
+So what does this mean for you?
+
+128
+00:07:29,832 --> 00:07:33,312
+Four steps. One: check it's a real bank.
+
+129
+00:07:33,512 --> 00:07:37,352
+Every registered bank in South
+Africa is a member of CODI,
+
+130
+00:07:37,592 --> 00:07:39,592
+including mutual and co-operative banks.
+
+131
+00:07:39,992 --> 00:07:42,792
+There were thirty-five
+of them in March 2026.
+
+132
+00:07:43,192 --> 00:07:45,432
+The list is on the Reserve Bank's website,
+
+133
+00:07:45,512 --> 00:07:49,512
+and every member bank must
+show the CODI sign in its app,
+
+134
+00:07:49,592 --> 00:07:51,832
+on its website or in its branches.
+
+135
+00:07:52,232 --> 00:07:55,672
+If someone offers to keep your
+savings and they're not on that list,
+
+136
+00:07:55,752 --> 00:07:57,272
+your money has no cover.
+
+137
+00:07:57,752 --> 00:07:59,432
+Two: know your number.
+
+138
+00:07:59,832 --> 00:08:03,352
+Add up everything you have at
+one bank, all accounts together.
+
+139
+00:08:03,752 --> 00:08:07,192
+Anything above R100,000 isn't covered.
+
+140
+00:08:07,352 --> 00:08:08,712
+Three: spread it out.
+
+141
+00:08:09,112 --> 00:08:13,832
+Gogo Masindi's R250,000,
+split as R100,000,
+
+142
+00:08:13,912 --> 00:08:18,072
+R100,000 and R50,000 across
+three different banks,
+
+143
+00:08:18,152 --> 00:08:20,472
+would be fully covered at each one today.
+
+144
+00:08:20,872 --> 00:08:23,352
+Same money. Nothing left in the queue.
+
+145
+00:08:23,512 --> 00:08:26,472
+Four, for stokvels and burial societies:
+
+146
+00:08:26,552 --> 00:08:29,112
+a group account is
+covered as one depositor.
+
+147
+00:08:29,512 --> 00:08:33,032
+Twelve members with R180,000
+in one stokvel account?
+
+148
+00:08:33,432 --> 00:08:37,752
+Only R100,000 is covered,
+not R100,000 each.
+
+149
+00:08:38,152 --> 00:08:41,392
+If your group saves more
+than that, use a second bank.
+
+150
+00:08:41,592 --> 00:08:46,152
+And the bigger lesson from VBS:
+a friendly name, a branch down the road,
+
+151
+00:08:46,232 --> 00:08:50,072
+even a town hall's money in the
+vault, doesn't make a bank safe.
+
+152
+00:08:50,472 --> 00:08:53,992
+The R100,000 line is the
+promise written into law.
+
+153
+00:08:54,312 --> 00:08:56,232
+So keep your savings inside it.
+
+154
+00:08:56,712 --> 00:08:57,992
+In our stokvel guide,
+
+155
+00:08:58,072 --> 00:09:02,312
+we showed how to protect your group's money
+with a written constitution and a group
+
+156
+00:09:02,392 --> 00:09:04,192
+bank account. Watch it next.
+
+157
+00:09:04,392 --> 00:09:09,032
+Quick recap: up to R100,000 per
+person, per bank is covered.
+
+158
+00:09:09,352 --> 00:09:11,432
+Above that, you wait in a queue.
+
+159
+00:09:11,512 --> 00:09:14,872
+So check the list, know your
+number, and spread it out.
+
+160
+00:09:14,952 --> 00:09:17,512
+If this helped,
+subscribe to Money From Zero.
+
+161
+00:09:17,592 --> 00:09:21,432
+New Shorts every day, and a
+full guide like this every week.
+
+162
+00:09:21,512 --> 00:09:24,472
+This is general information,
+not financial advice.
+
