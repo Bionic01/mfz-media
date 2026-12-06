@@ -37,7 +37,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 8. MADE (main12, Wed 2 Dec, scheduled) ~~**STORY: Stokvels: how ordinary people move billions.** Suggested slot: **Fri 4 Dec** (December payouts). Lesson: how to protect your stokvel money (a written constitution, a group bank account with two signatories; NASASA).~~
 9. MADE (main13, Fri 4 Dec, scheduled) ~~**HOW-TO: Festive season on a budget: how not to start January broke.** Suggested slot: **Mon 7 Dec**. This also seeds the January-reset topic.~~
 10. MADE (main14, Mon 7 Dec, scheduled) ~~**STORY: VBS Mutual Bank: how a bank for ordinary people was looted.** Suggested slot: **Wed 9 Dec**. Lesson: what deposit insurance (CODI) covers today and how to check your bank.~~
-11. **HOW-TO: Your credit score in South Africa: how to check it free and how to improve it.** Moved up 15 Nov ("check credit score free" is an in-demand search; debt stress before December: TransUnion Q2 2026, 39% expect to miss a payment). Suggested slot: **Fri 11 Dec**.
+11. MADE (main15, Wed 9 Dec, scheduled) ~~**HOW-TO: Your credit score in South Africa: how to check it free and how to improve it.** Moved up 15 Nov ("check credit score free" is an in-demand search; debt stress before December: TransUnion Q2 2026, 39% expect to miss a payment). Suggested slot: **Fri 11 Dec**.~~
 12. **STORY: How Pep and Mr Price sell so cheap.** Suggested slot: **Mon 14 Dec** (festive shopping). (Pep's owner Pepkor plans a bank launch in 2027: News24 31 Mar 2026; verify.) Lesson: how to tell cheap from good value.
 13. **HOW-TO: Savings account vs money market vs fixed deposit: where your cash earns most (SA).** Suggested slot: **Wed 16 Dec** (bonus season). Use the rates on the day (after the 19 Nov decision) and say what deposit insurance (CODI) covers (R100,000 per person per bank; verify on the SARB site). Worked example: R10,000 for a year in each.
 14. **STORY: African Bank: how a lender collapsed, and the lesson for borrowers.** (Still African Bank; IPO pushed back to about 2028: verify.)
@@ -66,7 +66,13 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 
 ## Published long videos (don't repeat)
 - TFSA complete guide (main01), two-pot retirement system (main02), emergency fund from zero (main03, 11 Nov 2026), Capitec story + bank fees (main04, 13 Nov 2026), Black Friday and store cards (main05, 16 Nov 2026), the repo rate explained (main06, 18 Nov 2026), Steinhoff story (main07, 20 Nov 2026)
-- Made and scheduled: debt review vs consolidation (main08, 23 Nov), Shoprite story (main09, 25 Nov), bonus/13th cheque tax (main10, 27 Nov), Eskom story (main11, 30 Nov), stokvels (main12, 2 Dec), festive budget (main13, 4 Dec), VBS Mutual Bank story + CODI R100,000 rule (main14, 7 Dec)
+- Made and scheduled: debt review vs consolidation (main08, 23 Nov), Shoprite story (main09, 25 Nov), bonus/13th cheque tax (main10, 27 Nov), Eskom story (main11, 30 Nov), stokvels (main12, 2 Dec), festive budget (main13, 4 Dec), VBS Mutual Bank story + CODI R100,000 rule (main14, 7 Dec), credit score how-to (main15, 9 Dec)
+
+## Shorts from main15 (credit score, live 9 Dec 16:00)
+- Built: same R50,000 loan, R375 a month more (frame 1: BAD RECORD = +R375 A MONTH; calc.py: R1,564.34 vs R1,189.50).
+- Built: a paid judgment must leave your record within 7 days of proof (GN R144, 2014).
+- Built: free credit report from every bureau every 12 months; 77% of reports in Apr-Jun 2025 were free (NCR).
+- Re-cut only if it stands alone: 'On a R10,000 credit card, that's R3,000 or less' (Experian's 30% rule).
 
 ## Shorts from main14 (VBS, live 7 Dec 16:00)
 - Built: R250,000 in a failed bank: R138,400 back, R111,600 still missing (frame 1: R100 000 LINE / R111 600 GONE).
