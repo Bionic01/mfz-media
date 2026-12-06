@@ -434,6 +434,45 @@ function rope(L, { x1 = 200, x2 = 1720, y = 760, col = '#f7be33', posts = 5 } = 
   g.posts = ps; return g;
 }
 
+
+// ---------------- added 6 Dec 2026 (main15 credit score): gauge, credit report card, bank card ----------------
+/** score gauge: a half-dial of coloured bands with a needle. bands [[from,to,col],...] over 0..max; g.set(v) moves the needle
+ *  (value 0..max) and writes it in g.num; g.tick(t) adds a small needle tremble. */
+function gauge(L, { x = 960, y = 640, s = 1, r = 360, max = 740, bands = [[0, 599, '#ff3d5a'], [599, 616, '#ff8a3a'], [616, 634, '#ffd23a'], [634, 658, '#9dff6a'], [658, 740, '#3fe68a']], label = '' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); sv('circle', { cx: 0, cy: 0, r: r * 1.25, fill: orbFill(defs, '#ffffff', .12) }, g);
+  const arc = (a0, a1, rr) => { const p = a => [Math.cos(Math.PI * (1 - a)) * rr, -Math.sin(Math.PI * (1 - a)) * rr]; const [x0, y0] = p(a0), [x1, y1] = p(a1); return `M${x0.toFixed(1)},${y0.toFixed(1)} A${rr},${rr} 0 0 1 ${x1.toFixed(1)},${y1.toFixed(1)}`; };
+  sv('path', { d: arc(0, 1, r), fill: 'none', stroke: '#000', 'stroke-opacity': .28, 'stroke-width': r * .26, transform: 'translate(10,16)' }, g);
+  bands.forEach(([a, b, c]) => { sv('path', { d: arc(a / max, b / max, r), fill: 'none', stroke: c, 'stroke-width': r * .24 }, g); sv('path', { d: arc(a / max + .002, b / max - .002, r + r * .08), fill: 'none', stroke: lit(c, .45), 'stroke-width': r * .04, opacity: .7 }, g); });
+  const nd = sv('g', {}, g); sv('path', { d: `M0,${-r * .05} L${-r * .86},0 L0,${r * .05}Z`, fill: fill(defs, '#f4f1ff') }, nd);
+  sv('circle', { cx: 0, cy: 0, r: r * .12, fill: ballFill(defs, '#2a1f5a') }, g); sv('circle', { cx: 0, cy: 0, r: r * .05, fill: '#f7be33' }, g);
+  g.num = txt(g, '', { x: 0, y: r * .42, 'font-size': r * .36, fill: '#fff' }); if (label) txt(g, label, { x: 0, y: r * .62, 'font-size': r * .12, fill: lit('#9aa6ff', .3), 'letter-spacing': 4 });
+  let cur = 0; g.set = (v, show = true) => { cur = v; nd.setAttribute('transform', `rotate(${(180 * clamp(v / max)).toFixed(2)})`); g.num.textContent = show ? String(Math.round(v)) : ''; };
+  g.tick = t => nd.setAttribute('transform', `rotate(${(180 * clamp(cur / max) + Math.sin(t * 9) * .6).toFixed(2)})`); g.set(0); return g;
+}
+/** a credit report card ("a school report card for money"): header, a name line, account rows with status pills, and a round mark
+ *  at the bottom. rows [{name, st, col}]; g.rows[i].pill / .label to restyle a status; g.mark (circle group) and g.markT (text). */
+function report(L, { x = 960, y = 540, s = 1, w = 640, h = 820, title = 'CREDIT REPORT', name = 'KABELO M.', rows = [], col = '#3a4fd0', mark = '' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); sv('rect', { x: -w / 2 + 18, y: -h / 2 + 26, width: w, height: h, rx: 30, fill: '#000', opacity: .3 }, g);
+  sv('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx: 30, fill: grad(defs, [[0, '#ffffff'], [1, '#eae6ff']]) }, g);
+  sv('rect', { x: -w / 2, y: -h / 2, width: w, height: 110, rx: 30, fill: fill(defs, col) }, g); sv('rect', { x: -w / 2, y: -h / 2 + 80, width: w, height: 30, fill: col }, g);
+  txt(g, title, { x: 0, y: -h / 2 + 74, 'font-size': 54, fill: '#fff', 'letter-spacing': 4 });
+  txt(g, name, { x: -w / 2 + 40, y: -h / 2 + 170, 'font-size': 44, fill: '#2a1f5a', 'text-anchor': 'start' }); sv('rect', { x: -w / 2 + 40, y: -h / 2 + 190, width: w - 80, height: 4, rx: 2, fill: '#cfc8f0' }, g);
+  g.rows = rows.map((rw, i) => { const ry = -h / 2 + 250 + i * 96; const R = sv('g', { transform: `translate(0,${ry})` }, g);
+    sv('rect', { x: -w / 2 + 30, y: -34, width: w - 60, height: 72, rx: 16, fill: '#f3f1ff' }, R); txt(R, rw.name, { x: -w / 2 + 56, y: 14, 'font-size': 36, fill: '#3a3168', 'text-anchor': 'start', 'font-weight': 700 });
+    const pill = sv('rect', { x: w / 2 - 250, y: -24, width: 200, height: 52, rx: 26, fill: rw.col || '#3fe68a' }, R); const label = txt(R, rw.st, { x: w / 2 - 150, y: 14, 'font-size': 32, fill: '#fff' }); return { R, pill, label }; });
+  g.mark = grp({ svg: g, defs }, w / 2 - 120, h / 2 - 120, 1); sv('circle', { cx: 0, cy: 0, r: 92, fill: ballFill(defs, '#f7be33') }, g.mark); sv('circle', { cx: 0, cy: 0, r: 76, fill: 'none', stroke: '#fff', 'stroke-width': 5, opacity: .6 }, g.mark);
+  g.markT = txt(g.mark, mark, { x: 0, y: 22, 'font-size': 64, fill: '#3a2205' }); txt(g, 'SCORE', { x: w / 2 - 250, y: h / 2 - 108, 'font-size': 34, fill: '#7a6bb0', 'letter-spacing': 4, 'text-anchor': 'end' });
+  return g;
+}
+/** a generic bank/credit card (no real brand): chip, stripes, masked number; g.fillBar for a usage bar under it */
+function card(L, { x = 960, y = 540, s = 1, w = 520, h = 320, col = '#ff5fa2', label = 'CREDIT CARD' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); sv('rect', { x: -w / 2 + 14, y: -h / 2 + 22, width: w, height: h, rx: 32, fill: '#000', opacity: .3 }, g);
+  sv('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx: 32, fill: fill(defs, col, { k: .3 }) }, g); const cid = C.uid('cdc'); const ccl = sv('clipPath', { id: cid }, defs); sv('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx: 32 }, ccl); sv('circle', { cx: w * .3, cy: -h * .3, r: h * .55, fill: lit(col, .25), opacity: .35, 'clip-path': `url(#${cid})` }, g);
+  sv('rect', { x: -w / 2 + 44, y: -h / 2 + 70, width: 80, height: 60, rx: 12, fill: fill(defs, '#ffd84a') }, g);
+  txt(g, '•••• •••• •••• 4821', { x: -w / 2 + 44, y: h * .18, 'font-size': 38, fill: '#fff', 'text-anchor': 'start', 'letter-spacing': 2 });
+  txt(g, label, { x: -w / 2 + 44, y: h / 2 - 34, 'font-size': 30, fill: lit(col, .6), 'text-anchor': 'start', 'letter-spacing': 4 }); return g;
+}
+
 C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer,
-  logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope };
+  logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope, gauge, report, card };
 })();

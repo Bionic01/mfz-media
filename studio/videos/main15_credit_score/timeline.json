@@ -1,0 +1,37 @@
+{
+ "duration": 495.88,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_what",
+   "start": 51.76
+  },
+  {
+   "key": "ch2_check",
+   "start": 132.247
+  },
+  {
+   "key": "ch3_read",
+   "start": 201.047
+  },
+  {
+   "key": "ch4_example",
+   "start": 282.877
+  },
+  {
+   "key": "ch5_improve",
+   "start": 353.757
+  },
+  {
+   "key": "ch6_traps",
+   "start": 425.434
+  },
+  {
+   "key": "ch7_recap",
+   "start": 455.194
+  }
+ ]
+}
