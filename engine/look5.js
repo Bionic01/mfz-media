@@ -473,6 +473,85 @@ function card(L, { x = 960, y = 540, s = 1, w = 520, h = 320, col = '#ff5fa2', l
   txt(g, label, { x: -w / 2 + 44, y: h / 2 - 34, 'font-size': 30, fill: lit(col, .6), 'text-anchor': 'start', 'letter-spacing': 4 }); return g;
 }
 
+
+// ---------------- added 8 Dec 2026 (main16 PEP and Mr Price): clothing-retail props ----------------
+/** a flat T-shirt (generic, no brand). g.wear(q) 0..1: the colour fades, the hem frays and two holes open (cost-per-wear shots). */
+function tee(L, { x = 960, y = 540, s = 1, col = '#ff5fa2', parent = null, print = '' } = {}) {
+  const defs = L.defs; const g = grp(parent ? { svg: parent, defs } : L, x, y, s);
+  const P = 'M-70,-210 Q0,-180 70,-210 L210,-150 L170,-40 L120,-70 L120,200 Q0,214 -120,200 L-120,-70 L-170,-40 L-210,-150Z';
+  sv('path', { d: P, fill: '#000', opacity: .25, transform: 'translate(14,20)' }, g); const body = sv('path', { d: P, fill: fill(defs, col) }, g);
+  const fade = sv('path', { d: P, fill: '#e9e2d6', opacity: 0 }, g);
+  sv('path', { d: 'M-70,-210 Q0,-150 70,-210', stroke: dk(col, .3), 'stroke-width': 12, fill: 'none', 'stroke-linecap': 'round' }, g);
+  sv('path', { d: 'M-118,-60 L-118,190', stroke: lit(col, .4), 'stroke-width': 10, opacity: .5, 'stroke-linecap': 'round' }, g);
+  if (print) txt(g, print, { x: 0, y: 40, 'font-size': 70, fill: lit(col, .55) });
+  const fray = []; for (let i = 0; i < 9; i++) fray.push(sv('path', { d: `M${-110 + i * 27},198 l6,${18 + (i % 3) * 8}`, stroke: dk(col, .2), 'stroke-width': 6, 'stroke-linecap': 'round', opacity: 0 }, g));
+  const holes = [[-50, 60, 16], [60, 130, 12]].map(([hx, hy, r]) => sv('ellipse', { cx: hx, cy: hy, rx: r, ry: r * .7, fill: '#1b1533', opacity: 0 }, g));
+  g.wear = q => { fade.setAttribute('opacity', (q * .55).toFixed(3)); fray.forEach((f, i) => f.setAttribute('opacity', clamp(q * 2 - i * .08).toFixed(2))); holes.forEach((h, i) => h.setAttribute('opacity', clamp((q - .45 - i * .2) * 3).toFixed(2))); };
+  g.body = body; return g;
+}
+/** a swinging price tag on a string; g.tick(t) swings it; g.label is the text */
+function priceTag(L, { x = 960, y = 300, s = 1, text = 'R60', col = '#ffd84a', tc = '#2a1a05', len = 90 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const sw = sv('g', {}, g);
+  sv('path', { d: `M0,0 L0,${len}`, stroke: '#f4f1ff', 'stroke-width': 4 }, sw);
+  const T = sv('g', { transform: `translate(0,${len})` }, sw); sv('path', { d: 'M-90,30 L-40,-20 L130,-20 Q150,-20 150,0 L150,120 Q150,140 130,140 L-40,140 L-90,90Z', fill: '#000', opacity: .25, transform: 'translate(10,14)' }, T);
+  sv('path', { d: 'M-90,30 L-40,-20 L130,-20 Q150,-20 150,0 L150,120 Q150,140 130,140 L-40,140 L-90,90Z', fill: fill(defs, col) }, T); sv('circle', { cx: -50, cy: 60, r: 12, fill: '#1b1533' }, T);
+  const fs = text.length <= 4 ? 76 : Math.max(34, Math.round(76 * 4.3 / text.length)); g.label = txt(T, text, { x: 50, y: 60 + fs * .37, 'font-size': fs, fill: tc });
+  g.tick = t => sw.setAttribute('transform', `rotate(${(Math.sin(t * 1.6) * 7).toFixed(2)})`); return g;
+}
+/** a clothes rail: a bar on two posts with hangers and tees that sway; cols = tee colours; g.tees for wear()/labels */
+function rack(L, { x = 960, y = 900, s = 1, w = 1100, cols = ['#ff5fa2', '#47e3ff', '#ffd84a', '#3fe68a', '#ff8f3a', '#b48aff'], h = 640 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, w * .55, 30, .35);
+  [-w / 2, w / 2].forEach(px => sv('rect', { x: px - 14, y: -h, width: 28, height: h, rx: 12, fill: fill(defs, '#c9cbe8') }, g));
+  sv('rect', { x: -w / 2 - 30, y: -h - 10, width: w + 60, height: 22, rx: 11, fill: fill(defs, '#e8eaff') }, g);
+  const n = cols.length, items = [];
+  for (let i = 0; i < n; i++) { const hx = -w / 2 + 90 + i * (w - 180) / Math.max(1, n - 1); const hg = sv('g', {}, g);
+    sv('path', { d: `M${hx},${-h} q-14,-26 0,-34 q14,-6 14,10`, stroke: '#f4f1ff', 'stroke-width': 6, fill: 'none' }, hg);
+    sv('path', { d: `M${hx - 80},${-h + 40} L${hx},${-h} L${hx + 80},${-h + 40}`, stroke: '#f4f1ff', 'stroke-width': 7, fill: 'none', 'stroke-linecap': 'round' }, hg);
+    const tt = tee({ svg: hg, defs }, { x: hx, y: -h + 250, s: .55, col: cols[i], parent: hg }); items.push({ hg, hx, tt }); }
+  g.tees = items.map(o => o.tt);
+  g.tick = t => items.forEach((o, i) => o.hg.setAttribute('transform', `rotate(${(Math.sin(t * 1.3 + i * .9) * 2.4).toFixed(2)} ${o.hx} ${-h})`)); return g;
+}
+/** a generic delivery truck (no brand): wheels spin, body bobs; g.tick(t, speed) */
+function truck(L, { x = 960, y = 900, s = 1, col = '#ff8f3a', box = '#f4f1ff', label = '' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, 420, 30, .4); const bd = sv('g', {}, g);
+  sv('rect', { x: -400, y: -360, width: 560, height: 290, rx: 22, fill: fill(defs, box) }, bd); sv('rect', { x: -400, y: -360, width: 16, height: 290, rx: 8, fill: '#fff', opacity: .6 }, bd);
+  if (label) txt(bd, label, { x: -120, y: -190, 'font-size': 64, fill: dk(col, .2), 'letter-spacing': 4 });
+  sv('path', { d: 'M170,-300 L300,-300 Q330,-300 345,-270 L400,-170 Q410,-150 410,-120 L410,-70 L170,-70Z', fill: fill(defs, col) }, bd);
+  sv('path', { d: 'M200,-280 L295,-280 Q310,-280 320,-262 L360,-190 L200,-190Z', fill: '#bfe9ff', opacity: .9 }, bd);
+  const wh = [-280, -150, 300].map(wx => { const w2 = sv('g', { transform: `translate(${wx},-60)` }, g); sv('circle', { cx: 0, cy: 0, r: 62, fill: '#1b1533' }, w2); sv('circle', { cx: 0, cy: 0, r: 30, fill: '#c9cbe8' }, w2); sv('rect', { x: -6, y: -28, width: 12, height: 56, rx: 6, fill: '#8a8fb8' }, w2); return w2; });
+  g.tick = (t, sp = 1) => { wh.forEach((w2, i) => w2.setAttribute('transform', `translate(${[-280, -150, 300][i]},-60) rotate(${(t * 360 * sp) % 360})`)); bd.setAttribute('transform', `translate(0,${(Math.sin(t * 14) * 2 * sp).toFixed(2)})`); }; return g;
+}
+/** a container ship on waves (generic): bobs and rolls; containers in the theme colours */
+function ship(L, { x = 960, y = 760, s = 1, hull = '#2a3a8a', cols = ['#ff5fa2', '#ffd84a', '#47e3ff', '#ff8f3a', '#3fe68a'], sea = true } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const b = sv('g', {}, g);
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 8; c++) sv('rect', { x: -420 + c * 96 + (r % 2) * 10, y: -150 - r * 64, width: 88, height: 58, rx: 6, fill: fill(defs, cols[(r * 3 + c) % cols.length]) }, b);
+  sv('rect', { x: 330, y: -330, width: 110, height: 190, rx: 12, fill: fill(defs, '#f4f1ff') }, b); sv('rect', { x: 345, y: -310, width: 80, height: 26, rx: 6, fill: '#bfe9ff' }, b);
+  sv('path', { d: 'M-520,-90 L520,-90 L450,40 L-470,40Z', fill: fill(defs, hull) }, b); sv('rect', { x: -500, y: -90, width: 1000, height: 14, fill: '#ff3d5a' }, b);
+  const waves = []; if (sea) for (let i = 0; i < 3; i++) waves.push(sv('path', { fill: i ? '#2f56c8' : '#47a4ff', opacity: .8 - i * .2 }, g));
+  g.tick = t => { b.setAttribute('transform', `translate(0,${(Math.sin(t * 1.2) * 8).toFixed(2)}) rotate(${(Math.sin(t * .9) * 1.2).toFixed(2)})`);
+    waves.forEach((w2, i) => { let d = `M-1100,${30 + i * 30}`; for (let k = 0; k <= 22; k++) { const xx = -1100 + k * 100; d += ` L${xx},${(30 + i * 30 + Math.sin(xx / 120 + t * (1.4 + i * .3)) * 14).toFixed(1)}`; } d += ' L1100,400 L-1100,400Z'; w2.setAttribute('d', d); }); }; return g;
+}
+/** a cash till: screen shows text; g.open(q) slides the drawer out with notes (stylised) inside */
+function till(L, { x = 960, y = 800, s = 1, col = '#3a4fd0', screen = 'R60.00' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, 300, 26, .35);
+  const dr = sv('g', {}, g); sv('rect', { x: -260, y: -120, width: 520, height: 110, rx: 14, fill: fill(defs, dk(col, .2)) }, dr);
+  ['#2fd27f', '#47e3ff', '#ff8f3a', '#2fd27f'].forEach((c, i) => sv('rect', { x: -230 + i * 118, y: -112, width: 100, height: 40, rx: 6, fill: c }, dr));
+  sv('rect', { x: -280, y: -250, width: 560, height: 140, rx: 20, fill: fill(defs, col) }, g);
+  for (let i = 0; i < 12; i++) sv('rect', { x: -230 + (i % 6) * 66, y: -225 + Math.floor(i / 6) * 50, width: 52, height: 36, rx: 8, fill: lit(col, .35) }, g);
+  sv('rect', { x: -40, y: -400, width: 80, height: 160, rx: 10, fill: dk(col, .3) }, g); sv('rect', { x: -200, y: -520, width: 400, height: 140, rx: 18, fill: '#1b1533' }, g);
+  g.screen = txt(g, screen, { x: 0, y: -428, 'font-size': 80, fill: '#3fe68a' });
+  g.open = q => dr.setAttribute('transform', `translate(0,${(E.outB(clamp(q)) * 64).toFixed(1)})`); g.open(0); return g;
+}
+/** a warehouse shelf of boxes that fill up / empty out; g.set(q) shows a share of the boxes, g.tick(t) a moving forklift light */
+function shelf(L, { x = 960, y = 920, s = 1, w = 1300, rows = 3, cols = 8, col = '#c98a4a' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const H = rows * 170; const bx = [];
+  [-w / 2, w / 2].forEach(px => sv('rect', { x: px - 12, y: -H - 20, width: 24, height: H + 20, rx: 8, fill: fill(defs, '#ff8f3a') }, g));
+  for (let r = 0; r < rows; r++) { sv('rect', { x: -w / 2, y: -r * 170 - 14, width: w, height: 14, rx: 5, fill: fill(defs, '#47a4ff') }, g);
+    for (let c = 0; c < cols; c++) { const b = sv('g', {}, g); const bw = (w - 60) / cols - 14; sv('rect', { x: -w / 2 + 30 + c * (bw + 14), y: -r * 170 - 14 - 130, width: bw, height: 130, rx: 8, fill: fill(defs, col) }, b); sv('rect', { x: -w / 2 + 30 + c * (bw + 14) + bw / 2 - 12, y: -r * 170 - 144, width: 24, height: 130, fill: lit(col, .3), opacity: .6 }, b); bx.push(b); } }
+  g.set = q => bx.forEach((b, i) => b.setAttribute('opacity', i < q * bx.length ? 1 : 0)); g.set(1); return g;
+}
+
 C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer,
-  logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope, gauge, report, card };
+  logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope, gauge, report, card,
+  tee, priceTag, rack, truck, ship, till, shelf };
 })();

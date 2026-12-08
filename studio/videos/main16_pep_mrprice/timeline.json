@@ -1,0 +1,41 @@
+{
+ "duration": 499.3,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_giants",
+   "start": 48.64
+  },
+  {
+   "key": "ch2_volume",
+   "start": 136.636
+  },
+  {
+   "key": "ch3_cash",
+   "start": 198.396
+  },
+  {
+   "key": "ch4_costs",
+   "start": 250.302
+  },
+  {
+   "key": "ch5_twist",
+   "start": 307.422
+  },
+  {
+   "key": "ch6_you",
+   "start": 344.782
+  },
+  {
+   "key": "ch6_try",
+   "start": 439.41
+  },
+  {
+   "key": "ch7_recap",
+   "start": 468.936
+  }
+ ]
+}
