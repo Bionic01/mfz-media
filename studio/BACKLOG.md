@@ -38,7 +38,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 9. MADE (main13, Fri 4 Dec, scheduled) ~~**HOW-TO: Festive season on a budget: how not to start January broke.** Suggested slot: **Mon 7 Dec**. This also seeds the January-reset topic.~~
 10. MADE (main14, Mon 7 Dec, scheduled) ~~**STORY: VBS Mutual Bank: how a bank for ordinary people was looted.** Suggested slot: **Wed 9 Dec**. Lesson: what deposit insurance (CODI) covers today and how to check your bank.~~
 11. MADE (main15, Wed 9 Dec, scheduled) ~~**HOW-TO: Your credit score in South Africa: how to check it free and how to improve it.** Moved up 15 Nov ("check credit score free" is an in-demand search; debt stress before December: TransUnion Q2 2026, 39% expect to miss a payment). Suggested slot: **Fri 11 Dec**.~~
-12. **STORY: How Pep and Mr Price sell so cheap.** Suggested slot: **Mon 14 Dec** (festive shopping). (Pep's owner Pepkor plans a bank launch in 2027: News24 31 Mar 2026; verify.) Lesson: how to tell cheap from good value.
+12. MADE (main16, Fri 11 Dec, scheduled) ~~**STORY: How Pep and Mr Price sell so cheap.** Suggested slot: **Mon 14 Dec** (festive shopping). (Pep's owner Pepkor plans a bank launch in 2027: News24 31 Mar 2026; verify.) Lesson: how to tell cheap from good value.~~
 13. **HOW-TO: Savings account vs money market vs fixed deposit: where your cash earns most (SA).** Suggested slot: **Wed 16 Dec** (bonus season). Use the rates on the day (after the 19 Nov decision) and say what deposit insurance (CODI) covers (R100,000 per person per bank; verify on the SARB site). Worked example: R10,000 for a year in each.
 14. **STORY: African Bank: how a lender collapsed, and the lesson for borrowers.** (Still African Bank; IPO pushed back to about 2028: verify.)
 15. **HOW-TO: Car finance and balloon payments: the trap, explained with real numbers (SA).** Work out the instalment and total cost with and without a 30% balloon in python at the prime rate on the day. Search phrases: "balloon payment", "car finance South Africa", "vehicle finance calculator". Assets: the dealership photo from the repo-rate video.
@@ -66,7 +66,13 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 
 ## Published long videos (don't repeat)
 - TFSA complete guide (main01), two-pot retirement system (main02), emergency fund from zero (main03, 11 Nov 2026), Capitec story + bank fees (main04, 13 Nov 2026), Black Friday and store cards (main05, 16 Nov 2026), the repo rate explained (main06, 18 Nov 2026), Steinhoff story (main07, 20 Nov 2026)
-- Made and scheduled: debt review vs consolidation (main08, 23 Nov), Shoprite story (main09, 25 Nov), bonus/13th cheque tax (main10, 27 Nov), Eskom story (main11, 30 Nov), stokvels (main12, 2 Dec), festive budget (main13, 4 Dec), VBS Mutual Bank story + CODI R100,000 rule (main14, 7 Dec), credit score how-to (main15, 9 Dec)
+- Made and scheduled: debt review vs consolidation (main08, 23 Nov), Shoprite story (main09, 25 Nov), bonus/13th cheque tax (main10, 27 Nov), Eskom story (main11, 30 Nov), stokvels (main12, 2 Dec), festive budget (main13, 4 Dec), VBS Mutual Bank story + CODI R100,000 rule (main14, 7 Dec), credit score how-to (main15, 9 Dec), PEP and Mr Price story + cost per wear (main16, 11 Dec)
+
+## Shorts from main16 (PEP and Mr Price, live 11 Dec 16:00): build at least 3 of 4 as Shorts
+- R60 shirt worn 10 times = R6 a wear; R150 worn 60 times = R2.50 (frame 1: R60 = R6 A WEAR / R150 = R2.50; calc.py).
+- PEP sells 32 items every second (Pepkor IR 2025) and 82% of Pepkor's sales are cash (SENS 24 Nov 2026).
+- Out of R100 of sales, about R41 is left after the goods (gross margin 41.5% / 41.2%); rent, staff, trucks, then profit.
+- Defective goods? 6 months to return them, and you choose repair, replacement or refund (CPA s56(2)).
 
 ## Shorts from main15 (credit score, live 9 Dec 16:00)
 - Built: same R50,000 loan, R375 a month more (frame 1: BAD RECORD = +R375 A MONTH; calc.py: R1,564.34 vs R1,189.50).
