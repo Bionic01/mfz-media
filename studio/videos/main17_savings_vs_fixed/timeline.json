@@ -1,0 +1,37 @@
+{
+ "duration": 510.58,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_trade",
+   "start": 59.0
+  },
+  {
+   "key": "ch2_savings",
+   "start": 130.236
+  },
+  {
+   "key": "ch3_moneymarket",
+   "start": 198.196
+  },
+  {
+   "key": "ch4_fixed",
+   "start": 273.107
+  },
+  {
+   "key": "ch5_example",
+   "start": 330.307
+  },
+  {
+   "key": "ch6_foryou",
+   "start": 403.831
+  },
+  {
+   "key": "ch7_recap",
+   "start": 472.071
+  }
+ ]
+}

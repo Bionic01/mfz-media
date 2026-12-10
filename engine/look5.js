@@ -551,7 +551,84 @@ function shelf(L, { x = 960, y = 920, s = 1, w = 1300, rows = 3, cols = 8, col =
   g.set = q => bx.forEach((b, i) => b.setAttribute('opacity', i < q * bx.length ? 1 : 0)); g.set(1); return g;
 }
 
+// ---------------- added 10 Dec 2026 (main17 savings vs money market vs fixed deposit) ----------------
+/** a fixed-deposit lockbox: rounded strongbox with a padlock and a ring of 12 month dots.
+    g.lock(q) closes the shackle (0 open, 1 locked); g.months(q) lights the month dots; g.tick(t) glints the lock */
+function lockbox(L, { x = 960, y = 760, s = 1, col = '#3a4fd0', lockC = '#f7be33', label = '', dots = 12 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, 330, 34, .38);
+  sv('rect', { x: -300 + 18, y: -420 + 24, width: 600, height: 420, rx: 56, fill: '#000', opacity: .25 }, g);
+  sv('rect', { x: -300, y: -420, width: 600, height: 420, rx: 56, fill: fill(defs, col) }, g);
+  sv('rect', { x: -286, y: -370, width: 14, height: 320, rx: 7, fill: lit(col, .45), opacity: .5 }, g);
+  
+  const ring = sv('g', { transform: 'translate(0,-240)' }, g); const md = [];
+  for (let i = 0; i < dots; i++) { const a = -Math.PI / 2 + i / dots * Math.PI * 2; md.push(sv('circle', { cx: Math.cos(a) * 140, cy: Math.sin(a) * 140, r: 16, fill: lit(col, .3), opacity: .55 }, ring)); }
+  if (label) g.label = txt(g, label, { x: 0, y: -28, 'font-size': 46, fill: lit(col, .75), 'letter-spacing': 4 });
+  const lk = sv('g', { transform: 'translate(0,-232) scale(.62)' }, g);
+  const sh = sv('path', { d: 'M-52,0 L-52,-70 Q-52,-128 0,-128 Q52,-128 52,-70 L52,0', fill: 'none', stroke: '#c9cbe8', 'stroke-width': 26, 'stroke-linecap': 'round' }, lk);
+  sv('rect', { x: -86, y: -10, width: 172, height: 140, rx: 28, fill: fill(defs, lockC) }, lk);
+  sv('circle', { cx: 0, cy: 48, r: 18, fill: dk(lockC, .5) }, lk); sv('rect', { x: -7, y: 52, width: 14, height: 40, rx: 7, fill: dk(lockC, .5) }, lk);
+  const gl = sv('rect', { x: -70, y: 0, width: 24, height: 120, rx: 12, fill: '#fff', opacity: .35 }, lk);
+  g.lock = q => sh.setAttribute('transform', `translate(0,${(-60 * (1 - E.outB(clamp(q)))).toFixed(1)})`);
+  g.months = q => md.forEach((d, i) => { const on = i < q * dots; d.setAttribute('fill', on ? lockC : lit(col, .3)); d.setAttribute('opacity', on ? 1 : .55); });
+  g.tick = t => gl.setAttribute('x', (-70 + ((t * 60) % 160)).toFixed(1));
+  g.lock(1); g.months(0); return g;
+}
+/** a money-market pool: a round basin of water where many coins float in a slow circle (pooled money);
+    g.tick(t) moves the water and the coins; g.fill(q) shows a share of the coins */
+function pool(L, { x = 960, y = 760, s = 1, w = 900, water = '#2f9bff', rim = '#e9e4ff', coins = 18, coinC = '#f7be33' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 40, w * .62, 50, .4);
+  sv('ellipse', { cx: 0, cy: 0, rx: w / 2 + 30, ry: w * .2 + 18, fill: fill(defs, rim) }, g);
+  sv('path', { d: `M${-w / 2 - 30},0 L${-w / 2 - 20},90 Q0,${w * .2 + 140} ${w / 2 + 20},90 L${w / 2 + 30},0Z`, fill: fill(defs, dk(rim, .18)) }, g);
+  const cp = C.uid('pl'); const cl = sv('clipPath', { id: cp }, defs); sv('ellipse', { cx: 0, cy: 0, rx: w / 2, ry: w * .2 }, cl);
+  const inn = sv('g', { 'clip-path': `url(#${cp})` }, g); sv('ellipse', { cx: 0, cy: 0, rx: w / 2, ry: w * .2, fill: fill(defs, water, { ang: 0, k: .3 }) }, inn);
+  const ripples = []; for (let i = 0; i < 4; i++) ripples.push(sv('ellipse', { cx: 0, cy: 0, rx: 10, ry: 4, fill: 'none', stroke: '#fff', 'stroke-width': 4, opacity: .4 }, inn));
+  const cs = []; for (let i = 0; i < coins; i++) cs.push(coin(L, { parent: inn, r: 30, col: coinC }));
+  g.tick = t => { cs.forEach((c, i) => { const a = t * .35 + i / coins * Math.PI * 2; const rr = .35 + .55 * ((i * 37) % 10) / 10; const bx = Math.cos(a) * w * .46 * rr, by = Math.sin(a) * w * .18 * rr; T(c, bx, by + Math.sin(t * 2 + i) * 4, Math.sin(t + i) * 10, .9 + .25 * Math.sin(a)); });
+    ripples.forEach((r, i) => { const k = ((t * .5 + i / 4) % 1); r.setAttribute('rx', (k * w * .5).toFixed(1)); r.setAttribute('ry', (k * w * .2).toFixed(1)); r.setAttribute('opacity', (.45 * (1 - k)).toFixed(3)); }); };
+  g.fill = q => cs.forEach((c, i) => c.setAttribute('opacity', i < q * coins ? 1 : 0)); return g;
+}
+/** an hourglass: g.set(q) moves the sand from top to bottom (0..1); g.tick(t) the falling stream */
+function hourglass(L, { x = 960, y = 540, s = 1, frame = '#ff8f3a', sand = '#ffd84a', glass = '#bfe9ff' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s);
+  sv('ellipse', { cx: 14, cy: 300, rx: 210, ry: 30, fill: '#000', opacity: .28 }, g);
+  const bulb = 'M-150,-250 L150,-250 Q150,-120 18,-10 L18,10 Q150,120 150,250 L-150,250 Q-150,120 -18,10 L-18,-10 Q-150,-120 -150,-250Z';
+  sv('path', { d: bulb, fill: glass, opacity: .22 }, g);
+  const cpT = C.uid('hg'); const clT = sv('clipPath', { id: cpT }, defs); sv('path', { d: bulb }, clT);
+  const sg = sv('g', { 'clip-path': `url(#${cpT})` }, g);
+  const top = sv('rect', { x: -160, y: -250, width: 320, height: 240, fill: fill(defs, sand) }, sg); const bot = sv('rect', { x: -160, y: 250, width: 320, height: 0, fill: fill(defs, sand) }, sg);
+  const stream = sv('rect', { x: -5, y: -10, width: 10, height: 260, fill: sand }, sg);
+  sv('path', { d: bulb, fill: 'none', stroke: '#e8f8ff', 'stroke-width': 8, opacity: .7 }, g);
+  sv('path', { d: 'M-110,-215 Q-110,-130 -40,-60', stroke: '#fff', 'stroke-width': 10, fill: 'none', 'stroke-linecap': 'round', opacity: .5 }, g);
+  [-280, 250].forEach(yy => sv('rect', { x: -200, y: yy, width: 400, height: 30, rx: 15, fill: fill(defs, frame) }, g));
+  [-180, 160].forEach(xx => sv('rect', { x: xx, y: -265, width: 20, height: 530, rx: 10, fill: fill(defs, dk(frame, .15)) }, g));
+  g.set = q => { q = clamp(q); const ht = 240 * (1 - q), hb = 240 * q; top.setAttribute('y', (-10 - ht).toFixed(1)); top.setAttribute('height', ht.toFixed(1)); bot.setAttribute('y', (250 - hb).toFixed(1)); bot.setAttribute('height', hb.toFixed(1)); stream.setAttribute('opacity', q > 0 && q < 1 ? 1 : 0); };
+  g.tick = t => stream.setAttribute('x', (-5 + Math.sin(t * 20) * 1.5).toFixed(2)); g.set(0); return g;
+}
+/** a grocery basket (generic items: bread, milk, apples, a tin); g.keep(q) keeps a share of the items (inflation shrinks the basket) */
+function basket(L, { x = 960, y = 820, s = 1, col = '#ff5fa2' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, 300, 30, .35);
+  const items = []; const it = (f) => { const i = sv('g', {}, g); f(i); items.push(i); };
+  it(i => { sv('rect', { x: -230, y: -330, width: 120, height: 220, rx: 22, fill: fill(defs, '#f4f1ff') }, i); sv('rect', { x: -230, y: -260, width: 120, height: 70, fill: '#47a4ff' }, i); });
+  it(i => { sv('ellipse', { cx: -40, cy: -250, rx: 120, ry: 70, fill: fill(defs, '#e0a25a') }, i); [-90, -40, 10].forEach(xx => sv('path', { d: `M${xx},-300 l20,40`, stroke: '#a86a2a', 'stroke-width': 8, 'stroke-linecap': 'round' }, i)); });
+  it(i => { [[100, -230], [170, -250], [135, -300]].forEach(([cx, cy]) => sv('circle', { cx, cy, r: 46, fill: ballFill(defs, '#ff3d5a') }, i)); });
+  it(i => { sv('rect', { x: 200, y: -300, width: 90, height: 140, rx: 14, fill: fill(defs, '#3fe68a') }, i); sv('rect', { x: 200, y: -260, width: 90, height: 40, fill: '#fff', opacity: .8 }, i); });
+  sv('path', { d: 'M-300,-170 L300,-170 L250,0 L-250,0Z', fill: fill(defs, col) }, g);
+  for (let k = 0; k < 6; k++) sv('rect', { x: -250 + k * 90, y: -150, width: 50, height: 120, rx: 14, fill: dk(col, .25) }, g);
+  sv('path', { d: 'M-250,-170 Q0,-420 250,-170', stroke: dk(col, .2), 'stroke-width': 22, fill: 'none', 'stroke-linecap': 'round' }, g);
+  g.keep = q => items.forEach((i, k) => { const v = clamp((q * items.length - k)); i.setAttribute('opacity', v.toFixed(3)); }); g.keep(1); return g;
+}
+/** an interest tap over a jar: drops fall at a rate; g.tick(t, rate) (rate = drops per second) */
+function tap(L, { x = 960, y = 300, s = 1, col = '#c9cbe8', drop = '#f7be33', fall = 420 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s);
+  sv('rect', { x: -260, y: -60, width: 200, height: 70, rx: 30, fill: fill(defs, col) }, g); sv('rect', { x: -80, y: -60, width: 110, height: 110, rx: 30, fill: fill(defs, col) }, g);
+  sv('rect', { x: -40, y: 30, width: 70, height: 60, rx: 18, fill: fill(defs, dk(col, .15)) }, g); sv('rect', { x: -60, y: -110, width: 70, height: 50, rx: 14, fill: fill(defs, '#ff5fa2') }, g);
+  const ds = []; for (let i = 0; i < 8; i++) ds.push(coin(L, { parent: g, r: 22, col: drop }));
+  g.tick = (t, rate = 1) => ds.forEach((d, i) => { const per = 1 / Math.max(.05, rate); const ph = ((t + i * per) % (8 * per)) / per; const k = ph < 1 ? ph : 2; if (k > 1) { d.setAttribute('opacity', 0); return; } d.setAttribute('opacity', 1); T(d, -5, 100 + k * k * fall, k * 90, .9); });
+  return g;
+}
+
 C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer,
   logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope, gauge, report, card,
-  tee, priceTag, rack, truck, ship, till, shelf };
+  tee, priceTag, rack, truck, ship, till, shelf,
+  lockbox, pool, hourglass, basket, tap };
 })();
