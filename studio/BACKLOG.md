@@ -69,7 +69,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 - Made and scheduled: debt review vs consolidation (main08, 23 Nov), Shoprite story (main09, 25 Nov), bonus/13th cheque tax (main10, 27 Nov), Eskom story (main11, 30 Nov), stokvels (main12, 2 Dec), festive budget (main13, 4 Dec), VBS Mutual Bank story + CODI R100,000 rule (main14, 7 Dec), credit score how-to (main15, 9 Dec), PEP and Mr Price story + cost per wear (main16, 11 Dec)
 
 ## Shorts from main16 (PEP and Mr Price, live 11 Dec 16:00): build at least 3 of 4 as Shorts
-- R60 shirt worn 10 times = R6 a wear; R150 worn 60 times = R2.50 (frame 1: R60 = R6 A WEAR / R150 = R2.50; calc.py).
+- ~~R60 shirt worn 10 times = R6 a wear; R150 worn 60 times = R2.50 (frame 1: R60 = R6 A WEAR / R150 = R2.50; calc.py).~~ USED: Short 039, 13 Dec 2026 (built; also carries the CPA s56(2) six-month repair/replace/refund rule, so the 'Defective goods' Short below needs a new angle or should be skipped).
 - PEP sells 32 items every second (Pepkor IR 2025) and 82% of Pepkor's sales are cash (SENS 24 Nov 2026).
 - Out of R100 of sales, about R41 is left after the goods (gross margin 41.5% / 41.2%); rent, staff, trucks, then profit.
 - Defective goods? 6 months to return them, and you choose repair, replacement or refund (CPA s56(2)).
