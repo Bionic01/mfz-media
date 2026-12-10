@@ -1,0 +1,9 @@
+# Short 039 facts (verified 10 Dec 2026)
+
+Built as a Short (not a re-cut) from main16 (How PEP and Mr Price sell so cheap, live Fri 11 Dec 16:00); full sourcing in `videos/main16_pep_mrprice/facts.md`. Goes out Sun 13 Dec 18:00.
+
+- **Cost per wear (illustration, same as main16):** Shirt A R60, worn 10 times = R6.00 a wear; Shirt B R150, worn 60 times = R2.50 a wear. calc.py re-run 10 Dec 2026. The wear counts are an example, not a test of any product or shop; on screen "Example: an illustration". The shirts are never shown next to a shop logo.
+- **Consumer Protection Act s56(2):** "Within six months after the delivery of any goods to a consumer, the consumer may return the goods to the supplier, without penalty and at the supplier's risk and expense, if the goods fail to satisfy the requirements and standards contemplated in section 55, and the supplier must, at the direction of the consumer, either (a) repair or replace the failed, unsafe or defective goods; or (b) refund to the consumer the price paid". Read 10 Dec 2026 in the National Consumer Commission's Explanatory Note 7 of 2023 (https://thencc.org.za/wp-content/uploads/2023/11/Explanatory-Note-7-of-2023.pdf), which also says the consumer may "choose whether he/she wants repairs or replacement, or whether he/she wants a refund". (acts.co.za page read 8 Dec for main16; not fetchable from this run today.) The voice says "faulty" for goods that fail the s55 standard.
+- **Names:** PEP (owned by Pepkor) and Mr Price (Mr Price Group) unchanged; 10 Dec 2026 search shows both trading under these names (Zawya, BusinessTech, Daily Maverick 2026 coverage). Logos only at "How do PEP and Mr Price sell so cheap?", on white cards, to identify the companies the full story is about.
+
+final check: 10 Dec 2026, all current (CPA s56(2) wording read today, names checked today, arithmetic re-run).

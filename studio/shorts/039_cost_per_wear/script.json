@@ -1,0 +1,47 @@
+[
+ [
+  "hook",
+  "The cheaper shirt can cost you more.",
+  "The cheaper shirt can cost you more."
+ ],
+ [
+  "shirtA",
+  "Shirt A costs R60. It falls apart after 10 wears. That's R6 a wear.",
+  "Shirt A costs 60 rand. It falls apart after 10 wears. That's 6 rand a wear."
+ ],
+ [
+  "shirtB",
+  "Shirt B costs R150, but lasts 60 wears. That's just R2.50 a wear.",
+  "Shirt B costs 150 rand, but lasts 60 wears. That's just 2 rand 50 a wear."
+ ],
+ [
+  "rule",
+  "So before you buy, divide the price by how many times you'll really wear it.",
+  "So before you buy, divide the price by how many times you'll really wear it."
+ ],
+ [
+  "basics",
+  "Basics you hardly use? Buy cheap.",
+  "Basics you hardly use? Buy cheap."
+ ],
+ [
+  "daily",
+  "Things you use every day, like school shoes or a work jacket? Pay for quality.",
+  "Things you use every day, like school shoes or a work jacket? Pay for quality."
+ ],
+ [
+  "law",
+  "And if it's faulty within six months, the law lets you choose a repair, a replacement or a refund.",
+  "And if it's faulty within six months, the law lets you choose a repair, a replacement or a refund."
+ ],
+ [
+  "guide",
+  "How do PEP and Mr Price sell so cheap? Full story on the channel.",
+  "How do PEP and Mr Price sell so cheap? Full story on the channel."
+ ],
+ [
+  "loop",
+  "So next time, remember...",
+  "So next time, remember..."
+ ]
+]

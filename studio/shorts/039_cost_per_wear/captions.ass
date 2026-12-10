@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.79,Cap,,0,0,0,,{\fad(40,0)}The cheaper
+Dialogue: 0,0:00:00.79,0:00:01.75,Cap,,0,0,0,,{\fad(40,0)}shirt can cost
+Dialogue: 0,0:00:01.75,0:00:02.79,Cap,,0,0,0,,{\fad(40,0)}you more.
+Dialogue: 0,0:00:02.79,0:00:04.07,Cap,,0,0,0,,{\fad(40,0)}Shirt A costs
+Dialogue: 0,0:00:04.07,0:00:05.19,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R60.{\c&HDFEEF4&}
+Dialogue: 0,0:00:05.19,0:00:06.07,Cap,,0,0,0,,{\fad(40,0)}It falls apart
+Dialogue: 0,0:00:06.07,0:00:07.43,Cap,,0,0,0,,{\fad(40,0)}after 10 wears.
+Dialogue: 0,0:00:07.43,0:00:08.59,Cap,,0,0,0,,{\fad(40,0)}That's {\c&H33BEF7&}R6{\c&HDFEEF4&} a
+Dialogue: 0,0:00:08.59,0:00:09.27,Cap,,0,0,0,,{\fad(40,0)}wear.
+Dialogue: 0,0:00:09.27,0:00:10.47,Cap,,0,0,0,,{\fad(40,0)}Shirt B costs
+Dialogue: 0,0:00:10.47,0:00:12.71,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R150,{\c&HDFEEF4&} but lasts
+Dialogue: 0,0:00:12.71,0:00:13.83,Cap,,0,0,0,,{\fad(40,0)}60 wears.
+Dialogue: 0,0:00:13.83,0:00:14.39,Cap,,0,0,0,,{\fad(40,0)}That's just
+Dialogue: 0,0:00:14.39,0:00:16.07,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R2.50{\c&HDFEEF4&} a wear.
+Dialogue: 0,0:00:16.07,0:00:16.79,Cap,,0,0,0,,{\fad(40,0)}So before you
+Dialogue: 0,0:00:16.79,0:00:17.91,Cap,,0,0,0,,{\fad(40,0)}buy, divide the
+Dialogue: 0,0:00:17.91,0:00:18.71,Cap,,0,0,0,,{\fad(40,0)}price by how
+Dialogue: 0,0:00:18.71,0:00:19.27,Cap,,0,0,0,,{\fad(40,0)}many times
+Dialogue: 0,0:00:19.27,0:00:19.91,Cap,,0,0,0,,{\fad(40,0)}you'll really
+Dialogue: 0,0:00:19.91,0:00:20.79,Cap,,0,0,0,,{\fad(40,0)}wear it.
+Dialogue: 0,0:00:20.79,0:00:21.39,Cap,,0,0,0,,{\fad(40,0)}Basics you
+Dialogue: 0,0:00:21.39,0:00:22.31,Cap,,0,0,0,,{\fad(40,0)}hardly use?
+Dialogue: 0,0:00:22.31,0:00:23.27,Cap,,0,0,0,,{\fad(40,0)}Buy cheap.
+Dialogue: 0,0:00:23.27,0:00:23.91,Cap,,0,0,0,,{\fad(40,0)}Things you use
+Dialogue: 0,0:00:23.91,0:00:24.79,Cap,,0,0,0,,{\fad(40,0)}every day, like
+Dialogue: 0,0:00:24.79,0:00:25.67,Cap,,0,0,0,,{\fad(40,0)}school shoes or
+Dialogue: 0,0:00:25.67,0:00:26.71,Cap,,0,0,0,,{\fad(40,0)}a work jacket?
+Dialogue: 0,0:00:26.71,0:00:28.11,Cap,,0,0,0,,{\fad(40,0)}Pay for quality.
+Dialogue: 0,0:00:28.11,0:00:28.59,Cap,,0,0,0,,{\fad(40,0)}And if it's
+Dialogue: 0,0:00:28.59,0:00:29.31,Cap,,0,0,0,,{\fad(40,0)}faulty within
+Dialogue: 0,0:00:29.31,0:00:30.23,Cap,,0,0,0,,{\fad(40,0)}six months, the
+Dialogue: 0,0:00:30.23,0:00:30.87,Cap,,0,0,0,,{\fad(40,0)}law lets you
+Dialogue: 0,0:00:30.87,0:00:31.86,Cap,,0,0,0,,{\fad(40,0)}choose a repair,
+Dialogue: 0,0:00:31.86,0:00:32.95,Cap,,0,0,0,,{\fad(40,0)}a replacement or
+Dialogue: 0,0:00:32.95,0:00:33.99,Cap,,0,0,0,,{\fad(40,0)}a refund.
+Dialogue: 0,0:00:33.99,0:00:34.71,Cap,,0,0,0,,{\fad(40,0)}How do PEP and
+Dialogue: 0,0:00:34.71,0:00:35.91,Cap,,0,0,0,,{\fad(40,0)}Mr Price sell so
+Dialogue: 0,0:00:35.91,0:00:36.55,Cap,,0,0,0,,{\fad(40,0)}cheap?
+Dialogue: 0,0:00:36.55,0:00:37.19,Cap,,0,0,0,,{\fad(40,0)}Full story on
+Dialogue: 0,0:00:37.19,0:00:38.07,Cap,,0,0,0,,{\fad(40,0)}the channel.
+Dialogue: 0,0:00:38.07,0:00:39.19,Cap,,0,0,0,,{\fad(40,0)}So next time,
+Dialogue: 0,0:00:39.19,0:00:40.20,Cap,,0,0,0,,{\fad(40,0)}remember...
