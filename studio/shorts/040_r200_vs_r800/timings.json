@@ -1,0 +1,76 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 11 Dec 2026",
+ "duration": 40.38,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 3.99,
+   "n": 8,
+   "text": "Same R10,000. One earns four times more."
+  },
+  {
+   "key": "savings",
+   "start": 4.23,
+   "end": 9.79,
+   "n": 14,
+   "text": "In Capitec's everyday savings, at 2%, a year earns you about R200."
+  },
+  {
+   "key": "fixed",
+   "start": 9.99,
+   "end": 15.55,
+   "n": 16,
+   "text": "In a 12-month fixed deposit at around 8%, the same money earns about R800."
+  },
+  {
+   "key": "catch",
+   "start": 15.75,
+   "end": 18.95,
+   "n": 10,
+   "text": "The catch? It's locked away until the year is up."
+  },
+  {
+   "key": "rule",
+   "start": 19.03,
+   "end": 21.19,
+   "n": 9,
+   "text": "So match your money to when you'll need it."
+  },
+  {
+   "key": "split",
+   "start": 21.47,
+   "end": 26.23,
+   "n": 15,
+   "text": "Emergency money stays where you can reach it. Money for next year can work harder."
+  },
+  {
+   "key": "codi",
+   "start": 26.35,
+   "end": 30.47,
+   "n": 11,
+   "text": "Both are bank deposits, insured up to R100,000 per bank."
+  },
+  {
+   "key": "check",
+   "start": 30.63,
+   "end": 33.51,
+   "n": 11,
+   "text": "Rates change, so check the rate on the day you sign."
+  },
+  {
+   "key": "guide",
+   "start": 33.59,
+   "end": 37.83,
+   "n": 11,
+   "text": "Savings, money market or fixed deposit? Full guide on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 37.91,
+   "end": 39.83,
+   "n": 6,
+   "text": "Because the same money can earn..."
+  }
+ ]
+}

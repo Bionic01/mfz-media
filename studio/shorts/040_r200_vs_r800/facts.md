@@ -1,0 +1,12 @@
+# Short 040 facts (verified 11 Dec 2026)
+
+Built as a Short (not a re-cut) from main17 (Savings account vs money market vs fixed deposit, live Mon 14 Dec 16:00); full sourcing in `videos/main17_savings_vs_fixed/facts.md`. Goes out Mon 14 Dec 18:00, two hours after main17, and points to it.
+
+- **Everyday savings, about R200:** Capitec "Access anytime savings plan", R0-R24,999: 2.00% nominal / 2.02% effective; "effective as of 03 July 2026" (https://www.capitecbank.co.za/global-one/save/rates-and-fees, read 11 Dec 2026). R10,000 for 12 months at 2.00% NACM = R201.84 (calc.py) -> "about R200". On screen: "Everyday savings, under R25 000" and "Capitec rate effective 3 Jul 2026".
+- **12-month fixed deposit, about R800:** example rate of 8.00% effective (7.72% nominal), Investec "12-Month Fixed Deposit Specials (Individuals)", under 55, "Last Updated: 10 December 2026" (https://www.investec.com/en_za/savings-accounts/daily-rates.html, copy of 10 Dec 2026 read 11 Dec). The Investec special likely needs more than R10,000 (its standard table starts at R100,000), so, as in main17, the voice says "around 8 percent" and the screen says "Example rate: about 8% effective at some banks this month. Smaller deposits can earn less." Investec is not named or shown. R10,000 x 8.00% = R800.00 -> "about R800". Ratio 3.96x -> "four times".
+- **Not checked today:** Capitec's own 12-month fixed-term rate for R10,000 (its rate table loads dynamically, as on 10 Dec), FNB's (same). So the 8% is never attached to Capitec, and the Capitec logo is only on the everyday-savings shot.
+- **Locked away:** Capitec fixed-term savings: "Your money becomes available on the maturity date" (main17 facts, 10 Dec; single-deposit page re-read 11 Dec: "Minimum deposit amount of R10 000", "6 – 60 months"). On screen: "paid out on the maturity date".
+- **Insured up to R100,000 per bank:** CODI FAQ: "Qualifying depositors are covered up to a maximum amount of R100 000 per depositor per bank"; covers savings, notice, term (fixed) deposits (read 10 Dec for main17; 11 Dec search shows the same SARB FAQ and no change). On screen "Deposit insurance: CODI (SARB)".
+- **Logo:** Capitec (Rodney's Drive file capitec.png, gitignored in img/), on a white card only while the voice names Capitec's everyday savings.
+
+final check: 11 Dec 2026, all current (Capitec rates page re-read today, still effective 3 Jul 2026; Investec daily rates last updated 10 Dec 2026; CODI R100,000 unchanged; arithmetic re-run in calc.py).
