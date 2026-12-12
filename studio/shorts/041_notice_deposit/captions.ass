@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.27,Cap,,0,0,0,,{\fad(40,0)}Same bank.
+Dialogue: 0,0:00:01.27,0:00:02.15,Cap,,0,0,0,,{\fad(40,0)}More than three
+Dialogue: 0,0:00:02.15,0:00:03.35,Cap,,0,0,0,,{\fad(40,0)}times the rate.
+Dialogue: 0,0:00:03.35,0:00:04.39,Cap,,0,0,0,,{\fad(40,0)}At Capitec,
+Dialogue: 0,0:00:04.39,0:00:05.35,Cap,,0,0,0,,{\fad(40,0)}everyday savings
+Dialogue: 0,0:00:05.35,0:00:07.03,Cap,,0,0,0,,{\fad(40,0)}under {\c&H33BEF7&}R25 000{\c&HDFEEF4&}
+Dialogue: 0,0:00:07.03,0:00:08.39,Cap,,0,0,0,,{\fad(40,0)}pays {\c&H33BEF7&}2%.{\c&HDFEEF4&}
+Dialogue: 0,0:00:08.39,0:00:09.59,Cap,,0,0,0,,{\fad(40,0)}A 32-day notice
+Dialogue: 0,0:00:09.59,0:00:10.47,Cap,,0,0,0,,{\fad(40,0)}deposit pays
+Dialogue: 0,0:00:10.47,0:00:12.39,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}6.45%.{\c&HDFEEF4&}
+Dialogue: 0,0:00:12.39,0:00:12.71,Cap,,0,0,0,,{\fad(40,0)}The only
+Dialogue: 0,0:00:12.71,0:00:13.59,Cap,,0,0,0,,{\fad(40,0)}difference?
+Dialogue: 0,0:00:13.59,0:00:14.19,Cap,,0,0,0,,{\fad(40,0)}You tell the
+Dialogue: 0,0:00:14.19,0:00:15.39,Cap,,0,0,0,,{\fad(40,0)}bank 32 days
+Dialogue: 0,0:00:15.39,0:00:16.03,Cap,,0,0,0,,{\fad(40,0)}before you take
+Dialogue: 0,0:00:16.03,0:00:17.03,Cap,,0,0,0,,{\fad(40,0)}your money out.
+Dialogue: 0,0:00:17.03,0:00:18.39,Cap,,0,0,0,,{\fad(40,0)}On {\c&H33BEF7&}R10 000{\c&HDFEEF4&} for a
+Dialogue: 0,0:00:18.39,0:00:19.11,Cap,,0,0,0,,{\fad(40,0)}year, that's
+Dialogue: 0,0:00:19.11,0:00:20.79,Cap,,0,0,0,,{\fad(40,0)}about {\c&H33BEF7&}R660{\c&HDFEEF4&}
+Dialogue: 0,0:00:20.79,0:00:21.59,Cap,,0,0,0,,{\fad(40,0)}instead of about
+Dialogue: 0,0:00:21.59,0:00:22.55,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R200.{\c&HDFEEF4&}
+Dialogue: 0,0:00:22.55,0:00:23.35,Cap,,0,0,0,,{\fad(40,0)}So it suits
+Dialogue: 0,0:00:23.35,0:00:23.91,Cap,,0,0,0,,{\fad(40,0)}money you can
+Dialogue: 0,0:00:23.91,0:00:24.55,Cap,,0,0,0,,{\fad(40,0)}plan a month
+Dialogue: 0,0:00:24.55,0:00:25.35,Cap,,0,0,0,,{\fad(40,0)}ahead:
+Dialogue: 0,0:00:25.35,0:00:26.23,Cap,,0,0,0,,{\fad(40,0)}school fees, a
+Dialogue: 0,0:00:26.23,0:00:27.11,Cap,,0,0,0,,{\fad(40,0)}trip, next
+Dialogue: 0,0:00:27.11,0:00:27.99,Cap,,0,0,0,,{\fad(40,0)}year's bills.
+Dialogue: 0,0:00:27.99,0:00:28.79,Cap,,0,0,0,,{\fad(40,0)}But not your
+Dialogue: 0,0:00:28.79,0:00:29.99,Cap,,0,0,0,,{\fad(40,0)}emergency money.
+Dialogue: 0,0:00:29.99,0:00:30.95,Cap,,0,0,0,,{\fad(40,0)}A burst geyser
+Dialogue: 0,0:00:30.95,0:00:31.99,Cap,,0,0,0,,{\fad(40,0)}won't wait 32
+Dialogue: 0,0:00:31.99,0:00:32.71,Cap,,0,0,0,,{\fad(40,0)}days.
+Dialogue: 0,0:00:32.71,0:00:33.47,Cap,,0,0,0,,{\fad(40,0)}Rates move with
+Dialogue: 0,0:00:33.47,0:00:34.39,Cap,,0,0,0,,{\fad(40,0)}the market, so
+Dialogue: 0,0:00:34.39,0:00:34.95,Cap,,0,0,0,,{\fad(40,0)}check them on
+Dialogue: 0,0:00:34.95,0:00:35.75,Cap,,0,0,0,,{\fad(40,0)}the day you open
+Dialogue: 0,0:00:35.75,0:00:36.31,Cap,,0,0,0,,{\fad(40,0)}one.
+Dialogue: 0,0:00:36.31,0:00:37.59,Cap,,0,0,0,,{\fad(40,0)}Savings, notice
+Dialogue: 0,0:00:37.59,0:00:38.07,Cap,,0,0,0,,{\fad(40,0)}or fixed
+Dialogue: 0,0:00:38.07,0:00:38.87,Cap,,0,0,0,,{\fad(40,0)}deposit?
+Dialogue: 0,0:00:38.87,0:00:39.55,Cap,,0,0,0,,{\fad(40,0)}Full guide on
+Dialogue: 0,0:00:39.55,0:00:40.39,Cap,,0,0,0,,{\fad(40,0)}the channel.
+Dialogue: 0,0:00:40.39,0:00:41.72,Cap,,0,0,0,,{\fad(40,0)}So remember:

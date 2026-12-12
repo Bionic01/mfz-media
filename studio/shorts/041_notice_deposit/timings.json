@@ -1,0 +1,76 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 12 Dec 2026",
+ "duration": 41.82,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 3.15,
+   "n": 8,
+   "text": "Same bank. More than three times the rate."
+  },
+  {
+   "key": "sav",
+   "start": 3.35,
+   "end": 8.31,
+   "n": 10,
+   "text": "At Capitec, everyday savings under R25,000 pays 2%."
+  },
+  {
+   "key": "notice",
+   "start": 8.39,
+   "end": 12.31,
+   "n": 7,
+   "text": "A 32-day notice deposit pays 6.45%."
+  },
+  {
+   "key": "diff",
+   "start": 12.39,
+   "end": 16.95,
+   "n": 15,
+   "text": "The only difference? You tell the bank 32 days before you take your money out."
+  },
+  {
+   "key": "money",
+   "start": 17.03,
+   "end": 22.47,
+   "n": 14,
+   "text": "On R10,000 for a year, that's about R660 instead of about R200."
+  },
+  {
+   "key": "plan",
+   "start": 22.55,
+   "end": 27.83,
+   "n": 17,
+   "text": "So it suits money you can plan a month ahead: school fees, a trip, next year's bills."
+  },
+  {
+   "key": "emerg",
+   "start": 27.99,
+   "end": 32.51,
+   "n": 12,
+   "text": "But not your emergency money. A burst geyser won't wait 32 days."
+  },
+  {
+   "key": "check",
+   "start": 32.71,
+   "end": 35.99,
+   "n": 14,
+   "text": "Rates move with the market, so check them on the day you open one."
+  },
+  {
+   "key": "guide",
+   "start": 36.31,
+   "end": 39.99,
+   "n": 10,
+   "text": "Savings, notice or fixed deposit? Full guide on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 40.39,
+   "end": 41.27,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}
