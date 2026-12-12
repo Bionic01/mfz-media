@@ -71,7 +71,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 ## Shorts from main17 (savings vs money market vs fixed deposit, live 14 Dec 16:00): build at least 3 of 4 as Shorts
 - ~~Same R10,000 for a year: R200 in everyday savings, R800 in a 12-month fixed deposit (frame 1: R200 VS R800 / SAME R10 000; calc.py; Capitec 2.00% eff. 3 Jul 2026, 8.00% effective example).~~ USED: Short 040, 14 Dec 2026 (built; also carries 'match money to when you need it' and CODI R100,000 per bank, so the CODI money-market-fund Short below needs the fund-vs-account angle, not the R100,000 line).
 - A money market FUND is not a bank deposit: CODI doesn't cover it (CODI FAQ; Allan Gray 'not a bank deposit account'); a money market ACCOUNT at a bank is covered.
-- 32 days' notice = more than 3x the rate at the same bank (Capitec 2.00% vs 6.45% under R25,000).
+- ~~32 days' notice = more than 3x the rate at the same bank (Capitec 2.00% vs 6.45% under R25,000).~~ USED: Short 041, 15 Dec 2026 (built; R10,000 a year about R200 vs R660; also says 'not your emergency money'). Next Short should switch topic (2 savings Shorts in a row).
 - Nominal vs effective: 7.72% paid monthly = 8.00% a year (calc.py); always compare effective with effective.
 - Re-check every rate on the day (Capitec page date, Satrix MDD month, Investec daily rates).
 
