@@ -1,0 +1,33 @@
+{
+ "duration": 498.93,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_boom",
+   "start": 63.88
+  },
+  {
+   "key": "ch2_fall",
+   "start": 140.084
+  },
+  {
+   "key": "ch3_split",
+   "start": 181.284
+  },
+  {
+   "key": "ch4_why",
+   "start": 262.971
+  },
+  {
+   "key": "ch5_today",
+   "start": 315.931
+  },
+  {
+   "key": "ch6_you",
+   "start": 382.411
+  }
+ ]
+}

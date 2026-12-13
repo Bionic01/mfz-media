@@ -627,8 +627,47 @@ function tap(L, { x = 960, y = 300, s = 1, col = '#c9cbe8', drop = '#f7be33', fa
   return g;
 }
 
+// ---------------- added 13 Dec 2026 (main18 African Bank): lender-failure props ----------------
+/** a generic sofa (furniture-chain stories; never a real product). g.tick(t) bounces the cushions softly */
+function sofa(L, { x = 960, y = 880, s = 1, col = '#ff5fa2', w = 760 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, w * .62, 30, .35);
+  [-w / 2 + 40, w / 2 - 40].forEach(fx => sv('rect', { x: fx - 16, y: -40, width: 32, height: 40, rx: 10, fill: dk(col, .5) }, g));
+  sv('rect', { x: -w / 2 + 60, y: -400, width: w - 120, height: 260, rx: 70, fill: fill(defs, dk(col, .08)) }, g);
+  const cush = [0, 1, 2].map(i => sv('rect', { x: -w / 2 + 90 + i * (w - 180) / 3, y: -210, width: (w - 180) / 3 - 14, height: 100, rx: 40, fill: fill(defs, lit(col, .12)) }, g));
+  sv('rect', { x: -w / 2 + 50, y: -140, width: w - 100, height: 110, rx: 40, fill: fill(defs, col) }, g);
+  [-1, 1].forEach(k => sv('rect', { x: k < 0 ? -w / 2 : w / 2 - 120, y: -300, width: 120, height: 270, rx: 56, fill: fill(defs, dk(col, .12)) }, g));
+  sv('rect', { x: -w / 2 + 80, y: -392, width: w - 160, height: 18, rx: 9, fill: lit(col, .45), opacity: .5 }, g);
+  g.tick = t => cush.forEach((c, i) => c.setAttribute('transform', `translate(0,${(Math.sin(t * 2 + i * 1.3) * 3).toFixed(2)})`)); return g;
+}
+/** a bank front that splits into two halves (good bank / bad bank). g.split(q) 0..1 slides them apart; labels on each half */
+function splitBank(L, { x = 960, y = 900, s = 1, w = 760, h = 520, good = '#3fe6c8', bad = '#ff3d5a', gap = 520, la = 'GOOD BANK', lb = 'BAD BANK' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, w * .7, 30, .3);
+  const half = (side) => { const hg = sv('g', {}, g); const cp = C.uid('sb'); const cl = sv('clipPath', { id: cp }, defs);
+    sv('rect', { x: side < 0 ? -w : 0, y: -h - 300, width: w, height: h + 400 }, cl); const inner = sv('g', { 'clip-path': `url(#${cp})` }, hg);
+    const col = side < 0 ? bad : good;
+    sv('rect', { x: -w / 2, y: -h, width: w, height: h - 50, rx: 12, fill: fill(defs, '#e9e4ff') }, inner);
+    sv('path', { d: `M${-w / 2 - 50},${-h + 6} L0,${-h - 170} L${w / 2 + 50},${-h + 6}Z`, fill: fill(defs, col) }, inner);
+    for (let i = 0; i < 5; i++) { const cx = -w * .4 + i * w * .2; sv('rect', { x: cx - 22, y: -h + 90, width: 44, height: h - 160, rx: 16, fill: fill(defs, '#f7f5ff') }, inner); }
+    sv('rect', { x: -w / 2 - 30, y: -50, width: w + 60, height: 50, rx: 10, fill: fill(defs, '#b9b3da') }, inner);
+    const lab = sv('g', {}, hg); sv('rect', { x: (side < 0 ? -w / 2 + 30 : 30), y: -h + 20, width: w / 2 - 60, height: 64, rx: 18, fill: col }, lab);
+    txt(lab, side < 0 ? lb : la, { x: side < 0 ? -w / 4 : w / 4, y: -h + 66, 'font-size': 44, fill: '#fff', 'letter-spacing': 2 }); return { hg, lab }; };
+  const A = half(-1), B = half(1);
+  g.split = q => { const k = E.ioC(clamp(q)); A.hg.setAttribute('transform', `translate(${(-k * gap / 2).toFixed(1)},0) rotate(${(-k * 3).toFixed(2)},0,0)`); B.hg.setAttribute('transform', `translate(${(k * gap / 2).toFixed(1)},0)`);
+    A.lab.setAttribute('opacity', clamp(k * 3 - 1)); B.lab.setAttribute('opacity', clamp(k * 3 - 1)); };
+  g.split(0); return g;
+}
+/** ball and chain (a debt that follows you): attach near a figure's foot at (x,y); g.tick(t, drag) swings the links */
+function ballChain(L, { x = 960, y = 900, s = 1, col = '#3a3f6a', label = '' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const links = []; for (let i = 0; i < 6; i++) links.push(sv('ellipse', { rx: 20, ry: 12, fill: 'none', stroke: lit(col, .3), 'stroke-width': 9 }, g));
+  const ball = sv('g', {}, g); groundShadow(ball, defs, 0, 70, 90, 16, .35); sv('circle', { cx: 0, cy: 0, r: 78, fill: ballFill(defs, col) }, ball);
+  if (label) txt(ball, label, { x: 0, y: 14, 'font-size': 40, fill: '#fff' });
+  g.tick = (t, drag = 0) => { const bx = 200 + Math.sin(t * 1.4) * 6 + drag, by = -10; T(ball, bx, by, Math.sin(t) * 4); links.forEach((l, i) => { const u = (i + .5) / 6; l.setAttribute('cx', (u * (bx - 70)).toFixed(1)); l.setAttribute('cy', (Math.sin(u * Math.PI) * 26 + u * by).toFixed(1)); l.setAttribute('transform', `rotate(${i % 2 ? 0 : 90} ${(u * (bx - 70)).toFixed(1)} ${(Math.sin(u * Math.PI) * 26 + u * by).toFixed(1)})`); }); };
+  g.tick(0); return g;
+}
+
 C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer,
   logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope, gauge, report, card,
   tee, priceTag, rack, truck, ship, till, shelf,
-  lockbox, pool, hourglass, basket, tap };
+  lockbox, pool, hourglass, basket, tap,
+  sofa, splitBank, ballChain };
 })();
