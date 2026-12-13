@@ -82,7 +82,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 - Defective goods? 6 months to return them, and you choose repair, replacement or refund (CPA s56(2)).
 
 ## Shorts from main15 (credit score, live 9 Dec 16:00)
-- Built: same R50,000 loan, R375 a month more (frame 1: BAD RECORD = +R375 A MONTH; calc.py: R1,564.34 vs R1,189.50).
+- ~~Built: same R50,000 loan, R375 a month more (frame 1: BAD RECORD = +R375 A MONTH; calc.py: R1,564.34 vs R1,189.50).~~ USED: Short 042, 16 Dec 2026 (built; also carries 'one free report a year from every bureau', so the free-report Short below needs the 77%-free / NCR angle or should be skipped). Next Short can stay on credit (2nd) or switch.
 - Built: a paid judgment must leave your record within 7 days of proof (GN R144, 2014).
 - Built: free credit report from every bureau every 12 months; 77% of reports in Apr-Jun 2025 were free (NCR).
 - Re-cut only if it stands alone: 'On a R10,000 credit card, that's R3,000 or less' (Experian's 30% rule).
