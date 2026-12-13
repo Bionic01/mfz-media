@@ -47,7 +47,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 11. MADE (main15, Wed 9 Dec, scheduled) ~~**HOW-TO: Your credit score in South Africa: how to check it free and how to improve it.** Moved up 15 Nov ("check credit score free" is an in-demand search; debt stress before December: TransUnion Q2 2026, 39% expect to miss a payment). Suggested slot: **Fri 11 Dec**.~~
 12. MADE (main16, Fri 11 Dec, scheduled) ~~**STORY: How Pep and Mr Price sell so cheap.** Suggested slot: **Mon 14 Dec** (festive shopping). (Pep's owner Pepkor plans a bank launch in 2027: News24 31 Mar 2026; verify.) Lesson: how to tell cheap from good value.~~
 13. MADE (main17, Mon 14 Dec, scheduled) ~~**HOW-TO: Savings account vs money market vs fixed deposit: where your cash earns most (SA).** Suggested slot: **Wed 16 Dec** (bonus season). Use the rates on the day (after the 19 Nov decision) and say what deposit insurance (CODI) covers (R100,000 per person per bank; verify on the SARB site). Worked example: R10,000 for a year in each.~~
-14. **STORY: African Bank: how a lender collapsed, and the lesson for borrowers.** (Still African Bank; IPO pushed back to about 2028: verify.)
+14. MADE (main18, Wed 16 Dec, scheduled) ~~**STORY: African Bank: how a lender collapsed, and the lesson for borrowers.**~~
 15. **HOW-TO: Car finance and balloon payments: the trap, explained with real numbers (SA).** Work out the instalment and total cost with and without a 30% balloon in python at the prime rate on the day. Search phrases: "balloon payment", "car finance South Africa", "vehicle finance calculator". Assets: the dealership photo from the repo-rate video.
 16. **STORY: How GoTyme Bank (formerly TymeBank) grew with no branches.** Rebrand made official by a SARB notice on 13 Apr 2026 (Financial Afrik); check the latest customer numbers. Lesson: how to compare bank accounts on fees.
 17. **HOW-TO: Medical aid vs hospital plan vs gap cover: what you actually need (SA).** Before the January premium increases if a slot allows. Use the Council for Medical Schemes as the primary source.
@@ -73,7 +73,13 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 
 ## Published long videos (don't repeat)
 - TFSA complete guide (main01), two-pot retirement system (main02), emergency fund from zero (main03, 11 Nov 2026), Capitec story + bank fees (main04, 13 Nov 2026), Black Friday and store cards (main05, 16 Nov 2026), the repo rate explained (main06, 18 Nov 2026), Steinhoff story (main07, 20 Nov 2026)
-- Made and scheduled: debt review vs consolidation (main08, 23 Nov), Shoprite story (main09, 25 Nov), bonus/13th cheque tax (main10, 27 Nov), Eskom story (main11, 30 Nov), stokvels (main12, 2 Dec), festive budget (main13, 4 Dec), VBS Mutual Bank story + CODI R100,000 rule (main14, 7 Dec), credit score how-to (main15, 9 Dec), PEP and Mr Price story + cost per wear (main16, 11 Dec), savings vs money market vs fixed deposit (main17, 14 Dec)
+- Made and scheduled: debt review vs consolidation (main08, 23 Nov), Shoprite story (main09, 25 Nov), bonus/13th cheque tax (main10, 27 Nov), Eskom story (main11, 30 Nov), stokvels (main12, 2 Dec), festive budget (main13, 4 Dec), VBS Mutual Bank story + CODI R100,000 rule (main14, 7 Dec), credit score how-to (main15, 9 Dec), PEP and Mr Price story + cost per wear (main16, 11 Dec), savings vs money market vs fixed deposit (main17, 14 Dec), African Bank story + 'your debt follows you' (main18, 16 Dec)
+
+## Shorts from main18 (African Bank, live 16 Dec 16:00): build at least 3 of 4 as Shorts
+- Built: the bank collapsed, savers got every rand back, borrowers still owed every rand (frame 1: SAVERS: EVERY RAND / BORROWERS: STILL OWED; SARB 10 Aug 2014 'full value'; African Bank 2015 'no one was released').
+- Built: same R20,000 loan, 3 years R29,900 vs 5 years R37,500 at the 28.25% cap (frame 1: LOWER INSTALMENT = R7,600 MORE; calc.py).
+- Built: R17 billion of bad loans bought for R7 billion (SARB Governor 10 Aug 2014): what a 'bad bank' is.
+- Re-cut only if it stands alone: 'Your debt follows you' (6:24-6:42).
 
 ## Shorts from main17 (savings vs money market vs fixed deposit, live 14 Dec 16:00): build at least 3 of 4 as Shorts
 - ~~Same R10,000 for a year: R200 in everyday savings, R800 in a 12-month fixed deposit (frame 1: R200 VS R800 / SAME R10 000; calc.py; Capitec 2.00% eff. 3 Jul 2026, 8.00% effective example).~~ USED: Short 040, 14 Dec 2026 (built; also carries 'match money to when you need it' and CODI R100,000 per bank, so the CODI money-market-fund Short below needs the fund-vs-account angle, not the R100,000 line).
