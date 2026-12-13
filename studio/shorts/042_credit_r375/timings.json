@@ -1,0 +1,69 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 13 Dec 2026",
+ "duration": 46.46,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.55,
+   "n": 7,
+   "text": "Same loan. R375 more, every month."
+  },
+  {
+   "key": "loan",
+   "start": 4.79,
+   "end": 7.75,
+   "n": 8,
+   "text": "Say you borrow R50,000 over five years."
+  },
+  {
+   "key": "good",
+   "start": 8.07,
+   "end": 14.79,
+   "n": 16,
+   "text": "With a clean record, say the lender charges 15%. That's about R1,190 a month."
+  },
+  {
+   "key": "bad",
+   "start": 15.19,
+   "end": 24.55,
+   "n": 19,
+   "text": "With a bad record, it can charge the legal maximum: 28.25% today. That's about R1,565 a month."
+  },
+  {
+   "key": "diff",
+   "start": 24.87,
+   "end": 32.55,
+   "n": 12,
+   "text": "About R375 more every month. Over five years, about R22,500."
+  },
+  {
+   "key": "why",
+   "start": 32.59,
+   "end": 36.23,
+   "n": 11,
+   "text": "Lenders read your credit record to decide how risky you are."
+  },
+  {
+   "key": "free",
+   "start": 36.31,
+   "end": 41.43,
+   "n": 17,
+   "text": "And you can check yours for free: every credit bureau gives you one free report a year."
+  },
+  {
+   "key": "guide",
+   "start": 41.51,
+   "end": 44.87,
+   "n": 12,
+   "text": "How to check it and fix it? Full guide on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 44.95,
+   "end": 45.91,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}

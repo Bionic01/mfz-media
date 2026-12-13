@@ -1,0 +1,53 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.07,Cap,,0,0,0,,{\fad(40,0)}Same loan.
+Dialogue: 0,0:00:01.07,0:00:03.91,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R375{\c&HDFEEF4&} more, every
+Dialogue: 0,0:00:03.91,0:00:04.79,Cap,,0,0,0,,{\fad(40,0)}month.
+Dialogue: 0,0:00:04.79,0:00:05.59,Cap,,0,0,0,,{\fad(40,0)}Say you borrow
+Dialogue: 0,0:00:05.59,0:00:06.95,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R50 000{\c&HDFEEF4&} over
+Dialogue: 0,0:00:06.95,0:00:08.07,Cap,,0,0,0,,{\fad(40,0)}five years.
+Dialogue: 0,0:00:08.07,0:00:08.63,Cap,,0,0,0,,{\fad(40,0)}With a clean
+Dialogue: 0,0:00:08.63,0:00:09.59,Cap,,0,0,0,,{\fad(40,0)}record, say the
+Dialogue: 0,0:00:09.59,0:00:10.39,Cap,,0,0,0,,{\fad(40,0)}lender charges
+Dialogue: 0,0:00:10.39,0:00:11.75,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}15%.{\c&HDFEEF4&}
+Dialogue: 0,0:00:11.75,0:00:12.39,Cap,,0,0,0,,{\fad(40,0)}That's about
+Dialogue: 0,0:00:12.39,0:00:15.19,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R1 190{\c&HDFEEF4&} a month.
+Dialogue: 0,0:00:15.19,0:00:15.83,Cap,,0,0,0,,{\fad(40,0)}With a bad
+Dialogue: 0,0:00:15.83,0:00:16.87,Cap,,0,0,0,,{\fad(40,0)}record, it can
+Dialogue: 0,0:00:16.87,0:00:17.67,Cap,,0,0,0,,{\fad(40,0)}charge the legal
+Dialogue: 0,0:00:17.67,0:00:18.55,Cap,,0,0,0,,{\fad(40,0)}maximum:
+Dialogue: 0,0:00:18.55,0:00:21.19,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}28.25%{\c&HDFEEF4&} today.
+Dialogue: 0,0:00:21.19,0:00:21.83,Cap,,0,0,0,,{\fad(40,0)}That's about
+Dialogue: 0,0:00:21.83,0:00:24.87,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R1 565{\c&HDFEEF4&} a month.
+Dialogue: 0,0:00:24.87,0:00:27.51,Cap,,0,0,0,,{\fad(40,0)}About {\c&H33BEF7&}R375{\c&HDFEEF4&} more
+Dialogue: 0,0:00:27.51,0:00:28.55,Cap,,0,0,0,,{\fad(40,0)}every month.
+Dialogue: 0,0:00:28.55,0:00:29.91,Cap,,0,0,0,,{\fad(40,0)}Over five years,
+Dialogue: 0,0:00:29.91,0:00:32.59,Cap,,0,0,0,,{\fad(40,0)}about {\c&H33BEF7&}R22 500.{\c&HDFEEF4&}
+Dialogue: 0,0:00:32.59,0:00:33.35,Cap,,0,0,0,,{\fad(40,0)}Lenders read
+Dialogue: 0,0:00:33.35,0:00:33.83,Cap,,0,0,0,,{\fad(40,0)}your credit
+Dialogue: 0,0:00:33.83,0:00:34.79,Cap,,0,0,0,,{\fad(40,0)}record to decide
+Dialogue: 0,0:00:34.79,0:00:35.67,Cap,,0,0,0,,{\fad(40,0)}how risky you
+Dialogue: 0,0:00:35.67,0:00:36.31,Cap,,0,0,0,,{\fad(40,0)}are.
+Dialogue: 0,0:00:36.31,0:00:36.71,Cap,,0,0,0,,{\fad(40,0)}And you can
+Dialogue: 0,0:00:36.71,0:00:37.43,Cap,,0,0,0,,{\fad(40,0)}check yours for
+Dialogue: 0,0:00:37.43,0:00:38.15,Cap,,0,0,0,,{\fad(40,0)}free:
+Dialogue: 0,0:00:38.15,0:00:38.83,Cap,,0,0,0,,{\fad(40,0)}every credit
+Dialogue: 0,0:00:38.83,0:00:39.67,Cap,,0,0,0,,{\fad(40,0)}bureau gives you
+Dialogue: 0,0:00:39.67,0:00:40.63,Cap,,0,0,0,,{\fad(40,0)}one free report
+Dialogue: 0,0:00:40.63,0:00:41.51,Cap,,0,0,0,,{\fad(40,0)}a year.
+Dialogue: 0,0:00:41.51,0:00:42.31,Cap,,0,0,0,,{\fad(40,0)}How to check it
+Dialogue: 0,0:00:42.31,0:00:43.35,Cap,,0,0,0,,{\fad(40,0)}and fix it?
+Dialogue: 0,0:00:43.35,0:00:44.03,Cap,,0,0,0,,{\fad(40,0)}Full guide on
+Dialogue: 0,0:00:44.03,0:00:44.95,Cap,,0,0,0,,{\fad(40,0)}the channel.
+Dialogue: 0,0:00:44.95,0:00:46.36,Cap,,0,0,0,,{\fad(40,0)}So remember:
