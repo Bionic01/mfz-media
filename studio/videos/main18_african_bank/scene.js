@@ -550,8 +550,8 @@ cut(N('there was no evidence of fraud', 277.5), 'magenta', { ground: 'none', cam
 }, (s, lt) => { L5.pop(s.d, lt, 0, { bob: 3 }); s.st.set(lt, s.k - .1); s.c.set(lt, s.k + .4); });
 
 cut(N('thats important', 279.6), 'magenta', { ground: 'none', cam: { z0: 1.0, z1: 1.1 }, stars: 60 }, (S, at, a) => {
-  const b = big(S, 'THIS WASN’T THEFT', { x: 960, y: 480, size: 150, color: '#fff' }); return { b, k: at('theft') };
-}, (s, lt) => { s.b.set(lt, s.k - .5); });
+  const v = L5.vault(S.sub, { x: 960, y: 640, s: .9 }); const c = chip(S, 'THAT’S IMPORTANT', 960, 300, GOLD, 56); const b = big(S, 'THIS WASN’T THEFT', { x: 960, y: 180, size: 130, color: '#fff' }); return { v, c, b, k: at('theft') };
+}, (s, lt, t) => { L5.pop(s.v, lt, 0, { bob: 3 }); s.v.tick(t, lt * 20); s.c.set(lt, .05, s.k - .7); s.b.set(lt, s.k - .5); });
 
 cut(N('what he found was bad lending', 282.2), 'ember', { ground: 'none', cam: { z0: 1.08, z1: 1.0 }, stars: 40 }, (S, at, a) => {
   const ds = [0, 1, 2].map(i => loan(S.sub, { x: 520 + i * 440, y: 600, s: .7, amt: '', col: RED })); const b = big(S, 'BAD LENDING', { x: 960, y: 170, size: 140, color: GOLD }); return { ds, b, k: at('bad lending') };
