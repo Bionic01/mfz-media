@@ -1,0 +1,76 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 14 Dec 2026",
+ "duration": 48.14,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 2.79,
+   "n": 6,
+   "text": "The bank collapsed. The loans didn't."
+  },
+  {
+   "key": "when",
+   "start": 3.19,
+   "end": 7.47,
+   "n": 9,
+   "text": "In August 2014, African Bank was placed under curatorship."
+  },
+  {
+   "key": "savers",
+   "start": 7.67,
+   "end": 13.63,
+   "n": 19,
+   "text": "If you had savings there, you got every rand back. Deposits moved to a new bank at full value."
+  },
+  {
+   "key": "borrow",
+   "start": 13.83,
+   "end": 20.67,
+   "n": 22,
+   "text": "If you had a loan there, you still owed every rand. The Reserve Bank said there was no payment holiday for anyone."
+  },
+  {
+   "key": "example",
+   "start": 20.87,
+   "end": 29.11,
+   "n": 21,
+   "text": "So with R8,000 saved and a R20,000 loan, you'd keep your R8,000, and still repay the R20,000, with interest."
+  },
+  {
+   "key": "today",
+   "start": 29.43,
+   "end": 34.95,
+   "n": 13,
+   "text": "Today, deposit insurance covers up to R100,000 per person, at every bank."
+  },
+  {
+   "key": "lesson",
+   "start": 34.99,
+   "end": 39.67,
+   "n": 13,
+   "text": "So your savings are protected, up to that limit. Your debt doesn't disappear."
+  },
+  {
+   "key": "risk",
+   "start": 39.75,
+   "end": 43.99,
+   "n": 13,
+   "text": "The real danger isn't your bank failing. It's a loan you can't afford."
+  },
+  {
+   "key": "guide",
+   "start": 44.07,
+   "end": 46.63,
+   "n": 9,
+   "text": "The full African Bank story is on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 46.71,
+   "end": 47.59,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}

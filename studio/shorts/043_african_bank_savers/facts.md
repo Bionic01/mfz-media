@@ -1,0 +1,13 @@
+# Short 043 facts (verified 14 Dec 2026)
+
+Built as a Short (not a re-cut) from main18 (African Bank Explained, live Wed 16 Dec 16:00); full sourcing in `videos/main18_african_bank/facts.md`. Goes out Thu 17 Dec 18:00 and points to main18. Topic: debt / bank failure (after 042 credit score; not a third savings Short).
+
+- **10 Aug 2014, curatorship:** SARB Governor Gill Marcus, press conference 10 Aug 2014 (gov.za, read from the shell 14 Dec 2026): "the decision by the Minister of Finance to place African Bank under curatorship with effect from 16h00 today, 10 August 2014". Voice: "In August 2014, African Bank was placed under curatorship."
+- **Savers got every rand back:** same statement: "retail depositors and specified sundry creditors will be transferred at full value" to the good bank (senior debt and wholesale deposits at 90%). Voice: "Deposits moved to a new bank at full value"; on screen the quote is attributed to the SARB Governor.
+- **Borrowers still owed:** same statement: "Collection against the bad book will be continued, and indeed strengthened: there is no payment holiday for anyone owing on a loan from African Bank". Also African Bank's George Roussos to GroundUp (Mail & Guardian 12 May 2015, read 14 Dec 2026): "no one was released of their debt obligations".
+- **Example (illustration):** R8,000 saved and a R20,000 loan at the same bank (main18's Sipho numbers): the savings kept, the loan still repaid with interest (calc.py). Shown "Example: an illustration".
+- **Today:** CODI FAQ (resbank.co.za, read 14 Dec 2026): "Qualifying depositors are covered up to a maximum amount of R100 000 per depositor per bank"; "By law, all banks registered in South Africa are members of CODI." Voice: "up to 100,000 rand per person, at every bank"; lesson line says "protected, up to that limit".
+- **African Bank today:** still trading under the same name; capital "remains adequate" (interim results 2026); BusinessDay 9 Dec 2026 (read 14 Dec 2026): stabilisation and consolidation under CEO Zweli Manyathi. The Short speaks only of 2014 and never suggests the bank is failing now.
+- **Logo:** African Bank, Rodney's Drive file africanbank.png (current triangle mark), trimmed with an even margin, in gitignored img/; shown on a white card only at "African Bank was placed under curatorship" and on the closing "full story" card. Reserve Bank and CODI named as text only.
+
+final check: 14 Dec 2026, all current (Marcus statement, M&G 2015 quote, CODI FAQ limit and membership read from the pages themselves just before rendering; African Bank name and status per BusinessDay 9 Dec 2026 and a news search today: no new event since 13 Dec).

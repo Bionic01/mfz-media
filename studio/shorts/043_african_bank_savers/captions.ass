@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.63,Cap,,0,0,0,,{\fad(40,0)}The bank
+Dialogue: 0,0:00:00.63,0:00:01.75,Cap,,0,0,0,,{\fad(40,0)}collapsed.
+Dialogue: 0,0:00:01.75,0:00:02.31,Cap,,0,0,0,,{\fad(40,0)}The loans
+Dialogue: 0,0:00:02.31,0:00:03.19,Cap,,0,0,0,,{\fad(40,0)}didn't.
+Dialogue: 0,0:00:03.19,0:00:04.95,Cap,,0,0,0,,{\fad(40,0)}In August 2014,
+Dialogue: 0,0:00:04.95,0:00:05.99,Cap,,0,0,0,,{\fad(40,0)}African Bank was
+Dialogue: 0,0:00:05.99,0:00:06.47,Cap,,0,0,0,,{\fad(40,0)}placed under
+Dialogue: 0,0:00:06.47,0:00:07.67,Cap,,0,0,0,,{\fad(40,0)}curatorship.
+Dialogue: 0,0:00:07.67,0:00:08.11,Cap,,0,0,0,,{\fad(40,0)}If you had
+Dialogue: 0,0:00:08.11,0:00:09.07,Cap,,0,0,0,,{\fad(40,0)}savings there,
+Dialogue: 0,0:00:09.07,0:00:09.83,Cap,,0,0,0,,{\fad(40,0)}you got every
+Dialogue: 0,0:00:09.83,0:00:10.87,Cap,,0,0,0,,{\fad(40,0)}rand back.
+Dialogue: 0,0:00:10.87,0:00:11.71,Cap,,0,0,0,,{\fad(40,0)}Deposits moved
+Dialogue: 0,0:00:11.71,0:00:12.79,Cap,,0,0,0,,{\fad(40,0)}to a new bank at
+Dialogue: 0,0:00:12.79,0:00:13.83,Cap,,0,0,0,,{\fad(40,0)}full value.
+Dialogue: 0,0:00:13.83,0:00:14.31,Cap,,0,0,0,,{\fad(40,0)}If you had a
+Dialogue: 0,0:00:14.31,0:00:15.51,Cap,,0,0,0,,{\fad(40,0)}loan there, you
+Dialogue: 0,0:00:15.51,0:00:16.47,Cap,,0,0,0,,{\fad(40,0)}still owed every
+Dialogue: 0,0:00:16.47,0:00:17.19,Cap,,0,0,0,,{\fad(40,0)}rand.
+Dialogue: 0,0:00:17.19,0:00:17.91,Cap,,0,0,0,,{\fad(40,0)}The Reserve Bank
+Dialogue: 0,0:00:17.91,0:00:18.63,Cap,,0,0,0,,{\fad(40,0)}said there was
+Dialogue: 0,0:00:18.63,0:00:19.27,Cap,,0,0,0,,{\fad(40,0)}no payment
+Dialogue: 0,0:00:19.27,0:00:19.99,Cap,,0,0,0,,{\fad(40,0)}holiday for
+Dialogue: 0,0:00:19.99,0:00:20.87,Cap,,0,0,0,,{\fad(40,0)}anyone.
+Dialogue: 0,0:00:20.87,0:00:22.39,Cap,,0,0,0,,{\fad(40,0)}So with {\c&H33BEF7&}R8 000{\c&HDFEEF4&}
+Dialogue: 0,0:00:22.39,0:00:23.11,Cap,,0,0,0,,{\fad(40,0)}saved and a
+Dialogue: 0,0:00:23.11,0:00:24.71,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R20 000{\c&HDFEEF4&} loan,
+Dialogue: 0,0:00:24.71,0:00:25.35,Cap,,0,0,0,,{\fad(40,0)}you'd keep your
+Dialogue: 0,0:00:25.35,0:00:26.31,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R8 000,{\c&HDFEEF4&} and
+Dialogue: 0,0:00:26.31,0:00:27.31,Cap,,0,0,0,,{\fad(40,0)}still repay the
+Dialogue: 0,0:00:27.31,0:00:28.55,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R20 000,{\c&HDFEEF4&} with
+Dialogue: 0,0:00:28.55,0:00:29.43,Cap,,0,0,0,,{\fad(40,0)}interest.
+Dialogue: 0,0:00:29.43,0:00:30.47,Cap,,0,0,0,,{\fad(40,0)}Today, deposit
+Dialogue: 0,0:00:30.47,0:00:31.35,Cap,,0,0,0,,{\fad(40,0)}insurance covers
+Dialogue: 0,0:00:31.35,0:00:32.95,Cap,,0,0,0,,{\fad(40,0)}up to {\c&H33BEF7&}R100 000{\c&HDFEEF4&}
+Dialogue: 0,0:00:32.95,0:00:34.07,Cap,,0,0,0,,{\fad(40,0)}per person, at
+Dialogue: 0,0:00:34.07,0:00:34.99,Cap,,0,0,0,,{\fad(40,0)}every bank.
+Dialogue: 0,0:00:34.99,0:00:35.75,Cap,,0,0,0,,{\fad(40,0)}So your savings
+Dialogue: 0,0:00:35.75,0:00:36.71,Cap,,0,0,0,,{\fad(40,0)}are protected,
+Dialogue: 0,0:00:36.71,0:00:37.19,Cap,,0,0,0,,{\fad(40,0)}up to that
+Dialogue: 0,0:00:37.19,0:00:37.87,Cap,,0,0,0,,{\fad(40,0)}limit.
+Dialogue: 0,0:00:37.87,0:00:38.47,Cap,,0,0,0,,{\fad(40,0)}Your debt
+Dialogue: 0,0:00:38.47,0:00:38.87,Cap,,0,0,0,,{\fad(40,0)}doesn't
+Dialogue: 0,0:00:38.87,0:00:39.75,Cap,,0,0,0,,{\fad(40,0)}disappear.
+Dialogue: 0,0:00:39.75,0:00:40.63,Cap,,0,0,0,,{\fad(40,0)}The real danger
+Dialogue: 0,0:00:40.63,0:00:41.43,Cap,,0,0,0,,{\fad(40,0)}isn't your bank
+Dialogue: 0,0:00:41.43,0:00:42.11,Cap,,0,0,0,,{\fad(40,0)}failing.
+Dialogue: 0,0:00:42.11,0:00:42.95,Cap,,0,0,0,,{\fad(40,0)}It's a loan you
+Dialogue: 0,0:00:42.95,0:00:44.07,Cap,,0,0,0,,{\fad(40,0)}can't afford.
+Dialogue: 0,0:00:44.07,0:00:44.87,Cap,,0,0,0,,{\fad(40,0)}The full African
+Dialogue: 0,0:00:44.87,0:00:45.83,Cap,,0,0,0,,{\fad(40,0)}Bank story is on
+Dialogue: 0,0:00:45.83,0:00:46.71,Cap,,0,0,0,,{\fad(40,0)}the channel.
+Dialogue: 0,0:00:46.71,0:00:48.04,Cap,,0,0,0,,{\fad(40,0)}So remember:
