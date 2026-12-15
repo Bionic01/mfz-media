@@ -1,0 +1,51 @@
+A balloon payment can make your car instalment about R1,400 a month cheaper. But five years later, a single bill for R111,000 arrives. We follow Lerato (an illustration), a nurse in Pretoria buying a R300,000 car, to see how a balloon payment works, what it really costs (about R26,700 more in interest), your three options when the bill comes, the hidden risk in the middle of the loan, and five checks before you sign.
+
+Chapters
+0:00 R1,400 less a month, R111,000 at the end
+1:06 How a balloon payment works
+2:14 The true cost: R389,100 vs R415,800
+3:44 Longer loans: the same trap
+4:17 Month 60: three doors
+5:52 The risk in the middle of the loan
+6:48 When a balloon can make sense
+7:20 5 checks before you sign
+8:11 Recap
+
+The worked example (an illustration): R300,000 car, 60 months, no deposit, at the prime rate of 10.75% (repo 7.25% + 3.5), interest only (no initiation fee, service fee or credit life, which add more).
+- No balloon: R6,485.39 a month, R389,123 in total, R89,123 interest.
+- 37% balloon (R111,000): R5,080.17 a month + R111,000 at the end, R415,810 in total, R115,810 interest: R26,687 more.
+- Saving the R1,405 difference for 60 months gives R84,313 (no interest): R26,687 short of R111,000. To save the full balloon: R1,850 a month.
+- Refinancing the R111,000 over 36 months at 10.75%: R3,620.87 a month; R46,038 more than no balloon.
+- What she still owes after 1 year: R252,111 (no balloon) vs R269,830 (balloon); after 3 years R139,495 vs R198,882.
+Your own rate may be higher: the National Credit Regulations cap vehicle finance ("other credit agreements") at the repo rate + 17%, 24.25% today.
+
+Key facts (checked 15 Dec 2026)
+- Repo rate 7.25%, prime 10.75% (SARB MPC, 19 Nov 2026; next decision 28 Jan 2027).
+- WesBank: average balloon 37% of the price (TopAuto, 7 Nov 2026); 35% of its new finance deals had a balloon in August 2025 (IOL, 18 Sep 2025).
+- Average car finance term now 72 months; 84- and 96-month plans growing (TopAuto/Lightstone Auto, 3 Jul 2026).
+- getWorth: a new car loses about 15-20% of its value after one year and 30-40% after five (TimesLIVE, 12 Aug 2024).
+- Insurance pays out the insured value, which can be less than what you still owe (iWYZE, 24 Jun 2026).
+
+Sources
+- SAnews, repo 7.25%, prime 10.75%: https://www.sanews.gov.za/south-africa/interest-rate-stays-unchanged-725
+- NCA regulation 42, Table A: https://www.acts.co.za/national-credit-act-2005/r489_42__maximum_prescribed_interest_and_initiation_fees.php
+- TopAuto, R1,850 a month (WesBank 37%): https://topauto.co.za/features/167997/r1850-per-month-extra-for-anyone-with-this-type-of-car-loan-in-south-africa/
+- IOL Business Report, WesBank balloon uptake: https://iol.co.za/business-report/economy/2025-09-18-balloon-payment-uptake-surges-as-affordability-pressures-mount-for-south-african-car-buyers/
+- TopAuto, longer car loans: https://topauto.co.za/car-finance/157760/south-africans-are-taking-out-longer-loans-for-cars-and-theyre-paying-the-price-for-it/
+- EWN, Ernest North (Naked Insurance): https://www.ewn.co.za/2026/07/23/is-a-balloon-payment-ever-a-good-idea-when-buying-a-car
+- TimesLIVE, getWorth depreciation: https://www.timeslive.co.za/motoring/features/2024-08-12-how-much-do-cars-depreciate-in-south-africa/
+- iWYZE, balloons and insurance: https://www.iwyze.co.za/blog/balloon-payments-in-south-africa-what-they-are-and-how-they-relate-to-car-insurance
+
+Photos (Unsplash License): Tembinkosi Sikupela (Johannesburg), Obi, Rapha Wilde, David Kristianto, Jenna Smoljan, Devon Janse van Rensburg (near Franschhoek), Savannah Koomen, Jonas Stolle (Chapman's Peak). Everything else is animated; the cars are generic drawings, not real models.
+
+Logos and brand names belong to their owners and are shown only to identify the companies discussed. This video is not sponsored or endorsed by any of them.
+
+Next: our guide to checking your credit score for free (your rate depends on your credit record), and the African Bank story on what a loan really costs.
+
+Have you ever been offered a balloon payment? Tell me in the comments.
+
+New Shorts every day. Full guides every week. Subscribe to Money From Zero and learn money from zero.
+
+General information and education only, not financial advice.
+
+#CarFinance #BalloonPayment #SouthAfrica

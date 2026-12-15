@@ -1,0 +1,33 @@
+{
+ "duration": 524.9,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_what",
+   "start": 66.107
+  },
+  {
+   "key": "ch2_cost",
+   "start": 134.389
+  },
+  {
+   "key": "ch3_end",
+   "start": 257.749
+  },
+  {
+   "key": "ch4_risk",
+   "start": 352.624
+  },
+  {
+   "key": "ch5_when",
+   "start": 408.184
+  },
+  {
+   "key": "ch6_you",
+   "start": 440.141
+  }
+ ]
+}

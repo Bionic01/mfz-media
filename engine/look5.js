@@ -665,9 +665,54 @@ function ballChain(L, { x = 960, y = 900, s = 1, col = '#3a3f6a', label = '' } =
   g.tick(0); return g;
 }
 
+// ---------- added 15 Dec 2026 (main19 balloon payment) ----------
+/** a generic car, side view, no badge (never a real model). g.tick(t, speed) spins the wheels and bounces the body; g.tint(c) */
+function car(L, { x = 960, y = 900, s = 1, col = '#ff5fa2', w = 640, flip = false } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const k = w / 640; groundShadow(g, defs, 0, 4, 330 * k, 26, .35);
+  const body = sv('g', {}, g); const bf = flip ? -1 : 1;
+  const P = 'M-320,-70 L-320,-140 Q-312,-182 -258,-188 L-160,-194 L-84,-284 Q-62,-306 -20,-306 L138,-306 Q180,-306 210,-266 L264,-194 Q318,-182 320,-140 L320,-70Z';
+  const shape = sv('path', { d: P, fill: fill(defs, col), transform: `scale(${(bf * k).toFixed(3)},${k.toFixed(3)})` }, body);
+  sv('path', { d: 'M-66,-276 L-118,-200 L42,-200 L42,-276Z M72,-276 L72,-200 L222,-200 L182,-262 Q170,-276 150,-276Z', fill: '#bfe9ff', opacity: .92, transform: `scale(${(bf * k).toFixed(3)},${k.toFixed(3)})` }, body);
+  sv('rect', { x: -300 * k, y: -150 * k, width: 600 * k, height: 12 * k, rx: 6, fill: lit(col, .45), opacity: .55 }, body);
+  sv('rect', { x: (bf > 0 ? 290 : -318) * k, y: -150 * k, width: 28 * k, height: 22 * k, rx: 8, fill: '#ffe9a8' }, body);
+  sv('rect', { x: (bf > 0 ? -318 : 290) * k, y: -150 * k, width: 28 * k, height: 22 * k, rx: 8, fill: '#ff4f6a' }, body);
+  const wheels = [-190, 190].map(wx => { const wg = sv('g', { transform: `translate(${wx * k},${-66 * k})` }, g); sv('circle', { cx: 0, cy: 0, r: 66 * k, fill: '#1b1533' }, wg); sv('circle', { cx: 0, cy: 0, r: 32 * k, fill: '#c9cbe8' }, wg);
+    const sp = sv('g', {}, wg); for (let i = 0; i < 3; i++) sv('rect', { x: -4 * k, y: -30 * k, width: 8 * k, height: 60 * k, rx: 4, fill: '#8a8fb8', transform: `rotate(${i * 60})` }, sp); return { wg, sp, wx }; });
+  g.tick = (t, speed = 0) => { body.setAttribute('transform', `translate(0,${(Math.sin(t * 9) * (speed ? 2.5 : .8)).toFixed(2)})`); wheels.forEach(w => w.sp.setAttribute('transform', `rotate(${((t * speed * 300) % 360).toFixed(1)})`)); };
+  g.tint = c => shape.setAttribute('fill', fill(defs, c)); g.tick(0); return g;
+}
+/** a party balloon holding a rand amount: the balloon payment. g.inflate(q) grows it from a flat skin, g.tick(t) sways it; label inside, tag on the string */
+function balloon(L, { x = 960, y = 540, s = 1, col = '#ff3d5a', label = 'R111 000', tag = '', r = 170, str = 200 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const strP = sv('path', { fill: 'none', stroke: '#e8e4ff', 'stroke-width': 5, opacity: .9 }, g);
+  const tg = sv('g', {}, g); if (tag) { sv('rect', { x: -120, y: -32, width: 240, height: 64, rx: 18, fill: '#fff8ec' }, tg); txt(tg, tag, { x: 0, y: 14, 'font-size': 34, fill: '#1b1533' }); }
+  const bg = sv('g', {}, g); sv('circle', { cx: 0, cy: 0, r: r * 1.5, fill: orbFill(defs, col, .35) }, bg);
+  sv('ellipse', { cx: 0, cy: 0, rx: r, ry: r * 1.16, fill: ballFill(defs, col) }, bg); sv('path', { d: `M-16,${r * 1.14} L16,${r * 1.14} L0,${r * 1.14 - 24}Z`, fill: dk(col, .25) }, bg);
+  sv('ellipse', { cx: -r * .42, cy: -r * .5, rx: r * .16, ry: r * .3, fill: '#fff', opacity: .45, transform: `rotate(28 ${-r * .42} ${-r * .5})` }, bg);
+  const lab = txt(bg, label, { x: 0, y: r * .16, 'font-size': r * .36, fill: '#fff' });
+  let inf = 1; g.inflate = q => { inf = Math.max(.02, q); }; g.setLabel = v => { lab.textContent = v; };
+  g.tick = t => { const sw = Math.sin(t * 1.3) * 7, bob = Math.sin(t * 1.9) * 8; const sc = .25 + .75 * inf; bg.setAttribute('transform', `translate(0,${bob.toFixed(1)}) rotate(${sw.toFixed(2)}) scale(${(sc * (1 + Math.sin(t * 3) * .012)).toFixed(3)})`);
+    const by = r * 1.16 * sc + bob; strP.setAttribute('d', `M0,${by.toFixed(1)} Q${(Math.sin(t * 1.7) * 30).toFixed(1)},${(by + str * .5).toFixed(1)} 0,${(by + str).toFixed(1)}`); tg.setAttribute('transform', `translate(${(Math.sin(t * 1.1) * 6).toFixed(1)},${(by + str + 30).toFixed(1)}) rotate(${(Math.sin(t * 1.5) * 4).toFixed(2)})`); };
+  g.tick(0); return g;
+}
+/** generic car keys on a ring (no badge). g.tick(t) jingles them */
+function keys(L, { x = 960, y = 540, s = 1, col = '#3a4fd0' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); sv('circle', { cx: 0, cy: 0, r: 48, fill: 'none', stroke: '#e6e8ff', 'stroke-width': 12 }, g);
+  const a = sv('g', {}, g); sv('rect', { x: -60, y: 40, width: 120, height: 190, rx: 50, fill: fill(defs, col) }, a); sv('circle', { cx: 0, cy: 110, r: 22, fill: lit(col, .4) }, a); sv('circle', { cx: 0, cy: 180, r: 14, fill: lit(col, .3) }, a);
+  const b = sv('g', {}, g); sv('rect', { x: -16, y: 40, width: 32, height: 170, rx: 10, fill: fill(defs, '#d9dcef') }, b); for (let i = 0; i < 4; i++) sv('rect', { x: 10, y: 120 + i * 22, width: 16, height: 12, rx: 3, fill: '#d9dcef' }, b); sv('circle', { cx: 0, cy: 60, r: 34, fill: fill(defs, '#c9cbe8') }, b);
+  g.tick = t => { a.setAttribute('transform', `rotate(${(-18 + Math.sin(t * 3) * 8).toFixed(2)})`); b.setAttribute('transform', `rotate(${(22 + Math.sin(t * 3 + 1) * 10).toFixed(2)})`); }; g.tick(0); return g;
+}
+/** a track of n monthly payment dots (e.g. 60 months) in rows; the last one can be a big balloon dot. g.set(q) lights q of the dots, g.last(q) grows the final payment */
+function monthTrack(L, { x = 960, y = 540, n = 60, cols = 12, dx = 92, dy = 92, col = '#3fe6c8', off = '#3a3f6a', lastCol = '#ff3d5a', r = 30 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, 1); const rows = Math.ceil(n / cols); const ds = [];
+  for (let i = 0; i < n; i++) { const cx = (i % cols - (cols - 1) / 2) * dx, cy = (Math.floor(i / cols) - (rows - 1) / 2) * dy; ds.push(sv('circle', { cx, cy, r, fill: off }, g)); }
+  const lp = ds[n - 1]; const lcx = +lp.getAttribute('cx'), lcy = +lp.getAttribute('cy'); const big = sv('circle', { cx: lcx, cy: lcy, r: 0, fill: ballFill(defs, lastCol) }, g);
+  g.set = q => ds.forEach((d, i) => d.setAttribute('fill', i < q * n ? col : off)); g.last = q => big.setAttribute('r', q <= 0 ? 0 : (r + q * r * 2.2).toFixed(1)); g.dots = ds; return g;
+}
+
 C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer,
   logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope, gauge, report, card,
   tee, priceTag, rack, truck, ship, till, shelf,
   lockbox, pool, hourglass, basket, tap,
-  sofa, splitBank, ballChain };
+  sofa, splitBank, ballChain,
+  car, balloon, keys, monthTrack };
 })();
