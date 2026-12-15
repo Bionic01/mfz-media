@@ -77,7 +77,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 
 ## Shorts from main18 (African Bank, live 16 Dec 16:00): build at least 3 of 4 as Shorts
 - ~~Built: the bank collapsed, savers got every rand back, borrowers still owed every rand (frame 1: SAVERS: EVERY RAND / BORROWERS: STILL OWED; SARB 10 Aug 2014 'full value'; African Bank 2015 'no one was released').~~ USED: Short 043, 17 Dec 2026 (built; frame 1 R8 000 SAVED: BACK IN FULL / R20 000 LOAN: STILL OWED; also carries CODI R100,000 per person per bank and 'the real danger is a loan you can't afford', so the R20,000 3-vs-5-years Short should lead on the instalment trap, not the bank). Next Short should switch topic or be the 2nd and last African Bank Short.
-- Built: same R20,000 loan, 3 years R29,900 vs 5 years R37,500 at the 28.25% cap (frame 1: LOWER INSTALMENT = ABOUT R7,700 MORE (R37,544 - R29,879 = R7,665); calc.py).
+- ~~Built: same R20,000 loan, 3 years R29,900 vs 5 years R37,500 at the 28.25% cap (frame 1: LOWER INSTALMENT = ABOUT R7,700 MORE (R37,544 - R29,879 = R7,665); calc.py).~~ USED: Short 044, 18 Dec 2026 (built; frame 1 SMALLER INSTALMENT. BIGGER BILL. 3 YEARS R29 879 vs 5 YEARS R37 544; also carries interest R9,879 vs R17,544 and 'ask how much in total'). Two main18 Shorts in a row (043, 044): the next Short should switch topic.
 - Built: R17 billion of bad loans bought for R7 billion (SARB Governor 10 Aug 2014): what a 'bad bank' is.
 - Re-cut only if it stands alone: 'Your debt follows you' (6:24-6:42).
 
