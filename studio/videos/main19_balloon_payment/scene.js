@@ -409,9 +409,9 @@ cut(N('on its own example', 238.7), 'navy', { ground: 'city', cam: { z0: 1.06, z
 }, (s, lt, t) => { s.c.tick(t, 0); L5.pop(s.pt, lt, s.k - .3, { bob: 4, sway: 3 }); if (s.pt.tick) s.pt.tick(t); s.c1.set(lt, s.k + .2); s.c2.set(lt, 0); });
 
 cut(N('going from five years to six', 243.4), 'teal', { ground: 'none', cam: { z0: 1.0, z1: 1.06 }, stars: 40 }, (S, at, a) => {
-  const c1 = pcard(S.sub, { x: 620, y: 520, s: .95, top: '6 YEARS', amt: '−R1 154', sub: 'A MONTH', col: TEAL }); const c2 = pcard(S.sub, { x: 1300, y: 520, s: .95, top: 'BUT', amt: '+R26 500', sub: 'INTEREST', col: RED });
-  return { c1, c2, k1: at('1154'), k2: at('26500') };
-}, (s, lt) => { L5.pop(s.c1, lt, s.k1 - .5, { bob: 3 }); L5.pop(s.c2, lt, s.k2 - .5, { bob: 3, ph: 1 }); });
+  const c1 = pcard(S.sub, { x: 1300, y: 520, s: .95, top: '6 YEARS', amt: '−R1 154', sub: 'A MONTH', col: TEAL }); const k6 = cal(S.sub, { x: 620, y: 560, s: .9, top: 'MONTHS', bigT: '60', sub: '5 → 6 YEARS', col: BLUE }); const c2 = pcard(S.sub, { x: 1300, y: 520, s: .95, top: 'BUT', amt: '+R26 500', sub: 'INTEREST', col: RED });
+  return { c1, c2, k6, k1: at('1154'), k2: at('26500') };
+}, (s, lt) => { L5.pop(s.c1, lt, .1, { bob: 3 }); L5.pop(s.k6, lt, .3, { bob: 3 }); s.k6.big.textContent = lt > 1.2 ? '72' : '60'; L5.pop(s.c2, lt, s.k2 - .5, { bob: 3, ph: 1 }); });
 
 cut(N('same pattern', 254.1), 'purple', { ground: 'none', cam: { z0: 1.06, z1: 1.0 }, stars: 60 }, (S, at, a) => {
   const ss = seesaw(S.sub, { x: 960, y: 940, s: 1.0, col: LILAC }); const c1 = chip(S, 'SMALLER MONTHLY NUMBER', 560, 330, TEAL, 46); const c2 = chip(S, 'BIGGER TOTAL', 1360, 330, RED, 50);
@@ -505,9 +505,9 @@ cut(N('over three more years at 1075', 324.5), 'magenta', { ground: 'none', cam:
 }, (s, lt) => { s.mt.set(clamp(lt / 3)); s.mt.last(0); s.b.set(lt, s.k - .2); s.c.set(lt, s.k + .3); });
 
 cut(N('add it all up', 331.0), 'ember', { ground: 'none', cam: { z0: 1.0, z1: 1.08 }, stars: 40 }, (S, at, a) => {
-  const st = stack(S.sub, { x: 620, y: 960, n: 14, r: 72, col: RED }); const b = big(S, '+R46 000', { x: 1320, y: 400, size: 170, color: GOLD }); const c = chip(S, 'MORE THAN NO BALLOON', 1320, 560, '#fff', 50);
-  cue(a + at('46000'), 'impact', .3); return { st, b, c, k: at('46000') };
-}, (s, lt) => { s.st.show(clamp((lt - s.k + .6) / 1.2)); s.b.set(lt, s.k - .2); s.c.set(lt, s.k + .3); }, { in: 'flash' });
+  const st = stack(S.sub, { x: 620, y: 960, n: 14, r: 72, col: RED }); const b = big(S, '+R46 000', { x: 1320, y: 400, size: 170, color: GOLD }); const c = chip(S, 'MORE THAN NO BALLOON', 1320, 560, '#fff', 50); const c0 = chip(S, 'BALLOON + REFINANCE, ADDED UP', 1320, 760, GOLD, 50); const bl = bal(S.sub, { x: 1000, y: 330, s: .55, label: '' });
+  cue(a + at('46000'), 'impact', .3); return { st, b, c, c0, bl, k: at('46000') };
+}, (s, lt, t) => { s.c0.set(lt, .1); s.bl.inflate(1); s.bl.tick(t); L5.T(s.bl, 1000, 330, 0, lt > s.k - .3 ? .001 : .55); s.st.show(clamp(lt / 2.4)); s.b.set(lt, s.k - .2); s.c.set(lt, s.k + .3); }, { in: 'flash' });
 
 cut(N('and shes still paying for a car thats eight years old', 337.8), 'night', { ground: 'hills', cam: { z0: 1.06, z1: 1.0 }, stars: 70 }, (S, at, a) => {
   const c = car(S.sub, { x: 900, y: 960, s: 1.1, col: '#9a7a6a' }); const k = cal(S.sub, { x: 1500, y: 460, s: .6, top: 'CAR AGE', bigT: '8', sub: 'YEARS', col: ORANGE }); return { c, k };
