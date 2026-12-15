@@ -1,0 +1,76 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 15 Dec 2026",
+ "duration": 54.54,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 2.95,
+   "n": 4,
+   "text": "Smaller instalment. Bigger bill."
+  },
+  {
+   "key": "loan",
+   "start": 3.27,
+   "end": 11.31,
+   "n": 19,
+   "text": "Say you borrow R20,000 at 28.25% a year. That's the legal maximum on an unsecured loan today."
+  },
+  {
+   "key": "three",
+   "start": 11.59,
+   "end": 18.91,
+   "n": 14,
+   "text": "Over three years, you pay about R830 a month. R29,879 in total."
+  },
+  {
+   "key": "five",
+   "start": 19.19,
+   "end": 25.19,
+   "n": 15,
+   "text": "Stretch it to five years, and the instalment drops to about R626. Easier, right?"
+  },
+  {
+   "key": "total",
+   "start": 25.43,
+   "end": 32.55,
+   "n": 12,
+   "text": "But now you pay for 24 more months. In total, R37,544."
+  },
+  {
+   "key": "diff",
+   "start": 32.63,
+   "end": 38.23,
+   "n": 10,
+   "text": "That's R7,665 more, for the same R20,000 loan."
+  },
+  {
+   "key": "why",
+   "start": 38.47,
+   "end": 45.03,
+   "n": 19,
+   "text": "Interest is charged on what you still owe, every month. Owe it for longer, and you pay more interest."
+  },
+  {
+   "key": "rule",
+   "start": 45.11,
+   "end": 50.79,
+   "n": 16,
+   "text": "So before you sign, don't only ask, how much a month? Ask, how much in total?"
+  },
+  {
+   "key": "guide",
+   "start": 51.03,
+   "end": 52.75,
+   "n": 7,
+   "text": "The full guide is on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 53.03,
+   "end": 53.99,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}
