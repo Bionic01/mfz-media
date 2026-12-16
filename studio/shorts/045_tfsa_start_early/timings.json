@@ -1,0 +1,83 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 16 Dec 2026",
+ "duration": 57.18,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 3.11,
+   "n": 7,
+   "text": "Same money in. A million rand apart."
+  },
+  {
+   "key": "setup",
+   "start": 3.35,
+   "end": 9.11,
+   "n": 15,
+   "text": "Two people each put R500,000 into a tax-free savings account. That's the lifetime limit."
+  },
+  {
+   "key": "pay",
+   "start": 9.51,
+   "end": 18.47,
+   "n": 21,
+   "text": "Both pay in the full R46,000 a year, about R3,833 a month, for about eleven years. Then they stop."
+  },
+  {
+   "key": "early",
+   "start": 18.79,
+   "end": 26.87,
+   "n": 20,
+   "text": "The first one starts at 25. At 5% a year above inflation, by 65 that's about R2.7 million."
+  },
+  {
+   "key": "late",
+   "start": 27.19,
+   "end": 34.79,
+   "n": 16,
+   "text": "The second one starts ten years later, at 35. Same R500,000. About R1.7 million."
+  },
+  {
+   "key": "diff",
+   "start": 34.87,
+   "end": 41.67,
+   "n": 21,
+   "text": "That's about R1 million less. Not because they saved less, but because the money had ten fewer years to grow."
+  },
+  {
+   "key": "tax",
+   "start": 42.07,
+   "end": 46.87,
+   "n": 16,
+   "text": "And in a tax-free savings account, all of that growth is yours. No tax on it."
+  },
+  {
+   "key": "note",
+   "start": 47.27,
+   "end": 50.15,
+   "n": 8,
+   "text": "These numbers are an illustration, not a promise."
+  },
+  {
+   "key": "rule",
+   "start": 50.23,
+   "end": 53.59,
+   "n": 11,
+   "text": "So start as early as you can, even with a little."
+  },
+  {
+   "key": "guide",
+   "start": 53.67,
+   "end": 55.51,
+   "n": 7,
+   "text": "The full guide is on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 55.59,
+   "end": 56.63,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}

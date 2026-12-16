@@ -1,0 +1,68 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.51,Cap,,0,0,0,,{\fad(40,0)}Same money in.
+Dialogue: 0,0:00:01.51,0:00:02.47,Cap,,0,0,0,,{\fad(40,0)}A {\c&H33BEF7&}million{\c&HDFEEF4&} rand
+Dialogue: 0,0:00:02.47,0:00:03.35,Cap,,0,0,0,,{\fad(40,0)}apart.
+Dialogue: 0,0:00:03.35,0:00:04.23,Cap,,0,0,0,,{\fad(40,0)}Two people each
+Dialogue: 0,0:00:04.23,0:00:05.83,Cap,,0,0,0,,{\fad(40,0)}put {\c&H33BEF7&}R500 000{\c&HDFEEF4&}
+Dialogue: 0,0:00:05.83,0:00:06.79,Cap,,0,0,0,,{\fad(40,0)}into a tax-free
+Dialogue: 0,0:00:06.79,0:00:07.91,Cap,,0,0,0,,{\fad(40,0)}savings account.
+Dialogue: 0,0:00:07.91,0:00:08.31,Cap,,0,0,0,,{\fad(40,0)}That's the
+Dialogue: 0,0:00:08.31,0:00:09.51,Cap,,0,0,0,,{\fad(40,0)}lifetime limit.
+Dialogue: 0,0:00:09.51,0:00:10.51,Cap,,0,0,0,,{\fad(40,0)}Both pay in the
+Dialogue: 0,0:00:10.51,0:00:12.15,Cap,,0,0,0,,{\fad(40,0)}full {\c&H33BEF7&}R46 000{\c&HDFEEF4&} a
+Dialogue: 0,0:00:12.15,0:00:13.03,Cap,,0,0,0,,{\fad(40,0)}year, about
+Dialogue: 0,0:00:13.03,0:00:15.75,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R3 833{\c&HDFEEF4&} a month,
+Dialogue: 0,0:00:15.75,0:00:16.71,Cap,,0,0,0,,{\fad(40,0)}for about eleven
+Dialogue: 0,0:00:16.71,0:00:17.51,Cap,,0,0,0,,{\fad(40,0)}years.
+Dialogue: 0,0:00:17.51,0:00:18.79,Cap,,0,0,0,,{\fad(40,0)}Then they stop.
+Dialogue: 0,0:00:18.79,0:00:19.51,Cap,,0,0,0,,{\fad(40,0)}The first one
+Dialogue: 0,0:00:19.51,0:00:21.27,Cap,,0,0,0,,{\fad(40,0)}starts at 25.
+Dialogue: 0,0:00:21.27,0:00:22.39,Cap,,0,0,0,,{\fad(40,0)}At {\c&H33BEF7&}5%{\c&HDFEEF4&} a year
+Dialogue: 0,0:00:22.39,0:00:23.59,Cap,,0,0,0,,{\fad(40,0)}above inflation,
+Dialogue: 0,0:00:23.59,0:00:24.91,Cap,,0,0,0,,{\fad(40,0)}by 65 that's
+Dialogue: 0,0:00:24.91,0:00:25.19,Cap,,0,0,0,,{\fad(40,0)}about
+Dialogue: 0,0:00:25.19,0:00:27.19,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R2.7 million.{\c&HDFEEF4&}
+Dialogue: 0,0:00:27.19,0:00:27.91,Cap,,0,0,0,,{\fad(40,0)}The second one
+Dialogue: 0,0:00:27.91,0:00:28.79,Cap,,0,0,0,,{\fad(40,0)}starts ten years
+Dialogue: 0,0:00:28.79,0:00:30.71,Cap,,0,0,0,,{\fad(40,0)}later, at 35.
+Dialogue: 0,0:00:30.71,0:00:32.55,Cap,,0,0,0,,{\fad(40,0)}Same {\c&H33BEF7&}R500 000.{\c&HDFEEF4&}
+Dialogue: 0,0:00:32.55,0:00:32.95,Cap,,0,0,0,,{\fad(40,0)}About
+Dialogue: 0,0:00:32.95,0:00:34.87,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R1.7 million.{\c&HDFEEF4&}
+Dialogue: 0,0:00:34.87,0:00:35.43,Cap,,0,0,0,,{\fad(40,0)}That's about
+Dialogue: 0,0:00:35.43,0:00:37.27,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R1 million{\c&HDFEEF4&} less.
+Dialogue: 0,0:00:37.27,0:00:37.99,Cap,,0,0,0,,{\fad(40,0)}Not because they
+Dialogue: 0,0:00:37.99,0:00:39.15,Cap,,0,0,0,,{\fad(40,0)}saved less, but
+Dialogue: 0,0:00:39.15,0:00:39.51,Cap,,0,0,0,,{\fad(40,0)}because the
+Dialogue: 0,0:00:39.51,0:00:40.47,Cap,,0,0,0,,{\fad(40,0)}money had ten
+Dialogue: 0,0:00:40.47,0:00:41.27,Cap,,0,0,0,,{\fad(40,0)}fewer years to
+Dialogue: 0,0:00:41.27,0:00:42.07,Cap,,0,0,0,,{\fad(40,0)}grow.
+Dialogue: 0,0:00:42.07,0:00:42.47,Cap,,0,0,0,,{\fad(40,0)}And in a
+Dialogue: 0,0:00:42.47,0:00:43.35,Cap,,0,0,0,,{\fad(40,0)}tax-free savings
+Dialogue: 0,0:00:43.35,0:00:44.39,Cap,,0,0,0,,{\fad(40,0)}account, all of
+Dialogue: 0,0:00:44.39,0:00:45.19,Cap,,0,0,0,,{\fad(40,0)}that growth is
+Dialogue: 0,0:00:45.19,0:00:45.99,Cap,,0,0,0,,{\fad(40,0)}yours.
+Dialogue: 0,0:00:45.99,0:00:47.27,Cap,,0,0,0,,{\fad(40,0)}No tax on it.
+Dialogue: 0,0:00:47.27,0:00:47.91,Cap,,0,0,0,,{\fad(40,0)}These numbers
+Dialogue: 0,0:00:47.91,0:00:48.16,Cap,,0,0,0,,{\fad(40,0)}are an
+Dialogue: 0,0:00:48.15,0:00:49.19,Cap,,0,0,0,,{\fad(40,0)}illustration,
+Dialogue: 0,0:00:49.19,0:00:50.23,Cap,,0,0,0,,{\fad(40,0)}not a promise.
+Dialogue: 0,0:00:50.23,0:00:51.27,Cap,,0,0,0,,{\fad(40,0)}So start as
+Dialogue: 0,0:00:51.27,0:00:51.95,Cap,,0,0,0,,{\fad(40,0)}early as you
+Dialogue: 0,0:00:51.95,0:00:52.87,Cap,,0,0,0,,{\fad(40,0)}can, even with a
+Dialogue: 0,0:00:52.87,0:00:53.67,Cap,,0,0,0,,{\fad(40,0)}little.
+Dialogue: 0,0:00:53.67,0:00:54.39,Cap,,0,0,0,,{\fad(40,0)}The full guide
+Dialogue: 0,0:00:54.39,0:00:54.79,Cap,,0,0,0,,{\fad(40,0)}is on the
+Dialogue: 0,0:00:54.79,0:00:55.59,Cap,,0,0,0,,{\fad(40,0)}channel.
+Dialogue: 0,0:00:55.59,0:00:57.08,Cap,,0,0,0,,{\fad(40,0)}So remember:
