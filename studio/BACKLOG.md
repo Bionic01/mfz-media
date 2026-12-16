@@ -118,7 +118,7 @@ _From 9 Nov, switch to two-pot (main02 goes live 9 Nov 16:00). Don't post more t
 - ~~TFSA: unused space is gone forever (use it or lose it).~~ USED: Short 003, 8 Nov 2026.
 - ~~TFSA: R3,834 a month means a SARS penalty (R8 over the limit).~~ USED: Short 002, 7 Nov 2026 (also covers "all accounts share one limit").
 - ~~TFSA: switching providers? Transfer, don't withdraw.~~ USED: Short 010, 15 Nov 2026 (Lerato: R20,000 + re-deposited R30,000 = R50,000, R4,000 over, R1,600 penalty; topic switch after two Capitec Shorts. Short 011 on 16 Nov can point to main05 store cards, live 16:00).
-- TFSA: R500,000 in, about R2.7 million at 65 (illustration).
+- ~~TFSA: R500,000 in, about R2.7 million at 65 (illustration).~~ USED: Short 045, 19 Dec 2026 (built; framed as start at 25 vs 35: R2.7m vs R1.7m, about R1 million apart; also carries the R46,000/R500,000 limits and 'growth is tax-free'). Next Short: build the first main19 balloon-payment Short (live 18 Dec), e.g. R1,400 a month less but a R111,000 bill at month 60.
 - ~~Two-pot: you withdraw R20,000 and get about R14,450.~~ USED: Short 004, 9 Nov 2026 (framed as SARS takes R5,200, R14,800 left before the fund's fee).
 - ~~Two-pot: it's called two-pot, but there are 3 pots.~~ USED: Short 005, 10 Nov 2026 (2nd two-pot Short in a row; next Short should switch topic or be the 3rd and last two-pot).
 - ~~**Next two-pot Short (moved up 15 Nov):** repeat withdrawals as a rand cost.~~ USED: Short 014, 19 Nov 2026 (three R10,000 withdrawals = about R75,900 less at retirement at 5% real; uses TimesLIVE 17 Mar 2026 Momentum data: 60%+ third, 33% second, 5% first; the 55% FAnews figure could not be found on 18 Nov, don't use it unverified).
