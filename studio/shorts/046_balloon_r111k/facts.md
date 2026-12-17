@@ -1,0 +1,11 @@
+# Short 046 facts (verified 17 Dec 2026)
+
+Built as a Short (not a re-cut) from main19 (Balloon Payment Explained, live Fri 18 Dec 2026 16:00), whose worked example this uses. Goes out Sun 20 Dec 18:00 and points to main19. Topic switch: car finance, after the TFSA Short 045. No company named in the voice, so no logo; WesBank is named only in the on-screen source line and the description (source of the 37% average).
+
+- **Prime 10.75%, repo 7.25%:** MPC held on 19 Nov 2026; "The prime lending rate will also stay steady at 10.75%." SAnews 19 Nov 2026, read from the page 17 Dec 2026: https://www.sanews.gov.za/south-africa/interest-rate-stays-unchanged-725 . Next MPC 28 Jan 2027, so unchanged on 20 Dec.
+- **37% balloon:** WesBank's Lebogang Gaoaketse: "average balloon size per finance deal" has "reached 37%"; example R300,000, R0 deposit, 60 months, prime 10.75%: R5,080 a month, R111,000 at month 60, "R1,850" a month to save for it; "around R6,485 per month" without a balloon. TopAuto, 7 Nov 2026 (Warren Hawkins), read 17 Dec 2026: https://topauto.co.za/features/167997/r1850-per-month-extra-for-anyone-with-this-type-of-car-loan-in-south-africa/
+- **Ownership:** "the outstanding balloon amount must be settled before you can take full ownership" (WesBank, IOL Business Report 18 Sep 2025, main19 facts.md). Voice: "the car isn't fully yours until it's paid"; on screen: "settled (or refinanced)".
+- **Worked example (calc.py, interest only: no deposit, fees or credit life):** no balloon R6,485.39 a month, interest R89,123; 37% balloon R5,080.17 a month + R111,000, interest R115,810; difference R1,405.22 a month (voice "about 1,400 rand"); extra interest R26,686.93 (voice "about 26,700 rand"); R111,000 / 60 = R1,850 a month, R444.78 more than the R1,405 saved (on screen "about R445").
+- On screen: "Example: ... Interest only; fees and credit life add more", "General information, not financial advice".
+
+final check: 17 Dec 2026 (about 10:35 SAST), all current. SAnews 19 Nov page re-read; search shows no rate change since (next MPC 28 Jan 2027); TopAuto 7 Nov page read today (37%, R5,080, R6,485, R111,000, R1,850 confirmed); WesBank name unchanged (BusinessDay Sep 2026, TopAuto Nov 2026). calc.py re-run today.

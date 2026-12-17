@@ -1,0 +1,12 @@
+[
+["hook", "Cheaper instalment. Bigger bill.", "Cheaper instalment. Bigger bill."],
+["setup", "Take a R300,000 car over five years, at today's prime rate of 10.75%.", "Take a 300,000 rand car over five years, at today's prime rate of 10.75 percent."],
+["none", "With no balloon, you pay about R6,485 a month.", "With no balloon, you pay about 6,485 rand a month."],
+["balloon", "Add a 37% balloon, and it drops to about R5,080. About R1,400 less.", "Add a 37 percent balloon, and it drops to about 5,080 rand. About 1,400 rand less."],
+["bill", "But in month sixty, one bill arrives: R111,000. And the car isn't fully yours until it's paid.", "But in month sixty, one bill arrives: 111,000 rand. And the car isn't fully yours until it's paid."],
+["interest", "You also pay about R26,700 more in interest, because you owed more for longer.", "You also pay about 26,700 rand more in interest, because you owed more for longer."],
+["save", "To have R111,000 ready, you'd need to save R1,850 every month. More than the R1,400 you saved.", "To have 111,000 rand ready, you'd need to save 1,850 rand every month. More than the 1,400 rand you saved."],
+["rule", "So before you sign, ask one question: how will I pay the balloon?", "So before you sign, ask one question: how will I pay the balloon?"],
+["guide", "The full guide is on the channel.", "The full guide is on the channel."],
+["loop", "So remember:", "So remember:"]
+]

@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.55,Cap,,0,0,0,,{\fad(40,0)}Cheaper
+Dialogue: 0,0:00:00.55,0:00:01.91,Cap,,0,0,0,,{\fad(40,0)}instalment.
+Dialogue: 0,0:00:01.91,0:00:03.27,Cap,,0,0,0,,{\fad(40,0)}Bigger bill.
+Dialogue: 0,0:00:03.27,0:00:04.87,Cap,,0,0,0,,{\fad(40,0)}Take a {\c&H33BEF7&}R300 000{\c&HDFEEF4&}
+Dialogue: 0,0:00:04.87,0:00:05.99,Cap,,0,0,0,,{\fad(40,0)}car over five
+Dialogue: 0,0:00:05.99,0:00:06.79,Cap,,0,0,0,,{\fad(40,0)}years, at
+Dialogue: 0,0:00:06.79,0:00:07.47,Cap,,0,0,0,,{\fad(40,0)}today's prime
+Dialogue: 0,0:00:07.47,0:00:09.91,Cap,,0,0,0,,{\fad(40,0)}rate of {\c&H33BEF7&}10.75%.{\c&HDFEEF4&}
+Dialogue: 0,0:00:09.91,0:00:10.87,Cap,,0,0,0,,{\fad(40,0)}With no balloon,
+Dialogue: 0,0:00:10.87,0:00:11.51,Cap,,0,0,0,,{\fad(40,0)}you pay about
+Dialogue: 0,0:00:11.51,0:00:14.55,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R6 485{\c&HDFEEF4&} a month.
+Dialogue: 0,0:00:14.55,0:00:15.91,Cap,,0,0,0,,{\fad(40,0)}Add a {\c&H33BEF7&}37%{\c&HDFEEF4&}
+Dialogue: 0,0:00:15.91,0:00:16.87,Cap,,0,0,0,,{\fad(40,0)}balloon, and it
+Dialogue: 0,0:00:16.87,0:00:17.63,Cap,,0,0,0,,{\fad(40,0)}drops to about
+Dialogue: 0,0:00:17.63,0:00:19.43,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R5 080.{\c&HDFEEF4&}
+Dialogue: 0,0:00:19.43,0:00:21.11,Cap,,0,0,0,,{\fad(40,0)}About {\c&H33BEF7&}R1 400{\c&HDFEEF4&}
+Dialogue: 0,0:00:21.11,0:00:22.07,Cap,,0,0,0,,{\fad(40,0)}less.
+Dialogue: 0,0:00:22.07,0:00:22.63,Cap,,0,0,0,,{\fad(40,0)}But in month
+Dialogue: 0,0:00:22.63,0:00:23.95,Cap,,0,0,0,,{\fad(40,0)}sixty, one bill
+Dialogue: 0,0:00:23.95,0:00:24.79,Cap,,0,0,0,,{\fad(40,0)}arrives:
+Dialogue: 0,0:00:24.79,0:00:27.31,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R111 000.{\c&HDFEEF4&}
+Dialogue: 0,0:00:27.31,0:00:27.83,Cap,,0,0,0,,{\fad(40,0)}And the car
+Dialogue: 0,0:00:27.83,0:00:28.43,Cap,,0,0,0,,{\fad(40,0)}isn't fully
+Dialogue: 0,0:00:28.43,0:00:29.39,Cap,,0,0,0,,{\fad(40,0)}yours until it's
+Dialogue: 0,0:00:29.39,0:00:30.15,Cap,,0,0,0,,{\fad(40,0)}paid.
+Dialogue: 0,0:00:30.15,0:00:30.87,Cap,,0,0,0,,{\fad(40,0)}You also pay
+Dialogue: 0,0:00:30.87,0:00:33.19,Cap,,0,0,0,,{\fad(40,0)}about {\c&H33BEF7&}R26 700{\c&HDFEEF4&}
+Dialogue: 0,0:00:33.19,0:00:33.75,Cap,,0,0,0,,{\fad(40,0)}more in
+Dialogue: 0,0:00:33.75,0:00:34.51,Cap,,0,0,0,,{\fad(40,0)}interest,
+Dialogue: 0,0:00:34.51,0:00:35.19,Cap,,0,0,0,,{\fad(40,0)}because you owed
+Dialogue: 0,0:00:35.19,0:00:36.79,Cap,,0,0,0,,{\fad(40,0)}more for longer.
+Dialogue: 0,0:00:36.79,0:00:38.71,Cap,,0,0,0,,{\fad(40,0)}To have {\c&H33BEF7&}R111 000{\c&HDFEEF4&}
+Dialogue: 0,0:00:38.71,0:00:39.51,Cap,,0,0,0,,{\fad(40,0)}ready, you'd
+Dialogue: 0,0:00:39.51,0:00:40.23,Cap,,0,0,0,,{\fad(40,0)}need to save
+Dialogue: 0,0:00:40.23,0:00:42.79,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R1 850{\c&HDFEEF4&} every
+Dialogue: 0,0:00:42.79,0:00:43.43,Cap,,0,0,0,,{\fad(40,0)}month.
+Dialogue: 0,0:00:43.43,0:00:43.99,Cap,,0,0,0,,{\fad(40,0)}More than the
+Dialogue: 0,0:00:43.99,0:00:45.91,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R1 400{\c&HDFEEF4&} you
+Dialogue: 0,0:00:45.91,0:00:46.55,Cap,,0,0,0,,{\fad(40,0)}saved.
+Dialogue: 0,0:00:46.55,0:00:47.43,Cap,,0,0,0,,{\fad(40,0)}So before you
+Dialogue: 0,0:00:47.43,0:00:48.55,Cap,,0,0,0,,{\fad(40,0)}sign, ask one
+Dialogue: 0,0:00:48.55,0:00:49.51,Cap,,0,0,0,,{\fad(40,0)}question:
+Dialogue: 0,0:00:49.51,0:00:50.39,Cap,,0,0,0,,{\fad(40,0)}how will I pay
+Dialogue: 0,0:00:50.39,0:00:51.59,Cap,,0,0,0,,{\fad(40,0)}the balloon?
+Dialogue: 0,0:00:51.59,0:00:52.31,Cap,,0,0,0,,{\fad(40,0)}The full guide
+Dialogue: 0,0:00:52.31,0:00:52.99,Cap,,0,0,0,,{\fad(40,0)}is on the
+Dialogue: 0,0:00:52.99,0:00:53.62,Cap,,0,0,0,,{\fad(40,0)}channel.
+Dialogue: 0,0:00:53.62,0:00:55.00,Cap,,0,0,0,,{\fad(40,0)}So remember:

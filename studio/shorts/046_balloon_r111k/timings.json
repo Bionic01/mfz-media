@@ -1,0 +1,76 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 17 Dec 2026",
+ "duration": 55.1,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 2.99,
+   "n": 4,
+   "text": "Cheaper instalment. Bigger bill."
+  },
+  {
+   "key": "setup",
+   "start": 3.27,
+   "end": 9.83,
+   "n": 15,
+   "text": "Take a R300,000 car over five years, at today's prime rate of 10.75%."
+  },
+  {
+   "key": "none",
+   "start": 9.91,
+   "end": 14.47,
+   "n": 10,
+   "text": "With no balloon, you pay about R6,485 a month."
+  },
+  {
+   "key": "balloon",
+   "start": 14.55,
+   "end": 21.99,
+   "n": 16,
+   "text": "Add a 37% balloon, and it drops to about R5,080. About R1,400 less."
+  },
+  {
+   "key": "bill",
+   "start": 22.07,
+   "end": 30.07,
+   "n": 18,
+   "text": "But in month sixty, one bill arrives: R111,000. And the car isn't fully yours until it's paid."
+  },
+  {
+   "key": "interest",
+   "start": 30.15,
+   "end": 36.71,
+   "n": 15,
+   "text": "You also pay about R26,700 more in interest, because you owed more for longer."
+  },
+  {
+   "key": "save",
+   "start": 36.79,
+   "end": 46.39,
+   "n": 20,
+   "text": "To have R111,000 ready, you'd need to save R1,850 every month. More than the R1,400 you saved."
+  },
+  {
+   "key": "rule",
+   "start": 46.55,
+   "end": 51.51,
+   "n": 13,
+   "text": "So before you sign, ask one question: how will I pay the balloon?"
+  },
+  {
+   "key": "guide",
+   "start": 51.59,
+   "end": 53.483,
+   "n": 7,
+   "text": "The full guide is on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 53.617,
+   "end": 54.55,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}
