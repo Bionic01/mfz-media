@@ -1,0 +1,33 @@
+{
+ "duration": 482.68,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_problem",
+   "start": 58.88
+  },
+  {
+   "key": "ch2_kiosk",
+   "start": 115.254
+  },
+  {
+   "key": "ch3_growth",
+   "start": 168.321
+  },
+  {
+   "key": "ch4_money",
+   "start": 237.71
+  },
+  {
+   "key": "ch5_you",
+   "start": 314.164
+  },
+  {
+   "key": "ch6_recap",
+   "start": 442.804
+  }
+ ]
+}
