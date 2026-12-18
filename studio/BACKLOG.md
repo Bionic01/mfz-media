@@ -79,6 +79,12 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 - TFSA complete guide (main01), two-pot retirement system (main02), emergency fund from zero (main03, 11 Nov 2026), Capitec story + bank fees (main04, 13 Nov 2026), Black Friday and store cards (main05, 16 Nov 2026), the repo rate explained (main06, 18 Nov 2026), Steinhoff story (main07, 20 Nov 2026)
 - Made and scheduled: debt review vs consolidation (main08, 23 Nov), Shoprite story (main09, 25 Nov), bonus/13th cheque tax (main10, 27 Nov), Eskom story (main11, 30 Nov), stokvels (main12, 2 Dec), festive budget (main13, 4 Dec), VBS Mutual Bank story + CODI R100,000 rule (main14, 7 Dec), credit score how-to (main15, 9 Dec), PEP and Mr Price story + cost per wear (main16, 11 Dec), savings vs money market vs fixed deposit (main17, 14 Dec), African Bank story + 'your debt follows you' (main18, 16 Dec)
 
+## Shorts from main20 (GoTyme Bank story, live 21 Dec 16:00): build at least 3 of 4 as Shorts
+- ~~Built: the same R500 costs R26 at another bank's ATM or R3 at a till point (BusinessTech 5 Aug 2026, FNB Gold Aspire as listed); 4 times a month = R1,248 vs R144 a year.~~ USED: Short 047, 21 Dec 2026 (built; frame 1 SAME R500 OUT / R26 OR R3?; also carries the R2,000-once tip (R68 vs R104), so the next one needs another angle).
+- Built: "free" account vs R7.50 a month (Hippo 2026): the R90 a year you see vs the R1,248 ATM habit you don't (verify Hippo's 2026 column on the day).
+- Built: PayShap on GoTyme: free up to R5,000, then a flat R7 (Euromoney 17 Jul 2026; check GoTyme's current pricing page on the day).
+- Built: 3 million to 13 million customers with no branches (BusinessTech 31 Mar 2021; ITWeb 29 Oct 2026), lesson: kiosks and tills cut the cost of a bank, and your fees.
+
 ## Shorts from main19 (balloon payment, live 18 Dec 16:00): build at least 3 of 4 as Shorts
 - ~~Built: R1,400 a month less, then a R111,000 bill at month 60 (R300,000, 60 months, prime 10.75%, 37% balloon; calc.py).~~ USED: Short 046, 20 Dec 2026 (built; frame 1 R1 400 LESS A MONTH. / THEN A R111 000 BILL.; also carries +R26,700 interest and 'R1,850 a month to save it, more than the R1,400 saved', so the next balloon Short needs another angle).
 - Built: month 60, three doors: pay R111,000 cash, refinance it (R111,000 over 3 years at 10.75% = R3,621 a month; R46,000 more than no balloon), or trade the car in.
