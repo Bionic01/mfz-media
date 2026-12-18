@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.19,Cap,,0,0,0,,{\fad(40,0)}Same {\c&H33BEF7&}R500{\c&HDFEEF4&} out.
+Dialogue: 0,0:00:02.19,0:00:04.59,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R26,{\c&HDFEEF4&} or {\c&H33BEF7&}R3.{\c&HDFEEF4&}
+Dialogue: 0,0:00:04.59,0:00:05.19,Cap,,0,0,0,,{\fad(40,0)}It depends on
+Dialogue: 0,0:00:05.19,0:00:05.67,Cap,,0,0,0,,{\fad(40,0)}where you take
+Dialogue: 0,0:00:05.67,0:00:06.51,Cap,,0,0,0,,{\fad(40,0)}it out.
+Dialogue: 0,0:00:06.51,0:00:07.19,Cap,,0,0,0,,{\fad(40,0)}On one big
+Dialogue: 0,0:00:07.19,0:00:07.99,Cap,,0,0,0,,{\fad(40,0)}bank's everyday
+Dialogue: 0,0:00:07.99,0:00:09.03,Cap,,0,0,0,,{\fad(40,0)}account, another
+Dialogue: 0,0:00:09.03,0:00:09.83,Cap,,0,0,0,,{\fad(40,0)}bank's ATM
+Dialogue: 0,0:00:09.83,0:00:11.35,Cap,,0,0,0,,{\fad(40,0)}charges {\c&H33BEF7&}R12,{\c&HDFEEF4&}
+Dialogue: 0,0:00:11.35,0:00:12.71,Cap,,0,0,0,,{\fad(40,0)}plus {\c&H33BEF7&}R2.80{\c&HDFEEF4&} for
+Dialogue: 0,0:00:12.71,0:00:14.31,Cap,,0,0,0,,{\fad(40,0)}every {\c&H33BEF7&}R100.{\c&HDFEEF4&}
+Dialogue: 0,0:00:14.31,0:00:15.99,Cap,,0,0,0,,{\fad(40,0)}That's {\c&H33BEF7&}R26.{\c&HDFEEF4&}
+Dialogue: 0,0:00:15.99,0:00:16.67,Cap,,0,0,0,,{\fad(40,0)}Take the same
+Dialogue: 0,0:00:16.67,0:00:17.27,Cap,,0,0,0,,{\fad(40,0)}cash out at a
+Dialogue: 0,0:00:17.27,0:00:17.83,Cap,,0,0,0,,{\fad(40,0)}shop's till
+Dialogue: 0,0:00:17.83,0:00:18.59,Cap,,0,0,0,,{\fad(40,0)}point:
+Dialogue: 0,0:00:18.59,0:00:19.43,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R3.{\c&HDFEEF4&}
+Dialogue: 0,0:00:19.43,0:00:19.75,Cap,,0,0,0,,{\fad(40,0)}On some
+Dialogue: 0,0:00:19.75,0:00:20.47,Cap,,0,0,0,,{\fad(40,0)}accounts,
+Dialogue: 0,0:00:20.47,0:00:21.35,Cap,,0,0,0,,{\fad(40,0)}nothing.
+Dialogue: 0,0:00:21.35,0:00:21.99,Cap,,0,0,0,,{\fad(40,0)}Do that four
+Dialogue: 0,0:00:21.99,0:00:23.03,Cap,,0,0,0,,{\fad(40,0)}times a month.
+Dialogue: 0,0:00:23.03,0:00:23.51,Cap,,0,0,0,,{\fad(40,0)}At the other
+Dialogue: 0,0:00:23.51,0:00:24.63,Cap,,0,0,0,,{\fad(40,0)}bank's ATM,
+Dialogue: 0,0:00:24.63,0:00:27.19,Cap,,0,0,0,,{\fad(40,0)}that's {\c&H33BEF7&}R1 248{\c&HDFEEF4&} a
+Dialogue: 0,0:00:27.19,0:00:27.83,Cap,,0,0,0,,{\fad(40,0)}year.
+Dialogue: 0,0:00:27.83,0:00:28.71,Cap,,0,0,0,,{\fad(40,0)}At the till,
+Dialogue: 0,0:00:28.71,0:00:30.51,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R144.{\c&HDFEEF4&}
+Dialogue: 0,0:00:30.51,0:00:31.47,Cap,,0,0,0,,{\fad(40,0)}Same cash.
+Dialogue: 0,0:00:31.47,0:00:33.75,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R1 104{\c&HDFEEF4&} a year
+Dialogue: 0,0:00:33.75,0:00:34.71,Cap,,0,0,0,,{\fad(40,0)}apart.
+Dialogue: 0,0:00:34.71,0:00:35.27,Cap,,0,0,0,,{\fad(40,0)}Stuck with that
+Dialogue: 0,0:00:35.27,0:00:36.15,Cap,,0,0,0,,{\fad(40,0)}ATM?
+Dialogue: 0,0:00:36.15,0:00:37.59,Cap,,0,0,0,,{\fad(40,0)}Take out {\c&H33BEF7&}R2 000{\c&HDFEEF4&}
+Dialogue: 0,0:00:37.59,0:00:39.35,Cap,,0,0,0,,{\fad(40,0)}once, not {\c&H33BEF7&}R500{\c&HDFEEF4&}
+Dialogue: 0,0:00:39.35,0:00:40.51,Cap,,0,0,0,,{\fad(40,0)}four times:
+Dialogue: 0,0:00:40.51,0:00:42.23,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R68{\c&HDFEEF4&} a month, not
+Dialogue: 0,0:00:42.23,0:00:43.71,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R104.{\c&HDFEEF4&}
+Dialogue: 0,0:00:43.71,0:00:44.95,Cap,,0,0,0,,{\fad(40,0)}Fees change, so
+Dialogue: 0,0:00:44.95,0:00:45.63,Cap,,0,0,0,,{\fad(40,0)}check your own
+Dialogue: 0,0:00:45.63,0:00:46.39,Cap,,0,0,0,,{\fad(40,0)}bank's fee guide
+Dialogue: 0,0:00:46.39,0:00:47.59,Cap,,0,0,0,,{\fad(40,0)}for one line:
+Dialogue: 0,0:00:47.59,0:00:47.95,Cap,,0,0,0,,{\fad(40,0)}cash
+Dialogue: 0,0:00:47.95,0:00:48.87,Cap,,0,0,0,,{\fad(40,0)}withdrawals.
+Dialogue: 0,0:00:48.87,0:00:49.67,Cap,,0,0,0,,{\fad(40,0)}The full GoTyme
+Dialogue: 0,0:00:49.67,0:00:50.67,Cap,,0,0,0,,{\fad(40,0)}Bank story is on
+Dialogue: 0,0:00:50.67,0:00:51.59,Cap,,0,0,0,,{\fad(40,0)}the channel.
+Dialogue: 0,0:00:51.59,0:00:53.00,Cap,,0,0,0,,{\fad(40,0)}So remember:

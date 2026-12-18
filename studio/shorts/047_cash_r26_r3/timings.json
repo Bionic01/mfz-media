@@ -1,0 +1,76 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 18 Dec 2026",
+ "duration": 53.1,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.55,
+   "n": 9,
+   "text": "Same R500 out. R26, or R3."
+  },
+  {
+   "key": "where",
+   "start": 4.59,
+   "end": 6.39,
+   "n": 8,
+   "text": "It depends on where you take it out."
+  },
+  {
+   "key": "atm",
+   "start": 6.51,
+   "end": 15.91,
+   "n": 23,
+   "text": "On one big bank's everyday account, another bank's ATM charges R12, plus R2.80 for every R100. That's R26."
+  },
+  {
+   "key": "till",
+   "start": 15.99,
+   "end": 21.27,
+   "n": 16,
+   "text": "Take the same cash out at a shop's till point: R3. On some accounts, nothing."
+  },
+  {
+   "key": "year",
+   "start": 21.35,
+   "end": 30.39,
+   "n": 21,
+   "text": "Do that four times a month. At the other bank's ATM, that's R1,248 a year. At the till, R144."
+  },
+  {
+   "key": "gap",
+   "start": 30.51,
+   "end": 34.63,
+   "n": 7,
+   "text": "Same cash. R1,104 a year apart."
+  },
+  {
+   "key": "tip",
+   "start": 34.71,
+   "end": 43.67,
+   "n": 21,
+   "text": "Stuck with that ATM? Take out R2,000 once, not R500 four times: R68 a month, not R104."
+  },
+  {
+   "key": "rule",
+   "start": 43.71,
+   "end": 48.79,
+   "n": 14,
+   "text": "Fees change, so check your own bank's fee guide for one line: cash withdrawals."
+  },
+  {
+   "key": "guide",
+   "start": 48.87,
+   "end": 51.51,
+   "n": 10,
+   "text": "The full GoTyme Bank story is on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 51.59,
+   "end": 52.55,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}

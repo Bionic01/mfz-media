@@ -1,0 +1,11 @@
+# Short 047 facts (verified 18 Dec 2026)
+
+Built as a Short (not a re-cut) from main20 (GoTyme Bank story, live Mon 21 Dec 2026 16:00), whose worked example this uses. Goes out Mon 21 Dec 18:00, two hours after main20, and points to it. Topic switch: bank fees, after car finance (046). The voice names no bank in the example ("one big bank's everyday account", as in main20); the account (FNB Gold Aspire) is named only in the on-screen source line and the description, as BusinessTech lists it. GoTyme Bank is named in the guide line, so its logo shows there (Rodney's Drive file gotyme-cyan.png, the brand's own cyan tile, gitignored img/).
+
+- **Other banks' ATM, R500: R26.00** = "R12.00 + R2.80 per R100" (FNB Gold Aspire). BusinessTech, "What banks in South Africa charge to let you access your own money", Jonathan Hoyle, 5 Aug 2026, read from the page 18 Dec 2026: https://businesstech.co.za/news/banking/867096/what-banks-in-south-africa-charge-to-let-you-access-your-own-money/ ("For ATMs outside a bank's network, FNB charges the highest withdrawal fee, at R26.00 for R500.")
+- **Till point, R500: R3.00** (FNB Gold Aspire, GoTyme Everyday); **Free**: Standard Bank MyMo plus, Absa Gold Value Account (same page, "Withdrawal fees from till points"). Voice: "3 rand. On some accounts, nothing."
+- **calc.py:** 4 x R26 x 12 = R1,248 a year; 4 x R3 x 12 = R144; gap R1,104. One R2,000 at another bank's ATM: R12 + 20 x R2.80 = R68 a month vs 4 x R26 = R104.
+- GoTyme Bank: current name (renamed from TymeBank in 2026; main20 facts.md; search 18 Dec 2026 shows GoTyme in ITWeb/TimesLIVE/BusinessTech Oct-Dec 2026).
+- On screen: source lines, "Example: R26 x 4 x 12 = R1 248; R3 x 4 x 12 = R144 (fees as listed by BusinessTech)", "General information, not financial advice", "Logo shown only to identify the bank. Not sponsored."
+
+final check: 18 Dec 2026 (about 10:40 SAST), all current. BusinessTech 5 Aug 2026 page re-read today (R26.00, R12.00 + R2.80 per R100, R3.00 till, free tills at Standard Bank MyMo plus and Absa Gold Value). FNB's later news (BusinessTech 4 Aug 2026 "Big change for FNB ATMs": currency display for foreign cards) changes no fee; FNB's yearly fee changes take effect mid-year, before the article. GoTyme name unchanged. calc.py re-run today.
