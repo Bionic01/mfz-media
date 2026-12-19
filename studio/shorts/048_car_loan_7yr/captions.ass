@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.95,Cap,,0,0,0,,{\fad(40,0)}Same car.
+Dialogue: 0,0:00:00.95,0:00:02.63,Cap,,0,0,0,,{\fad(40,0)}Seven-year loan.
+Dialogue: 0,0:00:02.63,0:00:05.03,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R39 000{\c&HDFEEF4&} more.
+Dialogue: 0,0:00:05.03,0:00:05.83,Cap,,0,0,0,,{\fad(40,0)}Last year,
+Dialogue: 0,0:00:05.83,0:00:06.79,Cap,,0,0,0,,{\fad(40,0)}nearly nine in
+Dialogue: 0,0:00:06.79,0:00:07.67,Cap,,0,0,0,,{\fad(40,0)}ten financed
+Dialogue: 0,0:00:07.67,0:00:08.47,Cap,,0,0,0,,{\fad(40,0)}cars were signed
+Dialogue: 0,0:00:08.47,0:00:09.51,Cap,,0,0,0,,{\fad(40,0)}for six years or
+Dialogue: 0,0:00:09.51,0:00:10.39,Cap,,0,0,0,,{\fad(40,0)}longer.
+Dialogue: 0,0:00:10.39,0:00:11.91,Cap,,0,0,0,,{\fad(40,0)}Take a {\c&H33BEF7&}R300 000{\c&HDFEEF4&}
+Dialogue: 0,0:00:11.91,0:00:12.79,Cap,,0,0,0,,{\fad(40,0)}car at today's
+Dialogue: 0,0:00:12.79,0:00:13.51,Cap,,0,0,0,,{\fad(40,0)}prime rate of
+Dialogue: 0,0:00:13.51,0:00:15.51,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}10.75%,{\c&HDFEEF4&} no
+Dialogue: 0,0:00:15.51,0:00:16.43,Cap,,0,0,0,,{\fad(40,0)}deposit.
+Dialogue: 0,0:00:16.43,0:00:17.43,Cap,,0,0,0,,{\fad(40,0)}Over five years,
+Dialogue: 0,0:00:17.43,0:00:18.07,Cap,,0,0,0,,{\fad(40,0)}you pay about
+Dialogue: 0,0:00:18.07,0:00:20.95,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R6 485{\c&HDFEEF4&} a month.
+Dialogue: 0,0:00:20.95,0:00:21.43,Cap,,0,0,0,,{\fad(40,0)}Over seven
+Dialogue: 0,0:00:21.43,0:00:22.31,Cap,,0,0,0,,{\fad(40,0)}years, about
+Dialogue: 0,0:00:22.31,0:00:24.47,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R5 097.{\c&HDFEEF4&}
+Dialogue: 0,0:00:24.47,0:00:26.39,Cap,,0,0,0,,{\fad(40,0)}Almost {\c&H33BEF7&}R1 400{\c&HDFEEF4&}
+Dialogue: 0,0:00:26.39,0:00:27.67,Cap,,0,0,0,,{\fad(40,0)}less a month.
+Dialogue: 0,0:00:27.67,0:00:28.63,Cap,,0,0,0,,{\fad(40,0)}But you pay for
+Dialogue: 0,0:00:28.63,0:00:29.75,Cap,,0,0,0,,{\fad(40,0)}twenty-four more
+Dialogue: 0,0:00:29.75,0:00:30.51,Cap,,0,0,0,,{\fad(40,0)}months.
+Dialogue: 0,0:00:30.51,0:00:31.03,Cap,,0,0,0,,{\fad(40,0)}The interest
+Dialogue: 0,0:00:31.03,0:00:31.91,Cap,,0,0,0,,{\fad(40,0)}grows from about
+Dialogue: 0,0:00:31.91,0:00:33.67,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R89 000{\c&HDFEEF4&} to about
+Dialogue: 0,0:00:33.67,0:00:35.83,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R128 000.{\c&HDFEEF4&}
+Dialogue: 0,0:00:35.83,0:00:36.35,Cap,,0,0,0,,{\fad(40,0)}That's about
+Dialogue: 0,0:00:36.35,0:00:38.27,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R39 000{\c&HDFEEF4&} more,
+Dialogue: 0,0:00:38.27,0:00:39.27,Cap,,0,0,0,,{\fad(40,0)}for exactly the
+Dialogue: 0,0:00:39.27,0:00:40.39,Cap,,0,0,0,,{\fad(40,0)}same car.
+Dialogue: 0,0:00:40.39,0:00:41.19,Cap,,0,0,0,,{\fad(40,0)}So before you
+Dialogue: 0,0:00:41.19,0:00:42.07,Cap,,0,0,0,,{\fad(40,0)}sign, compare
+Dialogue: 0,0:00:42.07,0:00:42.87,Cap,,0,0,0,,{\fad(40,0)}the total you'll
+Dialogue: 0,0:00:42.87,0:00:43.91,Cap,,0,0,0,,{\fad(40,0)}pay, not just
+Dialogue: 0,0:00:43.91,0:00:44.99,Cap,,0,0,0,,{\fad(40,0)}the instalment.
+Dialogue: 0,0:00:44.99,0:00:45.59,Cap,,0,0,0,,{\fad(40,0)}The full car
+Dialogue: 0,0:00:45.59,0:00:46.43,Cap,,0,0,0,,{\fad(40,0)}finance guide is
+Dialogue: 0,0:00:46.43,0:00:47.51,Cap,,0,0,0,,{\fad(40,0)}on the channel.
+Dialogue: 0,0:00:47.51,0:00:48.84,Cap,,0,0,0,,{\fad(40,0)}So remember:

@@ -1,0 +1,76 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 19 Dec 2026",
+ "duration": 48.94,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.75,
+   "n": 7,
+   "text": "Same car. Seven-year loan. R39,000 more."
+  },
+  {
+   "key": "trend",
+   "start": 5.03,
+   "end": 10.15,
+   "n": 15,
+   "text": "Last year, nearly nine in ten financed cars were signed for six years or longer."
+  },
+  {
+   "key": "setup",
+   "start": 10.39,
+   "end": 16.31,
+   "n": 14,
+   "text": "Take a R300,000 car at today's prime rate of 10.75%, no deposit."
+  },
+  {
+   "key": "five",
+   "start": 16.43,
+   "end": 20.79,
+   "n": 10,
+   "text": "Over five years, you pay about R6,485 a month."
+  },
+  {
+   "key": "seven",
+   "start": 20.95,
+   "end": 27.51,
+   "n": 12,
+   "text": "Over seven years, about R5,097. Almost R1,400 less a month."
+  },
+  {
+   "key": "catch",
+   "start": 27.67,
+   "end": 35.75,
+   "n": 18,
+   "text": "But you pay for twenty-four more months. The interest grows from about R89,000 to about R128,000."
+  },
+  {
+   "key": "total",
+   "start": 35.83,
+   "end": 40.31,
+   "n": 10,
+   "text": "That's about R39,000 more, for exactly the same car."
+  },
+  {
+   "key": "rule",
+   "start": 40.39,
+   "end": 44.95,
+   "n": 13,
+   "text": "So before you sign, compare the total you'll pay, not just the instalment."
+  },
+  {
+   "key": "guide",
+   "start": 44.99,
+   "end": 47.43,
+   "n": 9,
+   "text": "The full car finance guide is on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 47.51,
+   "end": 48.39,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}
