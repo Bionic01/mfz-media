@@ -88,7 +88,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 ## Shorts from main19 (balloon payment, live 18 Dec 16:00): build at least 3 of 4 as Shorts
 - ~~Built: R1,400 a month less, then a R111,000 bill at month 60 (R300,000, 60 months, prime 10.75%, 37% balloon; calc.py).~~ USED: Short 046, 20 Dec 2026 (built; frame 1 R1 400 LESS A MONTH. / THEN A R111 000 BILL.; also carries +R26,700 interest and 'R1,850 a month to save it, more than the R1,400 saved', so the next balloon Short needs another angle).
 - Built: month 60, three doors: pay R111,000 cash, refinance it (R111,000 over 3 years at 10.75% = R3,621 a month; R46,000 more than no balloon), or trade the car in.
-- Built: 72 months is the new average car loan (Lightstone via TopAuto 3 Jul 2026): R1,154 less a month, R26,536 more interest on a R424,900 car.
+- ~~Built: 72 months is the new average car loan (Lightstone via TopAuto 3 Jul 2026): R1,154 less a month, R26,536 more interest on a R424,900 car.~~ USED: Short 048, 22 Dec 2026 (built, reframed on main19's R300,000 car at prime 10.75%: 5 vs 7 years, R6,485 vs R5,097 a month, about R39,000 more; opens on Lightstone's 89% signed for 6+ years in 2025). Two car-finance Shorts (046, 048): the next Short should switch topic (main20 PayShap or 'free' account R7.50, or the VBS/credit built Shorts).
 - Built: a new car loses 30-40% of its value in 5 years (getWorth): with a balloon you can owe more than it's worth (R198,882 owed after 3 years).
 
 ## Shorts from main18 (African Bank, live 16 Dec 16:00): build at least 3 of 4 as Shorts
