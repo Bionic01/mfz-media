@@ -1,0 +1,29 @@
+{
+ "duration": 561.65,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_rule",
+   "start": 63.28
+  },
+  {
+   "key": "ch2_needs",
+   "start": 189.729
+  },
+  {
+   "key": "ch3_twenty",
+   "start": 329.557
+  },
+  {
+   "key": "ch4_steps",
+   "start": 428.816
+  },
+  {
+   "key": "ch5_recap",
+   "start": 500.336
+  }
+ ]
+}
