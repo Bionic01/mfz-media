@@ -774,11 +774,84 @@ function statement(L, { x = 960, y = 540, s = 1, w = 640, h = 760, title = 'BANK
   g.total = v => { tl.textContent = v; }; g.rows = out; g.hl(0); return g;
 }
 
+// ---------- added 20 Dec 2026 (main21 50/30/20 budget: monthly budgets, commuting, prepaid power) ----------
+/** a generic minibus taxi (side view, no branding, no route sign text unless given): g.tick(t, speed) spins the wheels and rocks the body; g.door(q) slides the door open */
+function taxi(L, { x = 960, y = 900, s = 1, col = '#f4f1ff', stripe = '#ff8f3a', flip = false, sign = '' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 4, 380, 28, .35); const bf = flip ? -1 : 1;
+  const body = sv('g', { transform: `scale(${bf},1)` }, g); const rock = sv('g', {}, body);
+  sv('path', { d: 'M-360,-70 L-360,-330 Q-356,-372 -312,-376 L220,-376 Q262,-374 290,-330 L350,-200 Q366,-170 366,-130 L366,-70Z', fill: fill(defs, col) }, rock);
+  sv('rect', { x: -360, y: -190, width: 726, height: 44, fill: fill(defs, stripe) }, rock);
+  const wins = []; for (let i = 0; i < 4; i++) wins.push(sv('rect', { x: -330 + i * 128, y: -350, width: 110, height: 110, rx: 14, fill: '#bfe9ff', opacity: .92 }, rock));
+  sv('path', { d: 'M196,-350 L240,-350 Q262,-348 276,-322 L318,-232 L196,-232Z', fill: '#bfe9ff', opacity: .95 }, rock);
+  const dr = sv('rect', { x: 50, y: -350, width: 128, height: 274, rx: 12, fill: dk(col, .08) }, rock); sv('rect', { x: 62, y: -338, width: 104, height: 98, rx: 10, fill: '#bfe9ff', opacity: .9 }, rock);
+  sv('rect', { x: -350, y: -370, width: 690, height: 10, rx: 5, fill: '#fff', opacity: .5 }, rock);
+  sv('rect', { x: 340, y: -140, width: 26, height: 30, rx: 8, fill: '#ffe9a8' }, rock); sv('rect', { x: -364, y: -140, width: 22, height: 30, rx: 8, fill: '#ff4f6a' }, rock);
+  if (sign) { sv('rect', { x: 200, y: -312, width: 100, height: 44, rx: 8, fill: '#1b1533' }, rock); txt(rock, sign, { x: 250, y: -278, 'font-size': 30, fill: '#ffd84a', transform: `translate(500,0) scale(${bf},1) translate(-500,0)` }); }
+  const wheels = [-220, 230].map(wx => { const wg = sv('g', { transform: `translate(${wx},-66)` }, body); sv('circle', { cx: 0, cy: 0, r: 70, fill: '#1b1533' }, wg); sv('circle', { cx: 0, cy: 0, r: 34, fill: '#c9cbe8' }, wg);
+    const sp = sv('g', {}, wg); for (let i = 0; i < 3; i++) sv('rect', { x: -4, y: -32, width: 8, height: 64, rx: 4, fill: '#8a8fb8', transform: `rotate(${i * 60})` }, sp); return sp; });
+  g.tick = (t, speed = 0) => { rock.setAttribute('transform', `translate(0,${(Math.sin(t * 8) * (speed ? 3 : .8)).toFixed(2)}) rotate(${(Math.sin(t * 3) * (speed ? .4 : .1)).toFixed(2)})`); wheels.forEach(w => w.setAttribute('transform', `rotate(${((t * speed * 300) % 360).toFixed(1)})`)); };
+  g.door = q => dr.setAttribute('transform', `translate(${(-120 * E.ioC(clamp(q))).toFixed(1)},0)`); g.tick(0); return g;
+}
+/** a generic prepaid electricity meter (no utility name): an LCD with units, a keypad and a blinking LED. g.set(v) shows a number; g.tick(t) */
+function meter(L, { x = 960, y = 540, s = 1, col = '#e9e4ff', units = '350.0', label = 'kWh' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); sv('rect', { x: -230 + 16, y: -320 + 22, width: 460, height: 640, rx: 40, fill: '#000', opacity: .3 }, g);
+  sv('rect', { x: -230, y: -320, width: 460, height: 640, rx: 40, fill: fill(defs, col) }, g); sv('rect', { x: -230, y: -320, width: 14, height: 640, rx: 7, fill: '#fff', opacity: .5 }, g);
+  sv('rect', { x: -180, y: -270, width: 360, height: 170, rx: 18, fill: '#1b2a1b' }, g); const scr = sv('rect', { x: -170, y: -260, width: 340, height: 150, rx: 12, fill: '#7dff9a', opacity: .9 }, g);
+  const v = txt(g, units, { x: 0, y: -168, 'font-size': 84, fill: '#0f3a1a', 'font-family': 'Barlow Condensed' }); txt(g, label, { x: 0, y: -120, 'font-size': 30, fill: '#0f3a1a' });
+  const keys = []; for (let i = 0; i < 12; i++) { const kx = -120 + (i % 3) * 120, ky = -40 + Math.floor(i / 3) * 80; keys.push(sv('rect', { x: kx - 44, y: ky - 28, width: 88, height: 56, rx: 16, fill: fill(defs, '#3a3f6a') }, g)); txt(g, ['1','2','3','4','5','6','7','8','9','*','0','#'][i], { x: kx, y: ky + 14, 'font-size': 36, fill: '#fff' }); }
+  const led = sv('circle', { cx: 170, cy: -290, r: 12, fill: '#ff3d5a' }, g);
+  g.set = val => { v.textContent = val; }; g.tick = t => { led.setAttribute('opacity', Math.sin(t * 6) > 0 ? 1 : .25); scr.setAttribute('opacity', (.82 + .1 * Math.sin(t * 2)).toFixed(2)); keys.forEach((k, i) => k.setAttribute('opacity', Math.floor(t * 4) % 12 === i ? .6 : 1)); };
+  g.tick(0); return g;
+}
+/** the budget splitter (a moving diagram): pay pours from a pipe at the top into labelled jars; coins travel along each branch in proportion to its share.
+    parts: [{ pct, label, val, col }]. g.flow(t, k) moves coins (k 0..1 = how far the pour has got); g.fill(q) fills the jars (to pct); g.setPct(i, pct, val) re-labels a branch */
+function splitter(L, { x = 960, y = 120, s = 1, parts = [], pay = 'R15 000', spread = 520, jarY = 760, col = '#f7be33' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const n = parts.length;
+  sv('rect', { x: -170, y: -40, width: 340, height: 110, rx: 30, fill: fill(defs, '#2a2f55') }, g); txt(g, pay, { x: 0, y: 40, 'font-size': 70, fill: col });
+  const paths = [], coins = [], jars = [], labs = [], vals = [];
+  parts.forEach((p, i) => { const jx = (i - (n - 1) / 2) * spread; const d = `M0,70 C0,${jarY * .45} ${jx},${jarY * .35} ${jx},${jarY - 330}`;
+    sv('path', { d, stroke: '#000', 'stroke-width': 30, opacity: .2, fill: 'none', transform: 'translate(8,10)' }, g);
+    const pa = sv('path', { d, stroke: lit(p.col, .2), 'stroke-width': 26, fill: 'none', 'stroke-linecap': 'round', opacity: .55 }, g); paths.push(pa);
+    const jg = sv('g', { transform: `translate(${jx},${jarY})` }, g); groundShadow(jg, defs, 0, 0, 170, 26, .35);
+    const cp = C.uid('sj'); const cl = sv('clipPath', { id: cp }, defs); sv('rect', { x: -150, y: -320, width: 300, height: 320, rx: 50 }, cl);
+    const inner = sv('g', { 'clip-path': `url(#${cp})` }, jg); sv('rect', { x: -150, y: -320, width: 300, height: 320, fill: '#bfe9ff', opacity: .22 }, inner);
+    const lq = sv('rect', { x: -150, y: 0, width: 300, height: 0, fill: fill(defs, p.col) }, inner); const sh = sv('rect', { x: -150, y: 0, width: 300, height: 14, fill: '#fff', opacity: .35 }, inner);
+    sv('rect', { x: -150, y: -320, width: 300, height: 320, rx: 50, fill: 'none', stroke: '#e8f8ff', 'stroke-width': 10, opacity: .75 }, jg);
+    sv('rect', { x: -124, y: -290, width: 16, height: 220, rx: 8, fill: '#fff', opacity: .4 }, jg);
+    labs.push(txt(jg, p.label, { x: 0, y: 70, 'font-size': 52, fill: '#fff' })); vals.push(txt(jg, p.val || '', { x: 0, y: 138, 'font-size': 60, fill: lit(p.col, .35) }));
+    const pc = txt(jg, Math.round(p.pct) + '%', { x: 0, y: -130, 'font-size': 84, fill: '#fff' }); jars.push({ lq, sh, pc, p });
+    const cs = []; for (let k = 0; k < 4; k++) cs.push(coin(L, { parent: g, x: 0, y: 0, r: 22, col: p.col, label: 'R' })); coins.push(cs); });
+  g.flow = (t, k = 1) => paths.forEach((pa, i) => { const len = pa.getTotalLength(); coins[i].forEach((c, j) => { const u = ((t * .5 + j / 4) % 1); const ok = k > 0 && u < k;
+    const P = pa.getPointAtLength(u * len); T(c, P.x, P.y, 0, ok ? 1 : .001); c.setAttribute('opacity', ok ? 1 : 0); }); });
+  g.fill = q => jars.forEach(j => { const h = 300 * clamp(q) * Math.min(1, j.p.pct / 70); j.lq.setAttribute('y', -h); j.lq.setAttribute('height', h); j.sh.setAttribute('y', -h); });
+  g.setPct = (i, pct, val) => { jars[i].p.pct = pct; jars[i].pc.textContent = Math.round(pct) + '%'; if (val !== undefined) vals[i].textContent = val; };
+  g.jars = jars; g.vals = vals; g.labs = labs; g.flow(0, 0); g.fill(0); return g;
+}
+/** a little picket fence (the rule "puts a fence around" wants): g.build(q) raises the pickets one by one */
+function fence(L, { x = 960, y = 900, s = 1, n = 9, w = 900, col = '#fff3d6' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const ps = [];
+  sv('rect', { x: -w / 2, y: -150, width: w, height: 26, rx: 10, fill: fill(defs, dk(col, .12)) }, g); sv('rect', { x: -w / 2, y: -80, width: w, height: 26, rx: 10, fill: fill(defs, dk(col, .12)) }, g);
+  for (let i = 0; i < n; i++) { const px = -w / 2 + 30 + i * (w - 60) / (n - 1); const p = sv('path', { d: `M${px - 26},0 L${px - 26},-200 L${px},-240 L${px + 26},-200 L${px + 26},0Z`, fill: fill(defs, col) }, g); ps.push(p); }
+  g.build = q => ps.forEach((p, i) => { const k = E.outB(clamp(q * n - i)); p.setAttribute('transform', `translate(0,${((1 - k) * 60).toFixed(1)}) scale(1,${Math.max(.001, k).toFixed(3)})`); p.style.transformOrigin = 'center bottom'; p.setAttribute('opacity', k > 0 ? 1 : 0); });
+  g.build(1); return g;
+}
+/** a generic closed book with a title in our own type (never a real cover): g.open(q) swings the cover; g.tick(t) */
+function book(L, { x = 960, y = 540, s = 1, col = '#3a4fd0', title = 'BOOK', sub = '', year = '' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); sv('rect', { x: -230 + 18, y: -310 + 24, width: 460, height: 620, rx: 18, fill: '#000', opacity: .3 }, g);
+  sv('rect', { x: -220, y: -300, width: 450, height: 600, rx: 12, fill: '#fffdf6' }, g); for (let i = 0; i < 9; i++) sv('rect', { x: -170, y: -230 + i * 56, width: 330, height: 10, rx: 5, fill: '#d9d4ee' }, g);
+  const cov = sv('g', {}, g); sv('rect', { x: -230, y: -310, width: 460, height: 620, rx: 18, fill: fill(defs, col) }, cov); sv('rect', { x: -230, y: -310, width: 34, height: 620, rx: 12, fill: dk(col, .3) }, cov);
+  txt(cov, title, { x: 16, y: -60, 'font-size': 76, fill: '#fff' }); if (sub) txt(cov, sub, { x: 16, y: 10, 'font-size': 36, fill: lit(col, .6) }); if (year) txt(cov, year, { x: 16, y: 240, 'font-size': 56, fill: '#ffd84a' });
+  const sh = sv('rect', { x: -180, y: -310, width: 60, height: 620, fill: '#fff', opacity: .12 }, cov);
+  g.open = q => cov.setAttribute('transform', `translate(-230,0) scale(${(1 - .92 * E.ioC(clamp(q))).toFixed(3)},1) translate(230,0)`);
+  g.tick = t => sh.setAttribute('x', (-180 + ((t * 120) % 520)).toFixed(1)); g.open(0); return g;
+}
+
 C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer,
   logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope, gauge, report, card,
   tee, priceTag, rack, truck, ship, till, shelf,
   lockbox, pool, hourglass, basket, tap,
   sofa, splitBank, ballChain,
   car, balloon, keys, monthTrack,
-  fingerprint, kiosk, atm, statement };
+  fingerprint, kiosk, atm, statement,
+  taxi, meter, splitter, fence, book };
 })();

@@ -95,3 +95,15 @@ studio/videos/main19_balloon_payment/qa/
 studio/videos/main20_gotyme/img/
 studio/videos/main20_gotyme/audio/
 studio/videos/main20_gotyme/*.mp4
+studio/videos/main21_50_30_20/img/
+studio/videos/main21_50_30_20/audio/
+studio/videos/main21_50_30_20/MoneyFromZero_*.mp4
+studio/videos/main21_50_30_20/*.mp4
+studio/videos/main21_50_30_20/*.wav
+studio/videos/main21_50_30_20/*.log
+studio/videos/main21_50_30_20/thumbnail.png
+studio/videos/main21_50_30_20/video_silent.mp4.chunks/
+studio/videos/main21_50_30_20/snaps/
+studio/videos/main21_50_30_20/thumbsnap/
+studio/videos/main21_50_30_20/qa/
+studio/videos/main21_50_30_20/snap_times.txt
