@@ -1,0 +1,76 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 21 Dec 2026",
+ "duration": 54.46,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.71,
+   "n": 8,
+   "text": "Same salary. R306 a day, not R484."
+  },
+  {
+   "key": "early",
+   "start": 4.95,
+   "end": 8.27,
+   "n": 11,
+   "text": "Some workers were paid as early as the thirteenth of December."
+  },
+  {
+   "key": "gap",
+   "start": 8.47,
+   "end": 12.47,
+   "n": 12,
+   "text": "If your next payday is the end of January, that's forty-nine days."
+  },
+  {
+   "key": "math",
+   "start": 12.63,
+   "end": 21.91,
+   "n": 18,
+   "text": "Take R15,000. Over thirty-one days, that's about R484 a day. Over forty-nine days, it's only R306."
+  },
+  {
+   "key": "fast",
+   "start": 21.95,
+   "end": 30.31,
+   "n": 20,
+   "text": "And it goes fast. In 2024, Standard Bank found entry-level customers spent half their December pay in just six days."
+  },
+  {
+   "key": "rest",
+   "start": 30.39,
+   "end": 35.27,
+   "n": 13,
+   "text": "Do that, and the other forty-three days run on R174 a day."
+  },
+  {
+   "key": "fix",
+   "start": 35.35,
+   "end": 42.95,
+   "n": 22,
+   "text": "So do this today. Take what's left. Put your January bills aside first. Then divide the rest by the days until payday."
+  },
+  {
+   "key": "example",
+   "start": 43.07,
+   "end": 50.79,
+   "n": 16,
+   "text": "R7,800 left, R3,900 in bills, thirty-nine days to go? That's R100 a day."
+  },
+  {
+   "key": "guide",
+   "start": 50.83,
+   "end": 52.87,
+   "n": 8,
+   "text": "The full budget guide is on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 52.95,
+   "end": 53.91,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}
