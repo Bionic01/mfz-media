@@ -88,7 +88,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 - Made and scheduled: debt review vs consolidation (main08, 23 Nov), Shoprite story (main09, 25 Nov), bonus/13th cheque tax (main10, 27 Nov), Eskom story (main11, 30 Nov), stokvels (main12, 2 Dec), festive budget (main13, 4 Dec), VBS Mutual Bank story + CODI R100,000 rule (main14, 7 Dec), credit score how-to (main15, 9 Dec), PEP and Mr Price story + cost per wear (main16, 11 Dec), savings vs money market vs fixed deposit (main17, 14 Dec), African Bank story + 'your debt follows you' (main18, 16 Dec), balloon payment (main19, 18 Dec), GoTyme Bank story (main20, 21 Dec), 50/30/20 budget in rand (main21, 23 Dec)
 
 ## Shorts from main21 (50/30/20 budget, live 23 Dec 16:00): build at least 3 of 4 as Shorts
-- Built (same money, two outcomes): R15,000 over 49 days = R306 a day, not R484 (paid 13 Dec, next pay 31 Jan; EWN 10 Dec 2026 "as early as 13 December"; calc.py).
+- ~~Built (same money, two outcomes): R15,000 over 49 days = R306 a day, not R484 (paid 13 Dec, next pay 31 Jan; EWN 10 Dec 2026 "as early as 13 December"; calc.py).~~ USED: Short 049, 23 Dec 2026 (also carries 'half gone in six days = R174 a day for 43 days' and the (left - bills) / days method). The next main21 Short can take the R96-a-day taxis or the R150 debit order.
 - Built: R15,000 take-home split 50/30/20 = R7,500 / R4,500 / R3,000, and what to do when needs are 65% (take it from wants: R2,217, never from the R3,000).
 - Built: two taxis there and back = R96 a day = R1,920 a month (PMBEJD Nov 2026, Pietermaritzburg fares; check the December index on the day).
 - Built: one forgotten R150 debit order = R1,800 a year; check your debit orders in the first week of January.

@@ -51,3 +51,4 @@ only news media are exempt, s4.2). Rand notes stay stylised.
 | How the petrol price is set, and how to spend less on fuel (Wed 2 Dec) | A South African price board; a refinery (Natref or Sasol Secunda) | The price board. RECEIVED: the pump counter running (kit/footage) | DMPR |
 | Festive season on a budget (Mon 7 Dec) | none | Optional: a busy mall or festive aisle | none |
 | Stokvels (Fri 4 Dec) | A stokvel meeting or a December grocery stokvel (with everyone's OK) | Same, optional | NASASA |
+- **Standard Bank logo (21 Dec 2026):** not in the Drive folder "Brand logos for thumbnails"; needed whenever the voice names the bank (Short 049 used a plain name card).
