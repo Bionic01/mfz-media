@@ -89,7 +89,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 
 ## Shorts from main21 (50/30/20 budget, live 23 Dec 16:00): build at least 3 of 4 as Shorts
 - ~~Built (same money, two outcomes): R15,000 over 49 days = R306 a day, not R484 (paid 13 Dec, next pay 31 Jan; EWN 10 Dec 2026 "as early as 13 December"; calc.py).~~ USED: Short 049, 23 Dec 2026 (also carries 'half gone in six days = R174 a day for 43 days' and the (left - bills) / days method). The next main21 Short can take the R96-a-day taxis or the R150 debit order.
-- Built: R15,000 take-home split 50/30/20 = R7,500 / R4,500 / R3,000, and what to do when needs are 65% (take it from wants: R2,217, never from the R3,000).
+- ~~Built: R15,000 take-home split 50/30/20 = R7,500 / R4,500 / R3,000, and what to do when needs are 65% (take it from wants: R2,217, never from the R3,000).~~ USED: Short 050, 24 Dec 2026 (built; frame 1 R15 000 TAKE-HOME? SPLIT IT 50/30/20; also carries 'about R72 a day' and 'pay the 20% first, on payday'). Two main21 Shorts in a row (049, 050): the next Short can be the 3rd and last main21 (R96-a-day taxis or the R150 debit order) or switch topic.
 - Built: two taxis there and back = R96 a day = R1,920 a month (PMBEJD Nov 2026, Pietermaritzburg fares; check the December index on the day).
 - Built: one forgotten R150 debit order = R1,800 a year; check your debit orders in the first week of January.
 
