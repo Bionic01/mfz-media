@@ -1,0 +1,83 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 22 Dec 2026",
+ "duration": 53.9,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 3.27,
+   "n": 7,
+   "text": "R15,000 take-home? Split it like this."
+  },
+  {
+   "key": "rule",
+   "start": 3.43,
+   "end": 6.31,
+   "n": 7,
+   "text": "It's called the fifty, thirty, twenty rule."
+  },
+  {
+   "key": "needs",
+   "start": 6.35,
+   "end": 13.27,
+   "n": 12,
+   "text": "Fifty percent, R7,500, goes to needs: rent, transport, food and electricity."
+  },
+  {
+   "key": "wants",
+   "start": 13.35,
+   "end": 19.67,
+   "n": 11,
+   "text": "Thirty percent, R4,500, goes to wants: takeaways, outings, new clothes."
+  },
+  {
+   "key": "future",
+   "start": 19.79,
+   "end": 25.91,
+   "n": 15,
+   "text": "And twenty percent, R3,000, goes to your future: savings, or paying off debt faster."
+  },
+  {
+   "key": "problem",
+   "start": 26.07,
+   "end": 32.23,
+   "n": 12,
+   "text": "But what if your needs already cost R9,783? That's sixty-five percent."
+  },
+  {
+   "key": "fix",
+   "start": 32.27,
+   "end": 35.75,
+   "n": 10,
+   "text": "Don't touch the R3,000. Take it from the wants."
+  },
+  {
+   "key": "math",
+   "start": 35.79,
+   "end": 45.99,
+   "n": 15,
+   "text": "R15,000, minus R9,783, minus R3,000, leaves R2,217 for wants. About R72 a day."
+  },
+  {
+   "key": "why",
+   "start": 46.07,
+   "end": 50.15,
+   "n": 12,
+   "text": "The twenty percent is your safety net. Pay it first, on payday."
+  },
+  {
+   "key": "guide",
+   "start": 50.23,
+   "end": 52.31,
+   "n": 8,
+   "text": "The full worked budget is on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 52.39,
+   "end": 53.35,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}

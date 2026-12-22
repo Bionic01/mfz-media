@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.27,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R15 000{\c&HDFEEF4&}
+Dialogue: 0,0:00:01.27,0:00:02.31,Cap,,0,0,0,,{\fad(40,0)}take-home?
+Dialogue: 0,0:00:02.31,0:00:02.87,Cap,,0,0,0,,{\fad(40,0)}Split it like
+Dialogue: 0,0:00:02.87,0:00:03.43,Cap,,0,0,0,,{\fad(40,0)}this.
+Dialogue: 0,0:00:03.43,0:00:04.07,Cap,,0,0,0,,{\fad(40,0)}It's called the
+Dialogue: 0,0:00:04.07,0:00:05.43,Cap,,0,0,0,,{\fad(40,0)}fifty, thirty,
+Dialogue: 0,0:00:05.43,0:00:06.35,Cap,,0,0,0,,{\fad(40,0)}twenty rule.
+Dialogue: 0,0:00:06.35,0:00:07.35,Cap,,0,0,0,,{\fad(40,0)}Fifty percent,
+Dialogue: 0,0:00:07.35,0:00:09.59,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R7 500,{\c&HDFEEF4&} goes to
+Dialogue: 0,0:00:09.59,0:00:10.47,Cap,,0,0,0,,{\fad(40,0)}needs:
+Dialogue: 0,0:00:10.47,0:00:11.83,Cap,,0,0,0,,{\fad(40,0)}rent, transport,
+Dialogue: 0,0:00:11.83,0:00:12.23,Cap,,0,0,0,,{\fad(40,0)}food and
+Dialogue: 0,0:00:12.23,0:00:13.35,Cap,,0,0,0,,{\fad(40,0)}electricity.
+Dialogue: 0,0:00:13.35,0:00:14.31,Cap,,0,0,0,,{\fad(40,0)}Thirty percent,
+Dialogue: 0,0:00:14.31,0:00:16.47,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R4 500,{\c&HDFEEF4&} goes to
+Dialogue: 0,0:00:16.47,0:00:17.31,Cap,,0,0,0,,{\fad(40,0)}wants:
+Dialogue: 0,0:00:17.31,0:00:18.11,Cap,,0,0,0,,{\fad(40,0)}takeaways,
+Dialogue: 0,0:00:18.11,0:00:18.95,Cap,,0,0,0,,{\fad(40,0)}outings, new
+Dialogue: 0,0:00:18.95,0:00:19.79,Cap,,0,0,0,,{\fad(40,0)}clothes.
+Dialogue: 0,0:00:19.79,0:00:20.31,Cap,,0,0,0,,{\fad(40,0)}And twenty
+Dialogue: 0,0:00:20.31,0:00:22.07,Cap,,0,0,0,,{\fad(40,0)}percent, {\c&H33BEF7&}R3 000,{\c&HDFEEF4&}
+Dialogue: 0,0:00:22.07,0:00:22.71,Cap,,0,0,0,,{\fad(40,0)}goes to your
+Dialogue: 0,0:00:22.71,0:00:23.51,Cap,,0,0,0,,{\fad(40,0)}future:
+Dialogue: 0,0:00:23.51,0:00:24.39,Cap,,0,0,0,,{\fad(40,0)}savings, or
+Dialogue: 0,0:00:24.39,0:00:25.11,Cap,,0,0,0,,{\fad(40,0)}paying off debt
+Dialogue: 0,0:00:25.11,0:00:26.07,Cap,,0,0,0,,{\fad(40,0)}faster.
+Dialogue: 0,0:00:26.07,0:00:26.79,Cap,,0,0,0,,{\fad(40,0)}But what if your
+Dialogue: 0,0:00:26.79,0:00:27.67,Cap,,0,0,0,,{\fad(40,0)}needs already
+Dialogue: 0,0:00:27.67,0:00:30.47,Cap,,0,0,0,,{\fad(40,0)}cost {\c&H33BEF7&}R9 783?{\c&HDFEEF4&}
+Dialogue: 0,0:00:30.47,0:00:30.83,Cap,,0,0,0,,{\fad(40,0)}That's
+Dialogue: 0,0:00:30.83,0:00:31.43,Cap,,0,0,0,,{\fad(40,0)}sixty-five
+Dialogue: 0,0:00:31.43,0:00:32.27,Cap,,0,0,0,,{\fad(40,0)}percent.
+Dialogue: 0,0:00:32.27,0:00:33.11,Cap,,0,0,0,,{\fad(40,0)}Don't touch the
+Dialogue: 0,0:00:33.11,0:00:34.43,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R3 000.{\c&HDFEEF4&}
+Dialogue: 0,0:00:34.43,0:00:35.03,Cap,,0,0,0,,{\fad(40,0)}Take it from the
+Dialogue: 0,0:00:35.03,0:00:35.79,Cap,,0,0,0,,{\fad(40,0)}wants.
+Dialogue: 0,0:00:35.79,0:00:37.27,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R15 000,{\c&HDFEEF4&} minus
+Dialogue: 0,0:00:37.27,0:00:39.67,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R9 783,{\c&HDFEEF4&} minus
+Dialogue: 0,0:00:39.67,0:00:41.03,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R3 000,{\c&HDFEEF4&} leaves
+Dialogue: 0,0:00:41.03,0:00:43.35,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R2 217{\c&HDFEEF4&} for
+Dialogue: 0,0:00:43.35,0:00:44.23,Cap,,0,0,0,,{\fad(40,0)}wants.
+Dialogue: 0,0:00:44.23,0:00:46.07,Cap,,0,0,0,,{\fad(40,0)}About {\c&H33BEF7&}R72{\c&HDFEEF4&} a day.
+Dialogue: 0,0:00:46.07,0:00:46.47,Cap,,0,0,0,,{\fad(40,0)}The twenty
+Dialogue: 0,0:00:46.47,0:00:47.27,Cap,,0,0,0,,{\fad(40,0)}percent is your
+Dialogue: 0,0:00:47.27,0:00:48.31,Cap,,0,0,0,,{\fad(40,0)}safety net.
+Dialogue: 0,0:00:48.31,0:00:49.43,Cap,,0,0,0,,{\fad(40,0)}Pay it first, on
+Dialogue: 0,0:00:49.43,0:00:50.23,Cap,,0,0,0,,{\fad(40,0)}payday.
+Dialogue: 0,0:00:50.23,0:00:50.87,Cap,,0,0,0,,{\fad(40,0)}The full worked
+Dialogue: 0,0:00:50.87,0:00:51.67,Cap,,0,0,0,,{\fad(40,0)}budget is on the
+Dialogue: 0,0:00:51.67,0:00:52.39,Cap,,0,0,0,,{\fad(40,0)}channel.
+Dialogue: 0,0:00:52.39,0:00:53.80,Cap,,0,0,0,,{\fad(40,0)}So remember:
