@@ -515,7 +515,7 @@ cut(N('and naspers says it builds loyalty', 387.5), 'sunset', { ground: 'none', 
 }, (s, lt, t) => { s.d.set(lt, 0); s.f.set(t, { pose: 'phone', expr: 'smile' }); s.c.set(lt, s.k + .4); });
 
 cut(N('so heres the picture', 394.5), 'purple', { ground: 'none', cam: { z0: 1.0, z1: 1.06 }, stars: 60 }, (S, at, a) => {
-  const t = tills4(S, { x: 960, y: 820, s: .62, gap: 440 }); const lg = logo(S, 'tkg', { x: 960, y: 260, w: 520, h: 160 }); const st = L5.stamp(S.ui, 'PROFIT', { x: 960, y: 480, size: 110, col: GREEN, rot: -5, bg: 'rgba(10,40,30,.45)' });
+  const t = tills4(S, { x: 960, y: 880, s: .58, gap: 440 }); const lg = logo(S, 'tkg', { x: 660, y: 250, w: 480, h: 150 }); const st = L5.stamp(S.ui, 'PROFIT', { x: 1300, y: 260, size: 100, col: GREEN, rot: -5, bg: 'rgba(10,40,30,.45)' });
   return { t, lg, st, k: at('profit') };
 }, (s, lt) => { s.t.set(lt, [0, 0, 0, 0]); s.lg.set(lt, .1); s.st.set(lt, s.k - .1); });
 
