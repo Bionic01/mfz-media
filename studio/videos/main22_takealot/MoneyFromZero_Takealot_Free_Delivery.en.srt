@@ -1,0 +1,697 @@
+1
+00:00:00,400 --> 00:00:02,800
+On Takealot, delivery is free,
+
+2
+00:00:02,920 --> 00:00:06,720
+but only if your order
+comes to R750 or more.
+
+3
+00:00:06,880 --> 00:00:09,440
+Below that, you pay R75.
+
+4
+00:00:09,600 --> 00:00:14,000
+That one line at the bottom of your
+cart tells you how Takealot makes money,
+
+5
+00:00:14,080 --> 00:00:17,840
+and how it can quietly get you
+to spend more than you planned.
+
+6
+00:00:17,960 --> 00:00:20,400
+Meet Ayanda. She lives in Gqeberha,
+
+7
+00:00:20,480 --> 00:00:23,280
+and tonight she's buying
+a blender for her mother.
+
+8
+00:00:23,360 --> 00:00:28,080
+It costs R620. She gets to
+the checkout, and there it is.
+
+9
+00:00:28,360 --> 00:00:32,320
+Delivery: R75. Or, the site tells her,
+
+10
+00:00:32,400 --> 00:00:35,920
+add R130 more and delivery is free.
+
+11
+00:00:36,000 --> 00:00:37,200
+So what should she do?
+
+12
+00:00:37,440 --> 00:00:40,560
+Pay the R75? Or find something to add?
+
+13
+00:00:41,200 --> 00:00:44,080
+Most of us pick the second
+one without even thinking.
+
+14
+00:00:44,400 --> 00:00:47,040
+And that's exactly the
+choice this video is about.
+
+15
+00:00:47,520 --> 00:00:51,280
+By the end, you'll know the four
+ways Takealot earns its money,
+
+16
+00:00:51,360 --> 00:00:53,440
+why delivery costs what it does,
+
+17
+00:00:53,520 --> 00:00:58,240
+and four simple checks that keep the
+free-delivery line from spending your money for
+
+18
+00:00:58,320 --> 00:01:00,160
+you. Let's start from zero.
+
+19
+00:01:00,480 --> 00:01:01,840
+Let's do Ayanda's sums.
+
+20
+00:01:02,240 --> 00:01:04,080
+Option one: she pays the fee.
+
+21
+00:01:04,560 --> 00:01:08,960
+R620 plus R75 is R695.
+
+22
+00:01:09,120 --> 00:01:14,640
+Done. Option two: she scrolls
+and finds a phone cover for R140.
+
+23
+00:01:14,720 --> 00:01:17,280
+Now her cart is R760.
+
+24
+00:01:17,360 --> 00:01:20,000
+Over the line. Delivery: free.
+
+25
+00:01:20,080 --> 00:01:21,520
+But look at what happened.
+
+26
+00:01:21,600 --> 00:01:26,080
+To avoid paying R75, she spent R140.
+
+27
+00:01:26,120 --> 00:01:29,120
+She's paying R65 more than option one,
+
+28
+00:01:29,160 --> 00:01:32,800
+and she now owns a phone cover she
+didn't plan to buy this morning.
+
+29
+00:01:32,920 --> 00:01:35,680
+Now, if she needed that
+cover anyway, fine.
+
+30
+00:01:35,720 --> 00:01:36,960
+Then it's a good deal.
+
+31
+00:01:37,000 --> 00:01:40,160
+But if she didn't,
+the free delivery wasn't free.
+
+32
+00:01:40,240 --> 00:01:42,560
+She just paid for it in a different way.
+
+33
+00:01:42,680 --> 00:01:45,200
+And that's the lesson of this whole story.
+
+34
+00:01:45,280 --> 00:01:47,680
+Free delivery is never a gift.
+
+35
+00:01:47,760 --> 00:01:51,680
+Somebody always pays for the trip
+from the warehouse to your door.
+
+36
+00:01:51,720 --> 00:01:54,760
+The only question is how,
+and whether you notice.
+
+37
+00:01:54,960 --> 00:01:59,120
+To see who pays, we need to know
+how Takealot actually makes money.
+
+38
+00:01:59,520 --> 00:02:02,240
+Takealot started in 2011, in Cape Town.
+
+39
+00:02:02,640 --> 00:02:06,080
+Today it belongs to Naspers,
+the South African internet group.
+
+40
+00:02:06,400 --> 00:02:08,960
+And for most of its life,
+it didn't make a profit.
+
+41
+00:02:09,360 --> 00:02:12,560
+It grew and grew, but it
+spent more than it earned.
+
+42
+00:02:12,960 --> 00:02:14,320
+That changed this year.
+
+43
+00:02:14,640 --> 00:02:17,440
+In the six months to September 2026,
+
+44
+00:02:17,520 --> 00:02:21,200
+Takealot Group brought in more
+than R9 billion in revenue.
+
+45
+00:02:21,520 --> 00:02:25,040
+That's about sixteen percent
+more than a year before, in rand.
+
+46
+00:02:25,440 --> 00:02:27,920
+And its chief executive,
+Frederik Zietsman,
+
+47
+00:02:28,000 --> 00:02:31,200
+said it was the group's
+"first profitable half-year".
+
+48
+00:02:31,280 --> 00:02:33,280
+So where does that money come from?
+
+49
+00:02:33,360 --> 00:02:36,960
+Think of four tills.
+Till one: its own stock.
+
+50
+00:02:37,040 --> 00:02:41,280
+Takealot buys products in bulk,
+stores them in its own warehouses,
+
+51
+00:02:41,360 --> 00:02:44,160
+and sells them to you
+for more than it paid.
+
+52
+00:02:44,240 --> 00:02:45,840
+The gap is its margin.
+
+53
+00:02:46,320 --> 00:02:48,720
+Till two: other people's stock.
+
+54
+00:02:48,960 --> 00:02:54,160
+More than 25,000 small and medium
+businesses sell on Takealot's marketplace.
+
+55
+00:02:54,720 --> 00:02:56,640
+Takealot doesn't own their products.
+
+56
+00:02:56,880 --> 00:02:58,560
+Instead, it charges them.
+
+57
+00:02:59,040 --> 00:03:01,560
+There's a fee on every item they sell.
+
+58
+00:03:01,840 --> 00:03:04,560
+And if their goods sit
+in Takealot's warehouses,
+
+59
+00:03:04,640 --> 00:03:07,120
+there are fees to store
+them and ship them.
+
+60
+00:03:07,440 --> 00:03:11,880
+In April this year, those shipping
+fees for sellers went up seven percent.
+
+61
+00:03:12,160 --> 00:03:14,080
+And here's the part to remember:
+
+62
+00:03:14,160 --> 00:03:18,240
+every one of those fees has to
+be covered by the price you pay.
+
+63
+00:03:18,280 --> 00:03:21,120
+Till three: you, for delivery.
+
+64
+00:03:21,200 --> 00:03:24,640
+The R75 fee, the faster delivery options,
+
+65
+00:03:24,720 --> 00:03:27,920
+and a paid membership
+called Takealot More.
+
+66
+00:03:27,960 --> 00:03:33,040
+In those same six months, money from
+that membership grew sixty-six percent.
+
+67
+00:03:33,080 --> 00:03:35,200
+Till four: advertising.
+
+68
+00:03:35,280 --> 00:03:38,080
+Brands pay to show up
+higher when you search.
+
+69
+00:03:38,160 --> 00:03:43,440
+Naspers calls this retail media,
+and it's still a small, new till.
+
+70
+00:03:43,520 --> 00:03:47,360
+So when delivery is "free",
+the cost doesn't vanish.
+
+71
+00:03:47,440 --> 00:03:51,280
+It sits in the prices, in the
+sellers' fees, in the membership,
+
+72
+00:03:51,440 --> 00:03:52,960
+and in the minimum order.
+
+73
+00:03:53,838 --> 00:03:57,038
+But why is delivery so
+expensive in the first place?
+
+74
+00:03:57,278 --> 00:04:01,838
+Because the most costly part of online
+shopping is the last few kilometres.
+
+75
+00:04:02,038 --> 00:04:06,798
+Getting one parcel from a warehouse to
+one front door takes a driver, a van,
+
+76
+00:04:07,078 --> 00:04:09,598
+fuel and time. And in its results,
+
+77
+00:04:09,678 --> 00:04:14,558
+Naspers said Takealot grew "despite
+absorbing a fuel cost headwind".
+
+78
+00:04:14,638 --> 00:04:19,118
+In plain words: fuel got more expensive,
+and Takealot had to carry it.
+
+79
+00:04:19,198 --> 00:04:24,398
+Now, a driver costs about the same whether
+your box holds a R100 phone charger or a
+
+80
+00:04:24,478 --> 00:04:29,518
+R1,000 kettle. So for Takealot,
+a bigger basket is a better trip.
+
+81
+00:04:29,598 --> 00:04:31,438
+That's what the minimum order does.
+
+82
+00:04:31,518 --> 00:04:35,678
+It nudges every order up to a size
+where the trip pays for itself.
+
+83
+00:04:35,758 --> 00:04:37,678
+And the line keeps moving up.
+
+84
+00:04:37,758 --> 00:04:42,558
+When Takealot launched in 2011,
+free delivery started at R250,
+
+85
+00:04:42,718 --> 00:04:44,158
+according to MyBroadband.
+
+86
+00:04:44,238 --> 00:04:49,198
+In September this year,
+it went from R650 to R750.
+
+87
+00:04:49,318 --> 00:04:51,438
+Three times higher than at the start.
+
+88
+00:04:51,678 --> 00:04:54,878
+There was a second change at the
+same time, and it's easy to miss.
+
+89
+00:04:55,278 --> 00:04:59,118
+MyBroadband reported that Takealot's
+checkout now picks a premium,
+
+90
+00:04:59,238 --> 00:05:01,558
+paid delivery option for you by default.
+
+91
+00:05:01,758 --> 00:05:06,798
+In their test, a basket of
+R1,298, well over the line,
+
+92
+00:05:06,918 --> 00:05:11,598
+came with next-day delivery
+already selected, for an extra R75.
+
+93
+00:05:11,678 --> 00:05:13,278
+Free delivery was still there.
+
+94
+00:05:13,318 --> 00:05:14,958
+You just had to choose it yourself.
+
+95
+00:05:15,922 --> 00:05:17,442
+Why squeeze harder now?
+
+96
+00:05:17,842 --> 00:05:20,242
+Because Takealot is no longer alone.
+
+97
+00:05:20,722 --> 00:05:24,402
+Amazon opened its South
+African site in May 2024,
+
+98
+00:05:24,482 --> 00:05:27,602
+with free delivery on orders from R500.
+
+99
+00:05:27,682 --> 00:05:31,682
+In June this year, it launched
+Prime here: R59 a month,
+
+100
+00:05:31,802 --> 00:05:35,962
+or R399 a year,
+for free delivery and video.
+
+101
+00:05:36,242 --> 00:05:40,802
+Meanwhile, overseas shopping apps ship
+cheap goods straight from overseas.
+
+102
+00:05:41,042 --> 00:05:43,362
+Takealot's answer is Takealot More.
+
+103
+00:05:43,762 --> 00:05:46,242
+The Standard plan is R39 a month,
+
+104
+00:05:46,282 --> 00:05:50,082
+and gives you free standard
+delivery on orders of R500 or more.
+
+105
+00:05:50,482 --> 00:05:54,882
+The Premium plan is R99 a month,
+for free faster delivery as well.
+
+106
+00:05:55,282 --> 00:05:57,922
+For Takealot, a membership is gold.
+
+107
+00:05:58,242 --> 00:06:01,522
+It's money that arrives every
+month, whether you shop or not.
+
+108
+00:06:01,842 --> 00:06:05,762
+And Naspers says it builds loyalty:
+once you've paid for the membership,
+
+109
+00:06:05,842 --> 00:06:06,882
+you keep coming back.
+
+110
+00:06:07,362 --> 00:06:08,362
+So here's the picture.
+
+111
+00:06:08,722 --> 00:06:10,802
+Takealot finally makes a profit.
+
+112
+00:06:11,122 --> 00:06:15,922
+And the fee, the minimum, the default
+and the membership are all part of how.
+
+113
+00:06:16,482 --> 00:06:17,482
+None of that is wrong.
+
+114
+00:06:17,682 --> 00:06:21,762
+It's a business. But it means the decisions
+at the bottom of your cart are worth
+
+115
+00:06:21,842 --> 00:06:24,722
+slowing down for. So what
+does this mean for you?
+
+116
+00:06:25,282 --> 00:06:28,082
+Four checks, every time you shop online.
+
+117
+00:06:28,162 --> 00:06:30,482
+Check one: the add-on test.
+
+118
+00:06:30,562 --> 00:06:35,362
+When the site says "add R130 for
+free delivery", ask one question.
+
+119
+00:06:35,762 --> 00:06:38,882
+Would I buy this today if
+delivery were already free?
+
+120
+00:06:39,122 --> 00:06:42,482
+If yes, add it. If no, pay the fee.
+
+121
+00:06:42,562 --> 00:06:47,442
+R75 is cheaper than R140 of
+something you don't need.
+
+122
+00:06:47,562 --> 00:06:49,762
+Check two: the delivery box.
+
+123
+00:06:49,922 --> 00:06:53,202
+Before you pay, look at which
+delivery option is ticked.
+
+124
+00:06:53,242 --> 00:06:57,362
+If it's a paid, faster one and you
+don't need it tomorrow, change it.
+
+125
+00:06:57,442 --> 00:07:00,962
+That's R75 back in your
+pocket, in one tap.
+
+126
+00:07:01,042 --> 00:07:03,362
+Check three: the membership maths.
+
+127
+00:07:03,482 --> 00:07:06,482
+Takealot More Standard is R39 a month.
+
+128
+00:07:06,562 --> 00:07:11,042
+That's R468 a year. At R75 a delivery,
+
+129
+00:07:11,122 --> 00:07:15,522
+you'd need to pay the fee at least
+seven times a year just to break even.
+
+130
+00:07:15,602 --> 00:07:19,602
+And remember, Standard only
+covers orders from R500.
+
+131
+00:07:19,682 --> 00:07:22,402
+So look at how often you
+actually ordered last year,
+
+132
+00:07:22,482 --> 00:07:24,482
+not how often you think you will.
+
+133
+00:07:24,562 --> 00:07:27,682
+If the number is small,
+pay per order instead.
+
+134
+00:07:27,762 --> 00:07:29,522
+Check four: the sale price.
+
+135
+00:07:29,922 --> 00:07:32,642
+Boxing Day and the January sales are here.
+
+136
+00:07:32,682 --> 00:07:36,802
+A discount only saves you money if you
+were going to buy the thing anyway.
+
+137
+00:07:36,922 --> 00:07:39,922
+Half price on something you
+don't need isn't a saving.
+
+138
+00:07:39,962 --> 00:07:44,002
+It's spending. Ayanda,
+by the way, paid the R75.
+
+139
+00:07:44,082 --> 00:07:49,282
+She got the blender, her mother got her
+present, and the R140 stayed in her account.
+
+140
+00:07:50,234 --> 00:07:54,794
+Let's recap. Takealot earns
+from four tills: its own stock,
+
+141
+00:07:54,874 --> 00:07:59,114
+fees from sellers, delivery and
+memberships, and advertising.
+
+142
+00:07:59,354 --> 00:08:03,514
+Free delivery is paid for
+somewhere: in prices, in fees,
+
+143
+00:08:03,554 --> 00:08:06,074
+in the minimum order
+and in the membership.
+
+144
+00:08:06,314 --> 00:08:10,634
+Use the add-on test, check the
+delivery box, do the membership maths,
+
+145
+00:08:10,714 --> 00:08:13,554
+and only buy on sale
+what you'd buy anyway.
+
+146
+00:08:13,754 --> 00:08:16,794
+Those add-ons and sale buys
+come out of your wants money.
+
+147
+00:08:17,114 --> 00:08:20,314
+If you want a simple way to
+set that limit before you shop,
+
+148
+00:08:20,434 --> 00:08:23,274
+watch our fifty thirty
+twenty budget guide next.
+
+149
+00:08:23,434 --> 00:08:28,154
+It shows exactly how much of your pay
+can go to wants, worked out in rand.
+
+150
+00:08:28,194 --> 00:08:31,034
+This is general information,
+not financial advice.
+
+151
+00:08:31,114 --> 00:08:33,674
+If this helped,
+subscribe to Money From Zero.
+
+152
+00:08:33,754 --> 00:08:37,354
+New Shorts every day, and a
+full guide like this every week.
+

@@ -1,0 +1,5 @@
+img/
+audio/
+video_silent.mp4.chunks/
+voice_master.m4a
+*.wav

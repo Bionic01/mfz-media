@@ -846,6 +846,67 @@ function book(L, { x = 960, y = 540, s = 1, col = '#3a4fd0', title = 'BOOK', sub
   g.tick = t => sh.setAttribute('x', (-180 + ((t * 120) % 520)).toFixed(1)); g.open(0); return g;
 }
 
+// ---------------- added 22 Dec 2026 (main22 Takealot): online shopping and delivery ----------------
+/** a cardboard parcel with tape and a shipping label: g.open(q) lifts the flaps, g.tick(t) a small wobble; label text optional */
+function parcel(L, { x = 960, y = 900, s = 1, w = 300, h = 220, col = '#d9a066', label = '', parent = null } = {}) {
+  const defs = L.defs; const g = parent ? sv('g', {}, parent) : grp(L, x, y, s); if (parent) T(g, x, y, 0, s); g._x = x; g._y = y; g._s = s; groundShadow(g, defs, 0, 0, w * .62, 18, .35);
+  const bx = sv('g', {}, g); sv('rect', { x: -w / 2, y: -h, width: w, height: h, rx: 12, fill: fill(defs, col) }, bx);
+  sv('rect', { x: -w / 2, y: -h, width: w, height: 16, rx: 6, fill: dk(col, .15) }, bx); sv('rect', { x: -22, y: -h, width: 44, height: h, fill: '#f1d9a8', opacity: .85 }, bx);
+  if (label) { sv('rect', { x: w * .08, y: -h * .62, width: w * .36, height: h * .34, rx: 6, fill: '#fffdf6' }, bx); txt(bx, label, { x: w * .26, y: -h * .4, 'font-size': Math.min(42, h * .16), fill: '#1b1533' });
+    for (let i = 0; i < 4; i++) sv('rect', { x: w * .11 + i * 9, y: -h * .36, width: 5, height: h * .1, fill: '#1b1533' }, bx); }
+  const fl = [-1, 1].map(sd => sv('path', { d: `M0,${-h} L${sd * w / 2},${-h} L${sd * w / 2 * .92},${-h - 8}Z`, fill: dk(col, .1) }, g));
+  g.open = q => fl.forEach((f, i) => { const k = E.outB(clamp(q)); const sd = i ? 1 : -1; f.setAttribute('d', `M0,${-h} L${sd * w / 2},${-h} L${sd * w / 2 * (.9 - .2 * k)},${-h - 8 - 120 * k}Z`); });
+  g.tick = t => bx.setAttribute('transform', `rotate(${(Math.sin(t * 2.2) * .8).toFixed(2)})`); g.open(0); return g;
+}
+/** a generic delivery van (no company name or logo): side view, sliding door, g.tick(t, speed) spins the wheels and bounces; g.door(q) */
+function van(L, { x = 960, y = 900, s = 1, col = '#f4f1ff', stripe = '#47e3ff', flip = false } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 4, 400, 28, .38); const bf = flip ? -1 : 1;
+  const body = sv('g', { transform: `scale(${bf},1)` }, g); const rock = sv('g', {}, body);
+  sv('path', { d: 'M-390,-70 L-390,-360 Q-386,-396 -350,-400 L150,-400 Q200,-398 230,-360 L330,-230 Q380,-215 386,-160 L386,-70Z', fill: fill(defs, col) }, rock);
+  sv('rect', { x: -390, y: -170, width: 776, height: 30, fill: fill(defs, stripe) }, rock);
+  sv('path', { d: 'M170,-370 L215,-370 Q230,-368 240,-352 L300,-250 L170,-250Z', fill: '#bfe9ff', opacity: .95 }, rock);
+  const dr = sv('g', {}, rock); sv('rect', { x: -60, y: -380, width: 190, height: 300, rx: 12, fill: dk(col, .06) }, dr); sv('rect', { x: 100, y: -240, width: 14, height: 44, rx: 6, fill: '#9aa6c8' }, dr);
+  const inside = sv('rect', { x: -60, y: -380, width: 0, height: 300, fill: '#2a2f55' }, rock);
+  for (let i = 0; i < 3; i++) sv('rect', { x: -40 + i * 50, y: -150 - (i % 2) * 60, width: 46, height: 52, rx: 5, fill: '#d9a066', opacity: 0, class: 'bx' }, rock);
+  sv('rect', { x: 360, y: -140, width: 26, height: 30, rx: 8, fill: '#ffe9a8' }, rock); sv('rect', { x: -394, y: -150, width: 22, height: 34, rx: 8, fill: '#ff4f6a' }, rock);
+  const wheels = [-250, 250].map(wx => { const wg = sv('g', { transform: `translate(${wx},-66)` }, body); sv('circle', { cx: 0, cy: 0, r: 70, fill: '#1b1533' }, wg); sv('circle', { cx: 0, cy: 0, r: 34, fill: '#c9cbe8' }, wg);
+    const sp = sv('g', {}, wg); for (let i = 0; i < 3; i++) sv('rect', { x: -4, y: -32, width: 8, height: 64, rx: 4, fill: '#8a8fb8', transform: `rotate(${i * 60})` }, sp); return sp; });
+  g.tick = (t, speed = 0) => { rock.setAttribute('transform', `translate(0,${(Math.sin(t * 8) * (speed ? 3 : .8)).toFixed(2)})`); wheels.forEach(w => w.setAttribute('transform', `rotate(${((t * speed * 300) % 360).toFixed(1)})`)); };
+  g.door = q => { const k = E.ioC(clamp(q)); dr.setAttribute('transform', `translate(${(-200 * k).toFixed(1)},0)`); inside.setAttribute('width', (190 * k).toFixed(1)); inside.setAttribute('x', (-60).toFixed(1)); rock.querySelectorAll('.bx').forEach(b => b.setAttribute('opacity', k > .6 ? 1 : 0)); };
+  g.tick(0); g.door(0); return g;
+}
+/** a generic fuel pump (no fuel brand): a rolling litres/rand counter; g.set(rands) shows the amount, g.tick(t) pulses the light */
+function pump(L, { x = 960, y = 900, s = 1, col = '#ff3d5a' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, 220, 24, .38);
+  sv('rect', { x: -170, y: -640, width: 340, height: 640, rx: 34, fill: fill(defs, col) }, g); sv('rect', { x: -130, y: -580, width: 260, height: 170, rx: 18, fill: '#1b1533' }, g);
+  g.num = txt(g, 'R0', { x: 0, y: -465, 'font-size': 92, fill: '#ffd84a' }); txt(g, 'TOTAL', { x: 0, y: -530, 'font-size': 30, fill: '#9aa6c8' });
+  sv('rect', { x: -110, y: -360, width: 220, height: 120, rx: 14, fill: '#fffdf6' }, g); for (let i = 0; i < 3; i++) sv('rect', { x: -90, y: -340 + i * 34, width: 180, height: 16, rx: 8, fill: '#d9d4ee' }, g);
+  const hose = sv('path', { d: 'M170,-420 Q300,-380 280,-160 Q270,-80 200,-60', fill: 'none', stroke: '#1b1533', 'stroke-width': 22, 'stroke-linecap': 'round' }, g);
+  sv('rect', { x: 170, y: -480, width: 90, height: 150, rx: 20, fill: fill(defs, '#2a2f55') }, g); const lamp = sv('circle', { cx: 0, cy: -608, r: 14, fill: '#3fe68a' }, g);
+  g.set = v => { g.num.textContent = 'R' + Math.round(v).toLocaleString('en-ZA').replace(/,/g, ' '); }; g.tick = t => lamp.setAttribute('opacity', (.5 + .5 * Math.sin(t * 5)).toFixed(2)); return g;
+}
+/** a front door with a step and a small light: a parcel can be put on the step (g.step is the group at the doormat); g.tick(t) */
+function doorstep(L, { x = 960, y = 920, s = 1, col = '#3a4fd0', wall = '#ff8f3a' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s);
+  sv('rect', { x: -420, y: -760, width: 840, height: 760, rx: 20, fill: fill(defs, wall) }, g); sv('rect', { x: -170, y: -620, width: 340, height: 600, rx: 16, fill: fill(defs, col) }, g);
+  [[-130, -580], [10, -580], [-130, -330], [10, -330]].forEach(([a, b]) => sv('rect', { x: a, y: b, width: 120, height: 200, rx: 12, fill: lit(col, .12) }, g));
+  sv('circle', { cx: 120, cy: -310, r: 16, fill: '#f7be33' }, g); sv('rect', { x: -260, y: -20, width: 520, height: 40, rx: 10, fill: fill(defs, '#c9cbe8') }, g);
+  sv('rect', { x: -150, y: -26, width: 300, height: 14, rx: 6, fill: '#7a4a2a' }, g); const lamp = sv('circle', { cx: 250, cy: -560, r: 60, fill: orbFill(defs, '#ffe9a8', .9) }, g); sv('rect', { x: 236, y: -585, width: 28, height: 44, rx: 8, fill: '#fff3c4' }, g);
+  g.step = sv('g', { transform: 'translate(0,-20)' }, g); g.tick = t => lamp.setAttribute('r', (60 + 6 * Math.sin(t * 2)).toFixed(1)); return g;
+}
+/** the free-delivery progress bar: a long rounded bar with a finish line at `line`; g.set(v) fills it to v (rand) and moves the cart marker;
+ *  under the line the tag reads lineLabel; past the line the bar turns green */
+function progress(L, { x = 960, y = 540, s = 1, w = 1300, max = 900, line = 750, lineLabel = 'FREE DELIVERY', col = '#ff8f3a', ok = '#3fe68a' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const X = v => -w / 2 + w * clamp(v / max);
+  sv('rect', { x: -w / 2 - 10, y: -50, width: w + 20, height: 100, rx: 50, fill: '#000', opacity: .3 }, g); sv('rect', { x: -w / 2, y: -40, width: w, height: 80, rx: 40, fill: '#2a2f55' }, g);
+  const bar = sv('rect', { x: -w / 2, y: -40, width: 0, height: 80, rx: 40, fill: fill(defs, col) }, g);
+  const lx = X(line); for (let i = 0; i < 6; i++) sv('rect', { x: lx - 8, y: -110 + i * 36, width: 16, height: 22, rx: 4, fill: i % 2 ? '#1b1533' : '#ffffff' }, g);
+  sv('rect', { x: lx - 150, y: 90, width: 300, height: 64, rx: 32, fill: '#ffffff' }, g); txt(g, lineLabel, { x: lx, y: 136, 'font-size': 36, fill: '#1b1533' });
+  g.val = txt(g, '', { x: 0, y: -130, 'font-size': 64, fill: '#ffffff' });
+  g.set = v => { const xx = X(v); bar.setAttribute('width', Math.max(0, xx + w / 2).toFixed(1)); bar.setAttribute('fill', v >= line ? fill(defs, ok) : fill(defs, col)); g.val.setAttribute('x', Math.min(xx, lx - 90).toFixed(1)); g.val.textContent = 'R' + Math.round(v); };
+  g.set(0); return g;
+}
+
 C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer,
   logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope, gauge, report, card,
   tee, priceTag, rack, truck, ship, till, shelf,
@@ -853,5 +914,6 @@ C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longSh
   sofa, splitBank, ballChain,
   car, balloon, keys, monthTrack,
   fingerprint, kiosk, atm, statement,
-  taxi, meter, splitter, fence, book };
+  taxi, meter, splitter, fence, book,
+  parcel, van, pump, doorstep, progress };
 })();

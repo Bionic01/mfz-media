@@ -1,0 +1,297 @@
+# main22 shot list (generated from scene.js and the real word timings)
+
+Each row: start-end, the words, what we see (first props/labels from the cut's build). Real pictures marked [REAL].
+145 shots; shots with a real logo, photo, document or source receipt: 35 (1 in 4.1).
+
+-    0.0-   4.2 | On Takealot, delivery is free, but only if your order
+-    4.2-   6.9 | comes to 750 rand or more.
+-    6.9-   9.6 | Below that, you pay 75 rand.
+-    9.6-  11.7 | That one line at the bottom of your cart
+-   11.7-  14.1 | tells you how Takealot makes money,
+-   14.1-  18.0 | and how it can quietly get you to spend more than you planned.
+-   18.0-  21.7 | Meet Ayanda. She lives in Gqeberha, and tonight she's buying
+-   21.7-  23.4 | a blender for her mother.
+-   23.4-  25.8 | It costs 620 rand.
+-   25.8-  28.4 | She gets to the checkout, and there it is.
+-   28.4-  32.4 | Delivery: 75 rand. Or, the site tells her,
+-   32.4-  36.0 | add 130 rand more and delivery is free.
+-   36.0-  41.2 | So what should she do? Pay the 75 rand? Or find something to add?
+-   41.2-  44.4 | Most of us pick the second one without even thinking.
+-   44.4-  47.5 | And that's exactly the choice this video is about.
+-   47.5-  51.4 | By the end, you'll know the four ways Takealot earns its money,
+-   51.4-  53.5 | why delivery costs what it does,
+-   53.5-  59.0 | and four simple checks that keep the free-delivery line from spending your money for you.
+-   59.0-  60.5 | Let's start from zero.
+-   60.5-  62.2 | Let's do Ayanda's sums.
+-   62.2-  67.3 | Option one: she pays the fee. 620 rand plus 75 rand is
+-   67.3-  69.8 | 695 rand. Done.
+-   69.8-  74.7 | Option two: she scrolls and finds a phone cover for 140 rand.
+-   74.7-  80.1 | Now her cart is 760 rand. Over the line. Delivery: free.
+-   80.1-  81.6 | But look at what happened.
+-   81.6-  86.1 | To avoid paying 75 rand, she spent 140 rand.
+-   86.1-  89.2 | She's paying 65 rand more than option one,
+-   89.2-  92.9 | and she now owns a phone cover she didn't plan to buy this morning.
+-   92.9-  97.0 | Now, if she needed that cover anyway, fine. Then it's a good deal.
+-   97.0- 100.2 | But if she didn't, the free delivery wasn't free.
+-  100.2- 102.7 | She just paid for it in a different way.
+-  102.7- 107.8 | And that's the lesson of this whole story. Free delivery is never a gift.
+-  107.8- 111.7 | Somebody always pays for the trip from the warehouse to your door.
+-  111.7- 115.0 | The only question is how, and whether you notice.
+-  115.0- 119.5 | To see who pays, we need to know how Takealot actually makes money.
+-  119.5- 122.6 | Takealot started in 2011, in Cape Town.
+-  122.6- 126.4 | Today it belongs to Naspers, the South African internet group.
+-  126.4- 130.8 | And for most of its life, it didn't make a profit. It grew and grew,
+-  130.8- 133.0 | but it spent more than it earned.
+-  133.0- 134.6 | That changed this year.
+-  134.6- 138.8 | In the six months to September 2026, Takealot Group brought in
+-  138.8- 141.5 | more than 9 billion rand in revenue.
+-  141.5- 145.4 | That's about sixteen percent more than a year before, in rand.
+-  145.4- 148.0 | And its chief executive, Frederik Zietsman,
+-  148.0- 151.3 | said it was the group's "first profitable half-year".
+-  151.3- 153.4 | So where does that money come from?
+-  153.4- 155.0 | Think of four tills.
+-  155.0- 157.0 | Till one: its own stock.
+-  157.0- 161.4 | Takealot buys products in bulk, stores them in its own warehouses,
+-  161.4- 166.3 | and sells them to you for more than it paid. The gap is its margin.
+-  166.3- 169.0 | Till two: other people's stock.
+-  169.0- 174.7 | More than 25,000 small and medium businesses sell on Takealot's marketplace.
+-  174.7- 179.0 | Takealot doesn't own their products. Instead, it charges them.
+-  179.0- 181.8 | There's a fee on every item they sell.
+-  181.8- 184.6 | And if their goods sit in Takealot's warehouses,
+-  184.6- 187.4 | there are fees to store them and ship them.
+-  187.4- 192.2 | In April this year, those shipping fees for sellers went up seven percent.
+-  192.2- 194.2 | And here's the part to remember:
+-  194.2- 198.3 | every one of those fees has to be covered by the price you pay.
+-  198.3- 203.0 | Till three: you, for delivery. The 75 rand fee,
+-  203.0- 208.0 | the faster delivery options, and a paid membership called Takealot More.
+-  208.0- 213.1 | In those same six months, money from that membership grew sixty-six percent.
+-  213.1- 218.2 | Till four: advertising. Brands pay to show up higher when you search.
+-  218.2- 223.5 | Naspers calls this retail media, and it's still a small, new till.
+-  223.5- 227.4 | So when delivery is "free", the cost doesn't vanish.
+-  227.4- 233.8 | It sits in the prices, in the sellers' fees, in the membership, and in the minimum order.
+-  233.8- 237.3 | But why is delivery so expensive in the first place?
+-  237.3- 242.0 | Because the most costly part of online shopping is the last few kilometres.
+-  242.0- 245.1 | Getting one parcel from a warehouse to one front door
+-  245.1- 248.5 | takes a driver, a van, fuel and time.
+-  248.5- 254.6 | And in its results, Naspers said Takealot grew "despite absorbing a fuel cost headwind".
+-  254.6- 259.2 | In plain words: fuel got more expensive, and Takealot had to carry it.
+-  259.2- 264.2 | Now, a driver costs about the same whether your box holds a 100 rand phone charger
+-  264.2- 266.2 | or a 1,000 rand kettle.
+-  266.2- 269.6 | So for Takealot, a bigger basket is a better trip.
+-  269.6- 271.5 | That's what the minimum order does.
+-  271.5- 275.8 | It nudges every order up to a size where the trip pays for itself.
+-  275.8- 277.8 | And the line keeps moving up.
+-  277.8- 282.7 | When Takealot launched in 2011, free delivery started at 250 rand,
+-  282.7- 284.2 | according to MyBroadband.
+-  284.2- 289.3 | In September this year, it went from 650 rand to 750 rand.
+-  289.3- 291.7 | Three times higher than at the start.
+-  291.7- 295.3 | There was a second change at the same time, and it's easy to miss.
+-  295.3- 298.1 | MyBroadband reported that Takealot's checkout now
+-  298.1- 301.8 | picks a premium, paid delivery option for you by default.
+-  301.8- 305.7 | In their test, a basket of 1,298 rand,
+-  305.7- 309.5 | well over the line, came with next-day delivery already selected,
+-  309.5- 311.7 | for an extra 75 rand.
+-  311.7- 313.3 | Free delivery was still there.
+-  313.3- 315.9 | You just had to choose it yourself.
+-  315.9- 320.7 | Why squeeze harder now? Because Takealot is no longer alone.
+-  320.7- 324.5 | Amazon opened its South African site in May 2024,
+-  324.5- 327.7 | with free delivery on orders from 500 rand.
+-  327.7- 331.8 | In June this year, it launched Prime here: 59 rand a month,
+-  331.8- 336.2 | or 399 rand a year, for free delivery and video.
+-  336.2- 341.0 | Meanwhile, overseas shopping apps ship cheap goods straight from overseas.
+-  341.0- 343.8 | Takealot's answer is Takealot More.
+-  343.8- 346.3 | The Standard plan is 39 rand a month,
+-  346.3- 350.5 | and gives you free standard delivery on orders of 500 rand or more.
+-  350.5- 355.3 | The Premium plan is 99 rand a month, for free faster delivery as well.
+-  355.3- 358.2 | For Takealot, a membership is gold.
+-  358.2- 361.8 | It's money that arrives every month, whether you shop or not.
+-  361.8- 364.2 | And Naspers says it builds loyalty:
+-  364.2- 367.4 | once you've paid for the membership, you keep coming back.
+-  367.4- 371.1 | So here's the picture. Takealot finally makes a profit.
+-  371.1- 376.5 | And the fee, the minimum, the default and the membership are all part of how.
+-  376.5- 378.8 | None of that is wrong. It's a business.
+-  378.8- 381.4 | But it means the decisions at the bottom of your cart
+-  381.4- 383.4 | are worth slowing down for.
+-  383.4- 388.2 | So what does this mean for you? Four checks, every time you shop online.
+-  388.2- 394.3 | Check one: the add-on test. When the site says "add 130 rand for free delivery",
+-  394.3- 395.8 | ask one question.
+-  395.8- 399.1 | Would I buy this today if delivery were already free?
+-  399.1- 402.6 | If yes, add it. If no, pay the fee.
+-  402.6- 407.6 | 75 rand is cheaper than 140 rand of something you don't need.
+-  407.6- 409.9 | Check two: the delivery box.
+-  409.9- 413.2 | Before you pay, look at which delivery option is ticked.
+-  413.2- 417.4 | If it's a paid, faster one and you don't need it tomorrow, change it.
+-  417.4- 421.0 | That's 75 rand back in your pocket, in one tap.
+-  421.0- 426.6 | Check three: the membership maths. Takealot More Standard is 39 rand a month.
+-  426.6- 429.2 | That's 468 rand a year.
+-  429.2- 431.1 | At 75 rand a delivery,
+-  431.1- 435.6 | you'd need to pay the fee at least seven times a year just to break even.
+-  435.6- 439.7 | And remember, Standard only covers orders from 500 rand.
+-  439.7- 444.6 | So look at how often you actually ordered last year, not how often you think you will.
+-  444.6- 447.8 | If the number is small, pay per order instead.
+-  447.8- 452.7 | Check four: the sale price. Boxing Day and the January sales are here.
+-  452.7- 456.9 | A discount only saves you money if you were going to buy the thing anyway.
+-  456.9- 461.2 | Half price on something you don't need isn't a saving. It's spending.
+-  461.2- 464.1 | Ayanda, by the way, paid the 75 rand.
+-  464.1- 466.5 | She got the blender, her mother got her present,
+-  466.5- 470.2 | and the 140 rand stayed in her account.
+-  470.2- 476.4 | Let's recap. Takealot earns from four tills: its own stock, fees from sellers,
+-  476.4- 479.4 | delivery and memberships, and advertising.
+-  479.4- 483.6 | Free delivery is paid for somewhere: in prices, in fees,
+-  483.6- 486.3 | in the minimum order and in the membership.
+-  486.3- 490.7 | Use the add-on test, check the delivery box, do the membership maths,
+-  490.7- 493.8 | and only buy on sale what you'd buy anyway.
+-  493.8- 497.1 | Those add-ons and sale buys come out of your wants money.
+-  497.1- 500.4 | If you want a simple way to set that limit before you shop,
+-  500.4- 503.4 | watch our fifty thirty twenty budget guide next.
+-  503.4- 508.2 | It shows exactly how much of your pay can go to wants, worked out in rand.
+-  508.2- 511.1 | This is general information, not financial advice.
+-  511.1- 513.8 | If this helped, subscribe to Money From Zero.
+-  513.8- 520.6 | New Shorts every day, and a full guide like this every week.
+
+## What each cut shows (in scene.js order)
+- [start] cartPhone, "FREE FROM R750", "OR PAY R75"
+- [that one line at the bottom] cartPhone, lens, "ONE LINE", "AT THE BOTTOM OF YOUR CART"
+- [tells you how takealot makes money] [REAL] LOGO tk, coin, "HOW IT MAKES MONEY", "…AND GETS YOU TO SPEND MORE"
+- [meet ayanda] house, ayanda, "AYANDA · GQEBERHA", "AN ILLUSTRATION, NOT A REAL PERSON"
+- [a blender for her mother] mother, blender, ayanda, "♥"
+- [it costs 620 rand] blender, priceTag
+- [she gets to the checkout] [REAL] cartPhone, "R75", PHOTO phone
+- [add 130 rand more] progress, "+R130 = FREE"
+- [so what should she do] ayanda, "PAY R75?", "ADD SOMETHING?"
+- [most of us pick the second] person, phone, "WITHOUT EVEN THINKING"
+- [and thats exactly the choice] seesaw, coin, cover, "THE CHOICE"
+- [by the end youll know] "4 TILLS"
+- [why delivery costs what it does] van, "WHY DELIVERY COSTS WHAT IT DOES"
+- [and four simple checks] 
+- [lets start from zero] coin, "LET’S START FROM ZERO"
+- [lets do ayandas sums] [REAL] PHOTO pen, ayanda, "AYANDA’S SUMS"
+- [option one she pays the fee] blender, van, "R620 + R75", "= R695", "OPTION 1: PAY THE FEE"
+- [option two she scrolls] phone, cover, priceTag
+- [now her cart is 760] cartPhone, "OVER THE LINE", "DELIVERY: FREE"
+- [but look at what happened] lens, "LOOK AGAIN"
+- [to avoid paying 75 rand] seesaw, coin, "SAVED: R75", "SPENT: R140"
+- [shes paying 65 rand more] "R760 − R695", "= R65 MORE", cover
+- [and she now owns a phone cover] ayanda, cover, "DIDN’T PLAN TO BUY IT", "?"
+- [now if she needed that cover] cover, "GOOD DEAL", "IF SHE NEEDED IT ANYWAY"
+- [but if she didnt] progress, "NOT FREE"
+- [she just paid for it] coin, "→", cover, "PAID IN A DIFFERENT WAY"
+- [and thats the lesson of this] parcel, "FREE DELIVERY IS NEVER A GIFT"
+- [somebody always pays for the trip] shelf, van, doorstep, parcel, link, "WAREHOUSE → YOUR DOOR"
+- [the only question is how] parcel
+- [to see who pays] [REAL] LOGO tk, "HOW DOES IT MAKE MONEY?"
+- [takealot started in 2011] [REAL] PHOTO chapmans, "2011", "CAPE TOWN"
+- [today it belongs to naspers] [REAL] tower, LOGO nas, "OWNER"
+- [and for most of its life] chart, "NO PROFIT", "GREW AND GREW"
+- [but it spent more than it earned] seesaw, coin, "EARNED", "SPENT"
+- [that changed this year] chart, "THIS YEAR"
+- [in the six months to september] [REAL] DOC doc_naspers_cover.png, LOGO tkg, "R9 BILLION+", "IN SIX MONTHS"
+- [thats about sixteen percent more] [REAL] DOC doc_naspers_takealot.png, "+16% IN RAND", "BRACKETS = GROWTH IN LOCAL CURRENCY"
+- [and its chief executive] [REAL] chair, RECEIPT ITWeb
+- [so where does that money come from] coin, "WHERE FROM?"
+- [think of four tills] "FOUR TILLS"
+- [till one its own stock] till, shelf, "TILL 1: ITS OWN STOCK"
+- [takealot buys products in bulk] truck, shelf, "BOUGHT IN BULK", "STORED IN ITS WAREHOUSES"
+- [and sells them to you] kettle, priceTag, "THE GAP = MARGIN"
+- [till two other peoples stock] till, shopGrid, "TILL 2: OTHER PEOPLE’S STOCK"
+- [more than 25000 small] shopGrid, "25 000+", "SMALL BUSINESSES SELL ON THE MARKETPLACE"
+- [takealot doesnt own their products] shop, parcel, "FEES", "NOT TAKEALOT’S GOODS"
+- [theres a fee on every item] coin, parcel, "A FEE ON EVERY ITEM SOLD"
+- [and if their goods sit] [REAL] shelf, RECEIPT Takealot help centre · fee estimator, "FEES TO STORE + SHIP"
+- [in april this year] [REAL] RECEIPT Takealot help centre, "+7%", van
+- [and heres the part to remember] coin, priceTag, "IT’S IN THE PRICE"
+- [till three you for delivery] till, van, "TILL 3: YOU, FOR DELIVERY", "R75 FEE"
+- [the faster delivery options] clockB, "FASTER DELIVERY", member
+- [in those same six months] [REAL] DOC doc_naspers_more.png, "MEMBERSHIP MONEY +66%"
+- [till four advertising] till, phone, "TILL 4: ADVERTISING"
+- [naspers calls this retail media] [REAL] RECEIPT Naspers interim results, LOGO nas, "STILL SMALL AND NEW"
+- [so when delivery is free] parcel, "THE COST DOESN’T VANISH"
+- [but why is delivery so expensive] van, "WHY SO EXPENSIVE?"
+- [because the most costly part] [REAL] PHOTO bird, "THE LAST FEW KM", doorstep
+- [getting one parcel from a warehouse] shelf, doorstep, parcel, "ONE PARCEL, ONE DOOR"
+- [takes a driver a van] driver, van, pump, clockB
+- [and in its results naspers] [REAL] DOC doc_naspers_takealot.png, pump, "“A FUEL COST HEADWIND”"
+- [in plain words fuel got] pump, "FUEL ↑", "TAKEALOT CARRIED IT"
+- [now a driver costs about the same] driver, charger, kettle, "R100 CHARGER", "R1 000 KETTLE", "SAME TRIP"
+- [so for takealot a bigger basket] van, parcel, "BIGGER BASKET = BETTER TRIP"
+- [thats what the minimum order does] progress, "NUDGES EVERY ORDER UP"
+- [and the line keeps moving up] "FREE-DELIVERY MINIMUM"
+- [according to mybroadband] [REAL] RECEIPT MyBroadband
+- [in september this year] [REAL] progress, "R650 → R750", LOGO tk
+- [three times higher] coin, "×3 SINCE 2011"
+- [there was a second change] cartPhone, "EASY TO MISS", lens
+- [mybroadband reported that] [REAL] RECEIPT MyBroadband, clockB
+- [in their test a basket of] cartPhone, "ALREADY TICKED FOR YOU"
+- [free delivery was still there] ayanda, "YOU HAVE TO CHOOSE IT"
+- [why squeeze harder now] [REAL] LOGO tk, "NO LONGER ALONE"
+- [amazon opened its south african] [REAL] LOGO amz, "MAY 2024", "FREE DELIVERY FROM R500"
+- [in june this year it launched prime] [REAL] RECEIPT TechCentral, LOGO amz
+- [meanwhile overseas shopping apps] ship, globe, "CHEAP GOODS FROM OVERSEAS"
+- [takealots answer is takealot more] [REAL] LOGO tk, member, "TAKEALOTMORE"
+- [the standard plan is 39 rand] member, "FREE STANDARD DELIVERY FROM R500", "FREE FASTER DELIVERY TOO"
+- [for takealot a membership is gold] member, coin, "GOLD", "SHOP OR NOT"
+- [and naspers says it builds loyalty] [REAL] DOC doc_naspers_more.png, ayanda, "PAID ONCE → KEEP COMING BACK"
+- [so heres the picture] [REAL] LOGO tkg, "PROFIT"
+- [and the fee the minimum] 
+- [none of that is wrong] shop, "IT’S A BUSINESS"
+- [but it means the decisions] cartPhone, "SLOW DOWN HERE"
+- [so what does this mean for you] ayanda, "WHAT THIS MEANS FOR YOU", "4 CHECKS"
+- [check one the addon test] cartPhone, "CHECK 1: THE ADD-ON TEST", "“ADD R130”"
+- [would i buy this today] cover, "WOULD I BUY THIS TODAY", "IF DELIVERY WERE FREE?", "YES → ADD IT", "NO → PAY THE FEE"
+- [75 rand is cheaper than 140] seesaw, coin, cover, "R140 YOU DON’T NEED", "CHEAPER"
+- [check two the delivery box] "CHECK 2: THE DELIVERY BOX", lens
+- [if its a paid faster one] [REAL] PHOTO tap, "+R75 BACK"
+- [check three the membership maths] member, "CHECK 3: THE MEMBERSHIP MATHS", "R39 × 12", "= R468 A YEAR"
+- [at 75 rand a delivery] monthTrack, "R468 ÷ R75 = 6.2", "7+ ORDERS A YEAR", "JUST TO BREAK EVEN"
+- [and remember standard only covers] progress, "SMALLER ORDERS STILL PAY"
+- [so look at how often you actually] [REAL] PHOTO cal, ayanda, "COUNT LAST YEAR’S ORDERS", "SMALL NUMBER? PAY PER ORDER"
+- [check four the sale price] [REAL] PHOTO carts, priceTag, "CHECK 4: THE SALE PRICE", "BOXING DAY + JANUARY SALES"
+- [a discount only saves you money] kettle, priceTag, "ONLY IF YOU’D", "BUY IT ANYWAY"
+- [half price on something] priceTag, coin, "IT’S SPENDING", "NOT A SAVING"
+- [ayanda by the way paid] van, ayanda, "SHE PAID THE R75"
+- [she got the blender] mother, ayanda, blender, "R140 STAYED IN HER ACCOUNT"
+- [lets recap] "RECAP"
+- [free delivery is paid for somewhere] parcel, coin
+- [use the addon test] 
+- [those addons and sale buys] [REAL] jar, cover, "YOUR WANTS MONEY", PHOTO pen
+- [watch our fifty thirty twenty] splitter, "NEXT: THE 50/30/20 BUDGET GUIDE"
+- [this is general information] "GENERAL INFORMATION,", "NOT FINANCIAL ADVICE", shield
+- [if this helped subscribe] coin, "MONEY FROM ZERO", "NEW SHORTS DAILY · A FULL GUIDE WEEKLY"
+- [below that you pay 75 rand] van, priceTag, "ORDERS UNDER R750"
+- [and how it can quietly] ayanda, basket, coin, "MORE THAN YOU PLANNED"
+- [delivery 75 rand or the site] [REAL] PHOTO phone, "DELIVERY: R75", "OR ADD R130 MORE…"
+- [695 rand done] coin, "DONE", "OPTION 1: TOTAL"
+- [more than 9 billion rand] [REAL] PHOTO jhb, LOGO tkg, "R9 BILLION+", "REVENUE, 6 MONTHS TO SEP 2026"
+- [said it was the groups] chart, "FIRST PROFITABLE HALF-YEAR"
+- [there are fees to store] shelf, van, "STORE: FEE", "SHIP: FEE"
+- [every one of those fees] fill, "= THE PRICE YOU PAY"
+- [it sits in the prices] parcel, "WHERE IT SITS"
+- [or a 1000 rand kettle] kettle, charger, "R100", "R1 000", "=", "SAME DRIVER, SAME FUEL"
+- [it nudges every order] ayanda, basket, cover, charger, "ONE MORE ITEM…", "UNTIL THE TRIP PAYS"
+- [when takealot launched in 2011] [REAL] PHOTO chapmans, coin, "2011: FREE FROM R250", "SOURCE: MYBROADBAND"
+- [picks a premium paid] van, clockB, "FASTER, PAID, PRE-SELECTED"
+- [for an extra 75 rand free] coin, "TICKED FOR YOU"
+- [you just had to choose] [REAL] PHOTO tap, "CHOOSE IT YOURSELF"
+- [with free delivery on orders from 500] [REAL] progress, LOGO amz
+- [or 399 rand a year] coin, "A MONTH", "OR A YEAR", "AMAZON PRIME, SOUTH AFRICA, FROM JUNE 2026"
+- [and gives you free standard] progress, member
+- [the premium plan is] member, clockB, "FASTER DELIVERY, FREE"
+- [its money that arrives] monthTrack, "EVERY MONTH", "SHOP OR NOT"
+- [once youve paid for the membership] ayanda, member, "…SO YOU KEEP COMING BACK"
+- [are worth slowing down] [REAL] PHOTO phone, "SLOW DOWN HERE"
+- [ask one question] ayanda, "?", "ONE QUESTION"
+- [if yes add it] cover, coin, "YES → ADD IT", "NO → PAY THE R75"
+- [before you pay look at] cartPhone, lens, "WHICH ONE IS TICKED?"
+- [thats 75 rand back] jar, coin, "+R75", "IN ONE TAP"
+- [thats 468 rand a year] coin, "= R468 A YEAR"
+- [youd need to pay the fee] parcel, "7 DELIVERIES", "TO BREAK EVEN ON R39 A MONTH"
+- [if the number is small] van, coin, "PAY PER ORDER"
+- [and the 140 rand stayed] phone, "NOT SPENT", shield
+- [delivery and memberships and advertising] 
+- [in the minimum order and in the membership] progress, member
+- [and only buy on sale] [REAL] PHOTO aisle, priceTag, "ONLY WHAT YOU’D BUY ANYWAY"
+- [if you want a simple way] jar, "SET THE LIMIT FIRST"
+- [it shows exactly how much] splitter, "WORKED OUT IN RAND"
+- [new shorts every day] phone, coin, "MONEY FROM ZERO", "SUBSCRIBE"
+- [comes to 750 rand or more] progress, "R750", parcel
+- [well over the line came] progress, "R1 298: FREE DELIVERY ALREADY", "BUT NEXT-DAY +R75 WAS TICKED"

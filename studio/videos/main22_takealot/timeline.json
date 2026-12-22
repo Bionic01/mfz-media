@@ -1,0 +1,33 @@
+{
+ "duration": 519.31,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_free",
+   "start": 60.48
+  },
+  {
+   "key": "ch2_how",
+   "start": 119.52
+  },
+  {
+   "key": "ch3_cost",
+   "start": 233.838
+  },
+  {
+   "key": "ch4_rivals",
+   "start": 315.922
+  },
+  {
+   "key": "ch5_for_you",
+   "start": 383.362
+  },
+  {
+   "key": "ch6_recap",
+   "start": 470.234
+  }
+ ]
+}
