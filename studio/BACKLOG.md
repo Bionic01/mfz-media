@@ -90,7 +90,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 - Made and scheduled: debt review vs consolidation (main08, 23 Nov), Shoprite story (main09, 25 Nov), bonus/13th cheque tax (main10, 27 Nov), Eskom story (main11, 30 Nov), stokvels (main12, 2 Dec), festive budget (main13, 4 Dec), VBS Mutual Bank story + CODI R100,000 rule (main14, 7 Dec), credit score how-to (main15, 9 Dec), PEP and Mr Price story + cost per wear (main16, 11 Dec), savings vs money market vs fixed deposit (main17, 14 Dec), African Bank story + 'your debt follows you' (main18, 16 Dec), balloon payment (main19, 18 Dec), GoTyme Bank story (main20, 21 Dec), 50/30/20 budget in rand (main21, 23 Dec), Takealot story + free-delivery minimum (main22, 25 Dec)
 
 ## Shorts from main22 (Takealot, live 25 Dec 16:00): build at least 3 of 4 as Shorts
-- Built, same money two outcomes: "R695 or R760? Same blender" (pay the R75 fee vs add a R140 cover to reach R750; R65 more spent).
+- ~~Built, same money two outcomes: "R695 or R760? Same blender" (pay the R75 fee vs add a R140 cover to reach R750; R65 more spent).~~ USED: Short 051, 25 Dec 2026 (built; frame 1 SAME BLENDER. / R695 OR R760?; also carries 'would I buy it anyway?' and a short 'check the delivery box' line, so the checkout-default Short below needs the R1,298 basket angle).
 - Built: "R39 a month = R468 a year": you need 7 paid R75 deliveries a year before TakealotMORE Standard pays for itself (Standard covers orders from R500).
 - Built: "Check the delivery box": checkout picks paid next-day (+R75) by default even on a R1,298 basket (MyBroadband 1 Sep 2026).
 - Re-cut allowed: "Free delivery is never a gift" (1:42-1:58), first line stands alone.
