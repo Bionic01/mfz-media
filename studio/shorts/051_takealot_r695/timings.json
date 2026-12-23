@@ -1,0 +1,90 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 23 Dec 2026",
+ "duration": 48.06,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.99,
+   "n": 7,
+   "text": "Same blender. R695 or R760?"
+  },
+  {
+   "key": "rule",
+   "start": 5.19,
+   "end": 12.15,
+   "n": 15,
+   "text": "On Takealot, delivery is free only from R750. Below that, you pay R75."
+  },
+  {
+   "key": "blender",
+   "start": 12.23,
+   "end": 14.95,
+   "n": 6,
+   "text": "Say your blender costs R620."
+  },
+  {
+   "key": "pay",
+   "start": 15.03,
+   "end": 18.31,
+   "n": 8,
+   "text": "Pay the delivery fee, and it's R695."
+  },
+  {
+   "key": "add",
+   "start": 18.43,
+   "end": 24.79,
+   "n": 15,
+   "text": "Or add a R140 phone cover to reach free delivery. Now it's R760."
+  },
+  {
+   "key": "diff",
+   "start": 24.87,
+   "end": 29.51,
+   "n": 11,
+   "text": "You spent R65 more to avoid a R75 fee."
+  },
+  {
+   "key": "ask",
+   "start": 29.55,
+   "end": 33.07,
+   "n": 10,
+   "text": "So ask one question: would I buy that cover anyway?"
+  },
+  {
+   "key": "yes",
+   "start": 33.27,
+   "end": 35.43,
+   "n": 6,
+   "text": "If yes, adding it makes sense."
+  },
+  {
+   "key": "no",
+   "start": 35.51,
+   "end": 39.51,
+   "n": 10,
+   "text": "If not, that free delivery just cost you R65."
+  },
+  {
+   "key": "box",
+   "start": 39.59,
+   "end": 44.07,
+   "n": 13,
+   "text": "And check the delivery box. Paid, faster delivery can be picked for you."
+  },
+  {
+   "key": "guide",
+   "start": 44.15,
+   "end": 46.63,
+   "n": 8,
+   "text": "How Takealot makes money is on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 46.67,
+   "end": 47.51,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}

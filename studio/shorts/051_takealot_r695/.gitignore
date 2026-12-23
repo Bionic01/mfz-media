@@ -1,0 +1,7 @@
+img/
+check/
+media_4k/
+qa/
+*.mp4
+render4k.log
+words_raw_dl.json

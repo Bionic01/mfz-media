@@ -1,0 +1,14 @@
+[
+["hook", "Same blender. R695 or R760?", "Same blender. 695 rand or 760 rand?"],
+["rule", "On Takealot, delivery is free only from R750. Below that, you pay R75.", "On Takealot, delivery is free only from 750 rand. Below that, you pay 75 rand."],
+["blender", "Say your blender costs R620.", "Say your blender costs 620 rand."],
+["pay", "Pay the delivery fee, and it's R695.", "Pay the delivery fee, and it's 695 rand."],
+["add", "Or add a R140 phone cover to reach free delivery. Now it's R760.", "Or add a 140 rand phone cover to reach free delivery. Now it's 760 rand."],
+["diff", "You spent R65 more to avoid a R75 fee.", "You spent 65 rand more to avoid a 75 rand fee."],
+["ask", "So ask one question: would I buy that cover anyway?", "So ask one question: would I buy that cover anyway?"],
+["yes", "If yes, adding it makes sense.", "If yes, adding it makes sense."],
+["no", "If not, that free delivery just cost you R65.", "If not, that free delivery just cost you 65 rand."],
+["box", "And check the delivery box. Paid, faster delivery can be picked for you.", "And check the delivery box. Paid, faster delivery can be picked for you."],
+["guide", "How Takealot makes money is on the channel.", "How Takealot makes money is on the channel."],
+["loop", "So remember:", "So remember:"]
+]
