@@ -91,7 +91,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 
 ## Shorts from main22 (Takealot, live 25 Dec 16:00): build at least 3 of 4 as Shorts
 - ~~Built, same money two outcomes: "R695 or R760? Same blender" (pay the R75 fee vs add a R140 cover to reach R750; R65 more spent).~~ USED: Short 051, 25 Dec 2026 (built; frame 1 SAME BLENDER. / R695 OR R760?; also carries 'would I buy it anyway?' and a short 'check the delivery box' line, so the checkout-default Short below needs the R1,298 basket angle).
-- Built: "R39 a month = R468 a year": you need 7 paid R75 deliveries a year before TakealotMORE Standard pays for itself (Standard covers orders from R500).
+- ~~Built: "R39 a month = R468 a year": you need 7 paid R75 deliveries a year before TakealotMORE Standard pays for itself (Standard covers orders from R500).~~ USED: Short 052, 26 Dec 2026 (built; frame 1 R39 A MONTH. IS IT WORTH IT?; R468 / R75 = 6.24, 7 orders under R750 to break even, 6 = R450 < R468; the R500 Standard minimum could not be re-read on 24 Dec, so the Short says "check what your plan covers" instead). Two main22 Shorts in a row (051, 052): the next Short should switch topic or be the 3rd and last Takealot (checkout default, R1,298 basket).
 - Built: "Check the delivery box": checkout picks paid next-day (+R75) by default even on a R1,298 basket (MyBroadband 1 Sep 2026).
 - Re-cut allowed: "Free delivery is never a gift" (1:42-1:58), first line stands alone.
 
