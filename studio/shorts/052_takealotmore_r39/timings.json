@@ -1,0 +1,90 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 24 Dec 2026",
+ "duration": 49.66,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 3.11,
+   "n": 8,
+   "text": "R39 a month. Is it worth it?"
+  },
+  {
+   "key": "plan",
+   "start": 3.35,
+   "end": 7.95,
+   "n": 11,
+   "text": "TakealotMORE Standard costs R39 a month, for free delivery."
+  },
+  {
+   "key": "year",
+   "start": 8.15,
+   "end": 10.59,
+   "n": 5,
+   "text": "That's R468 a year."
+  },
+  {
+   "key": "rule",
+   "start": 10.79,
+   "end": 17.75,
+   "n": 15,
+   "text": "Without it, delivery is already free from R750. Below that, you pay R75."
+  },
+  {
+   "key": "catch",
+   "start": 17.83,
+   "end": 24.39,
+   "n": 20,
+   "text": "So here's the catch: your big orders are free anyway. The plan only saves you the fee on small ones."
+  },
+  {
+   "key": "maths",
+   "start": 24.47,
+   "end": 28.63,
+   "n": 8,
+   "text": "R468 divided by R75 is more than six."
+  },
+  {
+   "key": "seven",
+   "start": 28.71,
+   "end": 34.55,
+   "n": 16,
+   "text": "So you need seven small orders a year, each under R750, just to break even."
+  },
+  {
+   "key": "less",
+   "start": 34.63,
+   "end": 38.55,
+   "n": 14,
+   "text": "Six or fewer, and the plan costs you more than the fees would have."
+  },
+  {
+   "key": "count",
+   "start": 38.63,
+   "end": 43.19,
+   "n": 12,
+   "text": "So before you sign up, count last year's orders under R750."
+  },
+  {
+   "key": "check",
+   "start": 43.27,
+   "end": 45.39,
+   "n": 9,
+   "text": "And check what your plan covers in the app."
+  },
+  {
+   "key": "guide",
+   "start": 45.59,
+   "end": 48.15,
+   "n": 8,
+   "text": "How Takealot makes money is on the channel."
+  },
+  {
+   "key": "loop",
+   "start": 48.23,
+   "end": 49.11,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}

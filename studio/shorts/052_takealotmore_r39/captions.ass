@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.75,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R39{\c&HDFEEF4&} a month.
+Dialogue: 0,0:00:01.75,0:00:03.35,Cap,,0,0,0,,{\fad(40,0)}Is it worth it?
+Dialogue: 0,0:00:03.35,0:00:04.15,Cap,,0,0,0,,{\fad(40,0)}TakealotMORE
+Dialogue: 0,0:00:04.15,0:00:05.27,Cap,,0,0,0,,{\fad(40,0)}Standard costs
+Dialogue: 0,0:00:05.27,0:00:06.95,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R39{\c&HDFEEF4&} a month, for
+Dialogue: 0,0:00:06.95,0:00:08.15,Cap,,0,0,0,,{\fad(40,0)}free delivery.
+Dialogue: 0,0:00:08.15,0:00:10.15,Cap,,0,0,0,,{\fad(40,0)}That's {\c&H33BEF7&}R468{\c&HDFEEF4&} a
+Dialogue: 0,0:00:10.15,0:00:10.79,Cap,,0,0,0,,{\fad(40,0)}year.
+Dialogue: 0,0:00:10.79,0:00:11.91,Cap,,0,0,0,,{\fad(40,0)}Without it,
+Dialogue: 0,0:00:11.91,0:00:12.55,Cap,,0,0,0,,{\fad(40,0)}delivery is
+Dialogue: 0,0:00:12.55,0:00:13.19,Cap,,0,0,0,,{\fad(40,0)}already free
+Dialogue: 0,0:00:13.19,0:00:15.19,Cap,,0,0,0,,{\fad(40,0)}from {\c&H33BEF7&}R750.{\c&HDFEEF4&}
+Dialogue: 0,0:00:15.19,0:00:16.11,Cap,,0,0,0,,{\fad(40,0)}Below that, you
+Dialogue: 0,0:00:16.11,0:00:17.83,Cap,,0,0,0,,{\fad(40,0)}pay {\c&H33BEF7&}R75.{\c&HDFEEF4&}
+Dialogue: 0,0:00:17.83,0:00:18.51,Cap,,0,0,0,,{\fad(40,0)}So here's the
+Dialogue: 0,0:00:18.51,0:00:19.11,Cap,,0,0,0,,{\fad(40,0)}catch:
+Dialogue: 0,0:00:19.11,0:00:19.99,Cap,,0,0,0,,{\fad(40,0)}your big orders
+Dialogue: 0,0:00:19.99,0:00:21.43,Cap,,0,0,0,,{\fad(40,0)}are free anyway.
+Dialogue: 0,0:00:21.43,0:00:22.19,Cap,,0,0,0,,{\fad(40,0)}The plan only
+Dialogue: 0,0:00:22.19,0:00:22.79,Cap,,0,0,0,,{\fad(40,0)}saves you the
+Dialogue: 0,0:00:22.79,0:00:23.59,Cap,,0,0,0,,{\fad(40,0)}fee on small
+Dialogue: 0,0:00:23.59,0:00:24.47,Cap,,0,0,0,,{\fad(40,0)}ones.
+Dialogue: 0,0:00:24.47,0:00:26.39,Cap,,0,0,0,,{\fad(40,0)}468 divided by
+Dialogue: 0,0:00:26.39,0:00:27.91,Cap,,0,0,0,,{\fad(40,0)}75 is more than
+Dialogue: 0,0:00:27.91,0:00:28.71,Cap,,0,0,0,,{\fad(40,0)}six.
+Dialogue: 0,0:00:28.71,0:00:29.27,Cap,,0,0,0,,{\fad(40,0)}So you need
+Dialogue: 0,0:00:29.27,0:00:30.07,Cap,,0,0,0,,{\fad(40,0)}seven small
+Dialogue: 0,0:00:30.07,0:00:31.19,Cap,,0,0,0,,{\fad(40,0)}orders a year,
+Dialogue: 0,0:00:31.19,0:00:33.19,Cap,,0,0,0,,{\fad(40,0)}each under {\c&H33BEF7&}R750,{\c&HDFEEF4&}
+Dialogue: 0,0:00:33.19,0:00:33.83,Cap,,0,0,0,,{\fad(40,0)}just to break
+Dialogue: 0,0:00:33.83,0:00:34.63,Cap,,0,0,0,,{\fad(40,0)}even.
+Dialogue: 0,0:00:34.63,0:00:35.71,Cap,,0,0,0,,{\fad(40,0)}Six or fewer,
+Dialogue: 0,0:00:35.71,0:00:36.23,Cap,,0,0,0,,{\fad(40,0)}and the plan
+Dialogue: 0,0:00:36.23,0:00:37.11,Cap,,0,0,0,,{\fad(40,0)}costs you more
+Dialogue: 0,0:00:37.11,0:00:37.75,Cap,,0,0,0,,{\fad(40,0)}than the fees
+Dialogue: 0,0:00:37.75,0:00:38.63,Cap,,0,0,0,,{\fad(40,0)}would have.
+Dialogue: 0,0:00:38.63,0:00:39.27,Cap,,0,0,0,,{\fad(40,0)}So before you
+Dialogue: 0,0:00:39.27,0:00:40.31,Cap,,0,0,0,,{\fad(40,0)}sign up, count
+Dialogue: 0,0:00:40.31,0:00:40.95,Cap,,0,0,0,,{\fad(40,0)}last year's
+Dialogue: 0,0:00:40.95,0:00:41.79,Cap,,0,0,0,,{\fad(40,0)}orders under
+Dialogue: 0,0:00:41.79,0:00:43.27,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R750.{\c&HDFEEF4&}
+Dialogue: 0,0:00:43.27,0:00:43.83,Cap,,0,0,0,,{\fad(40,0)}And check what
+Dialogue: 0,0:00:43.83,0:00:44.67,Cap,,0,0,0,,{\fad(40,0)}your plan covers
+Dialogue: 0,0:00:44.67,0:00:45.59,Cap,,0,0,0,,{\fad(40,0)}in the app.
+Dialogue: 0,0:00:45.59,0:00:46.43,Cap,,0,0,0,,{\fad(40,0)}How Takealot
+Dialogue: 0,0:00:46.43,0:00:47.19,Cap,,0,0,0,,{\fad(40,0)}makes money is
+Dialogue: 0,0:00:47.19,0:00:48.23,Cap,,0,0,0,,{\fad(40,0)}on the channel.
+Dialogue: 0,0:00:48.23,0:00:49.56,Cap,,0,0,0,,{\fad(40,0)}So remember:
