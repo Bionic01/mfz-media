@@ -56,7 +56,7 @@ Read this whole file, and `STRATEGY.md` (goals, monetisation rules, learnings), 
    - Verify current figures on the web on the day you make the video.
    - Never state a figure you couldn't verify.
    - Mark proposals as proposals.
-3. **Script:** write `script.md` with `[chapter_key]` markers, about 1,250–1,350 words. That gives 8–9 minutes, which is over 8 minutes so mid-roll ads are possible.
+3. **Script:** write `script.md` with `[chapter_key]` markers, about 1,250–1,900 words: at least 8 minutes so mid-roll ads are possible, then as long as the story needs ("Stay monetisable" rule 1, 24 Dec 2026; never three videos in a row inside the same minute).
    - Open with a hook built on a concrete rand figure.
    - **Answer the title in the first 30 seconds (15 Nov 2026 review: main02 two-pot averaged 0:28 per view):** one sentence that gives the headline answer ("withdraw R20,000 and you keep about R14,800") before "Let's start from zero"; the rest of the video is the how and the why.
    - Say "Let's start from zero" at the end of the intro.
@@ -180,6 +180,62 @@ His words (11 Nov 2026, 23:36): "you're supposed to self-heal, always improving 
 - **Fill the frame:** the subject takes up a large part of the frame; no small icon alone on an empty background. At most two card shots per minute.
 - **Non-stop motion:** the engine's living camera, idle motion and moving backgrounds are on by default; qa.py fails any stretch where the picture freezes for 1.5 s or more.
 - **Payoff and next step:** end on the answer, a one-line recap and a reason to watch the next video.
+
+## Stay monetisable: the "generic or repetitive" wave (Rodney, 24 Dec 2026 02:13: "try to fix our channel so that it doesn't go into that trap... both of our channels")
+Since mid-November 2026 YouTube has been demonetising channels, or refusing them YPP, under "generic or repetitive content". TeamYouTube's stock reply in December 2026 describes content "that looks like it's made w/ a template, or that might feel repetitive to viewers after watching several vids in a row from the same channel".
+- **Who decides:** human reviewers judge "a significant portion" of the channel.
+- **What they look at:** the main theme, the most viewed videos, the newest videos, the biggest share of watch time, and the titles, thumbnails and descriptions.
+- **Old uploads count.**
+- **Reapplying without real changes fails**, often within a day.
+- **The channels that were hit** share one runtime, one title formula, one look and one narrator.
+
+These rules apply on top of item 6 above, to every long video and every Short. Fluxr Explains follows the same section in its own playbook.
+
+**Audit on 24 Dec 2026:** all 21 long videos are 8:02-9:27. 10 titles end "(South Africa 2026)" and 9 use "X Explained:". Every video has the same look and the same narrator. One Short title was uploaded twice ("Electricity is up 900% since 2007"). Finance is a sensitive topic under the AI-persona rule.
+
+**The binge test, before scheduling:** put the new title and thumbnail at 320 px next to the last 5 and read the six titles one after another. If two could be mistaken for each other, or the new one reads like the last one with a new noun, change it. Log "binge test: passed, <how it differs>" in studio/VIDEO_REVIEWS.md.
+
+1. **Length follows the story.**
+   - 8:00 or more for the mid-roll, up to about 12-13 minutes when the story needs it (about 1,250-1,900 words). This replaces the fixed 1,250-1,350 words in step 3.
+   - Never pad or cut to hit a number.
+   - Never three videos in a row inside the same minute.
+2. **No title or thumbnail formula.**
+   - At most one title in four may use "Explained", "(South Africa 2026)" or another series tag.
+   - Rotate the title forms: a question; a rand number with its consequence; a name with a surprise; a "how" sentence.
+   - Each thumbnail gets a hero object, colour and layout different from the last 3.
+   - Published titles stay as they are unless Rodney OKs a change.
+3. **A different story shape each time.**
+   - Rotate: an investigation; rise and fall; a worked example through one person; a comparison or myth-busting; a day in someone's life; a map journey.
+   - Never use the same chapter skeleton, hook type or recap style two videos in a row.
+   - Only the short opening sting and the end card may repeat.
+4. **The look is the video's, not the engine's.**
+   - At least a third of the shots are hand-made (item 6).
+   - At least one scene or asset the channel has never shown.
+   - Each video gets its own music bed (key, tempo, instrument). YouTube's spam-policy example of mass production is "same background music and repetitive AI imagery across many videos, each with an AI-generated script".
+5. **Our own perspective:** a test we ran, our own maths, a comparison we built from the companies' own published prices. Say it as "we checked...".
+6. **Shorts: one Short per idea.**
+   - Never upload a Short whose title only repeats an earlier one.
+   - A re-cut from a long video opens on a new line and gets its own caption design.
+   - Rotate the title form, not only the number.
+7. **AI narrator, never an AI adviser.** YouTube does not monetise "AI-generated podcast hosts offering financial guidance, investment tips, or wealth management advice".
+   - Sizwe stays an unnamed narrator: no host persona, no credentials, no realistic AI face.
+   - Give general information with the official source on screen (SARS, NCR, FSCA, SARB, the bank's own page). Show the maths and let the viewer decide; never "buy" or "invest in" a named product.
+   - Every how-to shows "General information, not financial advice." on screen, and the same line goes in its description.
+   - Story characters are cartoon people with a problem, never experts.
+8. **Honest AI disclosure:** a synthetic narrator and non-realistic animation need no label; realistic AI footage of a real place, event or person does. We never make realistic AI footage.
+9. **No shock formula.**
+   - Collapse, fraud and scam stories stay factual and sourced.
+   - Never two in a row, and about a quarter of a month's videos at most.
+   - No shock words or distressed faces on thumbnails.
+10. **Real-viewer signals:**
+    - A pinned comment with a real question about the topic on every video.
+    - A reply to every comment within a day.
+    - Never many similar polls.
+11. **Keep the evidence:** research, facts, script, shot list and project files stay in this repo for every video.
+12. **Before applying for YPP:**
+    - Run the binge test on the 5 newest, the 5 most viewed and the biggest watch-time videos.
+    - Ask Rodney to make duplicate Shorts private (never delete them).
+    - If refused: change the channel for real first, then reapply when allowed (30 days after a first refusal, 90 after a later one).
 
 ## Quality bar (check every time)
 - **Visual bar (Look v5, from 17 Nov 2026):** bright flat 2D, never a white or pale background; every shot moves (camera drift + secondary motion), most shots show people, money or places up close, one hero per shot, a new picture every 2–5 seconds (none over ~6 s), and nothing is AI-generated except the voice.
