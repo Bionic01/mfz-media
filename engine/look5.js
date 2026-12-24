@@ -907,6 +907,99 @@ function progress(L, { x = 960, y = 540, s = 1, w = 1300, max = 900, line = 750,
   g.set(0); return g;
 }
 
+// ---------------- added 24 Dec 2026 (main23 medical aid vs hospital plan vs gap cover): health cover ----------------
+/** a generic private hospital (no hospital group name or logo, no red cross: the sign is a plain "H" tile): glass entrance, window rows that flicker,
+ *  a canopy; g.tick(t) flickers the windows and pulses the sign */
+function hospital(L, { x = 960, y = 940, s = 1, col = '#e9ecff', trim = '#3a8ad8', sign = 'H' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 6, 640, 40, .38); longShadow(g, defs, -560, -620, 1120, 620, { len: 300, a: .2 });
+  sv('rect', { x: -560, y: -620, width: 1120, height: 620, rx: 26, fill: fill(defs, col) }, g); sv('rect', { x: -300, y: -820, width: 600, height: 220, rx: 22, fill: fill(defs, lit(col, .05)) }, g);
+  sv('rect', { x: -560, y: -640, width: 1120, height: 34, rx: 12, fill: fill(defs, trim) }, g);
+  const tile = sv('g', { transform: 'translate(0,-720)' }, g); sv('rect', { x: -80, y: -80, width: 160, height: 160, rx: 30, fill: fill(defs, trim) }, tile); txt(tile, sign, { x: 0, y: 52, 'font-size': 150, fill: '#ffffff' });
+  const glow = sv('circle', { cx: 0, cy: -720, r: 150, fill: orbFill(defs, lit(trim, .4), .5) }, g); g.insertBefore(glow, tile);
+  const wins = []; for (let r = 0; r < 3; r++) for (let c = 0; c < 8; c++) { if (r === 2 && c > 2 && c < 5) continue; wins.push(sv('rect', { x: -500 + c * 128, y: -560 + r * 150, width: 92, height: 96, rx: 12, fill: '#bfe9ff' }, g)); }
+  sv('rect', { x: -130, y: -250, width: 260, height: 250, rx: 14, fill: '#2a4f7a' }, g); sv('rect', { x: -120, y: -240, width: 115, height: 240, rx: 8, fill: '#8fd6ff', opacity: .8 }, g); sv('rect', { x: 5, y: -240, width: 115, height: 240, rx: 8, fill: '#8fd6ff', opacity: .8 }, g);
+  sv('path', { d: 'M-220,-270 L220,-270 L260,-310 L-260,-310Z', fill: fill(defs, trim) }, g);
+  g.tick = t => { wins.forEach((w, i) => w.setAttribute('fill', noise1(i * 3.1 + t * .4) > .35 ? '#ffe9a8' : '#bfe9ff')); glow.setAttribute('r', (150 + 14 * Math.sin(t * 2)).toFixed(1)); }; g.tick(0); return g;
+}
+/** a hospital bed with a pillow, blanket and a drip stand: g.tick(t) drips the bag and moves the blanket (breathing) */
+function bed(L, { x = 960, y = 900, s = 1, col = '#3a8ad8', sheet = '#ffffff' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, 470, 30, .35);
+  [[-380], [380]].forEach(([wx]) => { sv('rect', { x: wx - 10, y: -200, width: 20, height: 170, fill: '#9aa6c8' }, g); sv('circle', { cx: wx, cy: -20, r: 22, fill: '#1b1533' }, g); });
+  sv('rect', { x: -420, y: -260, width: 840, height: 70, rx: 20, fill: fill(defs, '#c9cbe8') }, g); sv('rect', { x: -440, y: -470, width: 40, height: 280, rx: 18, fill: fill(defs, col) }, g); sv('rect', { x: 400, y: -380, width: 40, height: 190, rx: 18, fill: fill(defs, col) }, g);
+  sv('rect', { x: -400, y: -330, width: 800, height: 80, rx: 26, fill: fill(defs, sheet) }, g); sv('rect', { x: -390, y: -390, width: 190, height: 80, rx: 36, fill: '#ffffff' }, g);
+  const bl = sv('rect', { x: -190, y: -360, width: 580, height: 90, rx: 34, fill: fill(defs, lit(col, .35)) }, g);
+  const st = sv('g', { transform: 'translate(-520,0)' }, g); sv('rect', { x: -6, y: -760, width: 12, height: 740, fill: '#9aa6c8' }, st); sv('rect', { x: -60, y: -24, width: 120, height: 16, rx: 8, fill: '#9aa6c8' }, st);
+  sv('rect', { x: -50, y: -760, width: 100, height: 140, rx: 30, fill: '#bfe9ff', opacity: .85 }, st); const lvl = sv('rect', { x: -44, y: -700, width: 88, height: 74, rx: 24, fill: '#7fd0ff' }, st);
+  sv('path', { d: 'M0,-620 Q40,-500 140,-420 Q260,-360 330,-330', fill: 'none', stroke: '#e9ecff', 'stroke-width': 5, opacity: .8 }, st);
+  const drop = sv('circle', { cx: 0, cy: -600, r: 7, fill: '#7fd0ff' }, st);
+  g.tick = t => { const u = (t * .9) % 1; drop.setAttribute('cy', (-610 + u * 40).toFixed(1)); drop.setAttribute('opacity', (1 - u).toFixed(2)); bl.setAttribute('y', (-360 + Math.sin(t * 1.6) * 4).toFixed(1)); lvl.setAttribute('height', (74 - (t * .5) % 20).toFixed(1)); };
+  g.tick(0); return g;
+}
+/** an envelope with a bill inside: g.open(q) lifts the flap and slides the letter up (title, amount in red); g.tick(t) small float */
+function envelope(L, { x = 960, y = 700, s = 1, col = '#f4f1ff', title = 'ACCOUNT', amount = 'R20 000', amtCol = '#ff3d5a', w = 620, h = 400 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, h / 2 + 30, w * .5, 24, .3); const fl = sv('g', {}, g);
+  sv('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx: 22, fill: fill(defs, dk(col, .08)) }, fl);
+  const paper = sv('g', {}, fl); sv('rect', { x: -w / 2 + 40, y: -h / 2 + 20, width: w - 80, height: h - 40, rx: 14, fill: '#ffffff' }, paper);
+  txt(paper, title, { x: 0, y: -h / 2 + 90, 'font-size': 48, fill: '#3a3550' }); for (let i = 0; i < 3; i++) sv('rect', { x: -w / 2 + 90, y: -h / 2 + 130 + i * 34, width: w - 180 - i * 60, height: 14, rx: 7, fill: '#d9d4ee' }, paper);
+  g.amt = txt(paper, amount, { x: 0, y: -h / 2 + 315, 'font-size': 110, fill: amtCol });
+  sv('path', { d: `M${-w / 2},${-h / 2 + 30} L0,${h * .12} L${w / 2},${-h / 2 + 30} L${w / 2},${h / 2} L${-w / 2},${h / 2}Z`, fill: fill(defs, col) }, fl);
+  const flap = sv('path', { d: `M${-w / 2},${-h / 2} L0,${h * .1} L${w / 2},${-h / 2}Z`, fill: fill(defs, dk(col, .14)) }, fl);
+  const front = flap.previousSibling; g.open = q => { const k = E.ioC(clamp(q)); if (k > .5) { if (flap.nextSibling !== paper) fl.insertBefore(flap, paper); } else if (flap.previousSibling !== front) fl.appendChild(flap); flap.setAttribute('transform', `translate(0,${-h / 2}) scale(1,${(1 - 2 * k).toFixed(3)}) translate(0,${h / 2})`); paper.setAttribute('transform', `translate(0,${(-h * .88 * E.outB(clamp((q - .35) / .65))).toFixed(1)})`); };
+  g.tick = t => fl.setAttribute('transform', `translate(0,${(Math.sin(t * 1.8) * 6).toFixed(1)})`); g.open(0); return g;
+}
+/** an umbrella (cover): g.open(q) opens the canopy, g.tick(t) sways; label on the canopy; rain(t, n) adds falling drops outside it when drops is set */
+function umbrella(L, { x = 960, y = 800, s = 1, col = '#ff5fa2', r = 420, label = '', drops = 0, seed = 3 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const body = sv('g', {}, g); const rr = rnd(seed);
+  const rain = []; for (let i = 0; i < drops; i++) rain.push({ e: sv('rect', { x: 0, y: 0, width: 5, height: 34, rx: 3, fill: '#bfe9ff', opacity: .7 }, g), x: (rr() - .5) * r * 3.4, p: rr() });
+  sv('rect', { x: -9, y: -r * .9, width: 18, height: r * 1.55, rx: 9, fill: '#2a2f55' }, body); sv('path', { d: `M0,${r * .62} Q0,${r * .82} -60,${r * .82} Q-100,${r * .8} -100,${r * .7}`, fill: 'none', stroke: '#2a2f55', 'stroke-width': 20, 'stroke-linecap': 'round' }, body);
+  const can = sv('g', { transform: `translate(0,${-r * .8})` }, body);
+  sv('path', { d: `M${-r},0 Q${-r},${-r * .9} 0,${-r * .95} Q${r},${-r * .9} ${r},0 Q${r * .75},-${r * .14} ${r * .5},0 Q${r * .25},-${r * .14} 0,0 Q${-r * .25},-${r * .14} ${-r * .5},0 Q${-r * .75},-${r * .14} ${-r},0Z`, fill: fill(defs, col) }, can);
+  sv('path', { d: `M0,${-r * .95} Q${-r * .35},${-r * .5} ${-r * .5},0 M0,${-r * .95} Q${r * .35},${-r * .5} ${r * .5},0`, fill: 'none', stroke: dk(col, .2), 'stroke-width': 6 }, can);
+  if (label) txt(can, label, { x: 0, y: -r * .4, 'font-size': Math.min(90, r * .2), fill: '#ffffff' });
+  g.open = q => can.setAttribute('transform', `translate(0,${-r * .8}) scale(${(.12 + .88 * E.outB(clamp(q))).toFixed(3)},${(.5 + .5 * E.outB(clamp(q))).toFixed(3)})`);
+  g.tick = t => { body.setAttribute('transform', `rotate(${(Math.sin(t * 1.3) * 3).toFixed(2)})`); rain.forEach((d, i) => { const u = (t * .8 + d.p) % 1; const yy = -r * 1.6 + u * r * 2.6; const inside = Math.abs(d.x) < r * .95 && yy > -r * 1.1; d.e.setAttribute('x', d.x.toFixed(1)); d.e.setAttribute('y', yy.toFixed(1)); d.e.setAttribute('opacity', inside ? 0 : .7); }); };
+  g.open(1); g.tick(0); return g;
+}
+/** the gap diagram: a doctor's bill column next to what the cover pays. set({bill, pay, gapPaid}) in rand; max scales the height.
+ *  The unpaid part glows red and is labelled; gapPaid fills it (gap cover) in green. Labels sit beside the columns, never on them. */
+function gapBars(L, { x = 960, y = 900, s = 1, max = 32000, hmax = 640, w = 300, payLabel = 'COVER PAYS', gapLabel = 'YOU PAY', col = '#47e3ff', gapCol = '#ff3d5a', okCol = '#3fe68a' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 10, w * 1.2, 26, .35);
+  const shell = sv('rect', { x: -w / 2, y: -hmax, width: w, height: hmax, rx: 26, fill: 'none', stroke: 'rgba(255,255,255,.35)', 'stroke-width': 5, 'stroke-dasharray': '18 12' }, g);
+  const payR = sv('rect', { x: -w / 2, y: 0, width: w, height: 0, rx: 26, fill: fill(defs, col) }, g); const gapR = sv('rect', { x: -w / 2, y: 0, width: w, height: 0, rx: 26, fill: fill(defs, gapCol) }, g);
+  const gapOk = sv('rect', { x: -w / 2, y: 0, width: w, height: 0, rx: 26, fill: fill(defs, okCol) }, g);
+  const stripes = sv('g', { opacity: .35 }, g); for (let i = 0; i < 14; i++) sv('rect', { x: -w / 2 + i * 44 - 200, y: 0, width: 18, height: 2000, fill: '#ffffff', transform: 'skewX(-30)' }, stripes);
+  const cp = 'gb' + (window.__gbN = (window.__gbN || 0) + 1); const clip = sv('clipPath', { id: cp }, defs); const clipR = sv('rect', { x: -w / 2, y: 0, width: w, height: 0, rx: 26 }, clip); stripes.setAttribute('clip-path', `url(#${cp})`);
+  const lp = txt(g, payLabel, { x: w / 2 + 40, y: 0, 'font-size': 46, fill: '#ffffff', 'text-anchor': 'start' }); const vp = txt(g, '', { x: w / 2 + 40, y: 0, 'font-size': 64, fill: col, 'text-anchor': 'start' });
+  const lg = txt(g, gapLabel, { x: w / 2 + 40, y: 0, 'font-size': 46, fill: '#ffffff', 'text-anchor': 'start' }); const vg = txt(g, '', { x: w / 2 + 40, y: 0, 'font-size': 64, fill: gapCol, 'text-anchor': 'start' });
+  const R = v => 'R' + Math.round(v).toLocaleString('en-ZA').replace(/[,\u00a0]/g, ' ');
+  g.set = ({ bill = 0, pay = 0, gapPaid = 0 } = {}) => { const H = v => hmax * clamp(v / max); const hp = H(Math.min(pay, bill)), hb = H(bill), hg = H(Math.max(0, bill - pay)) * clamp(gapPaid);
+    payR.setAttribute('y', (-hp).toFixed(1)); payR.setAttribute('height', hp.toFixed(1)); gapR.setAttribute('y', (-hb).toFixed(1)); gapR.setAttribute('height', Math.max(0, hb - hp + 20).toFixed(1));
+    gapOk.setAttribute('y', (-hp - hg).toFixed(1)); gapOk.setAttribute('height', hg > 1 ? (hg + 20).toFixed(1) : 0); clipR.setAttribute('y', (-hb).toFixed(1)); clipR.setAttribute('height', Math.max(0, hb - hp - hg).toFixed(1));
+    const ym = -hp / 2; lp.setAttribute('y', (ym - 10).toFixed(1)); vp.setAttribute('y', (ym + 60).toFixed(1)); vp.textContent = R(pay); lp.setAttribute('opacity', pay > 0 ? 1 : 0); vp.setAttribute('opacity', pay > 0 ? 1 : 0);
+    const gm = -(hp + hb) / 2; const gv = bill - pay; lg.setAttribute('y', (Math.min(gm, ym - 150) - 10).toFixed(1)); vg.setAttribute('y', (Math.min(gm, ym - 150) + 60).toFixed(1)); vg.textContent = gapPaid >= .99 ? 'R0' : R(gv * (1 - clamp(gapPaid)));
+    vg.setAttribute('fill', gapPaid >= .99 ? okCol : gapCol); lg.setAttribute('opacity', gv > 0 ? 1 : 0); vg.setAttribute('opacity', gv > 0 ? 1 : 0); };
+  g.tick = t => stripes.setAttribute('transform', `translate(${((t * 30) % 44).toFixed(1)},0)`); g.set({}); return g;
+}
+/** two cliffs with a gap between them (the specialist gap); g.build(q) lays planks across (gap cover as a bridge); g.tick(t) sways the planks */
+function bridge(L, { x = 960, y = 760, s = 1, gap = 700, col = '#ff8f3a', plank = '#3fe68a', left = '', right = '' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s);
+  [[-1, left], [1, right]].forEach(([sd, lab]) => { const cx = sd * (gap / 2 + 330); sv('path', { d: `M${cx - 330},0 L${cx + 330},0 L${cx + 330 - sd * 0},420 L${cx - 330},420Z`, fill: fill(defs, col) }, g);
+    sv('rect', { x: cx - 330, y: -24, width: 660, height: 40, rx: 16, fill: fill(defs, lit(col, .2)) }, g); if (lab) txt(g, lab, { x: cx, y: 150, 'font-size': 54, fill: '#ffffff' }); });
+  const n = 9; const pl = []; for (let i = 0; i < n; i++) pl.push(sv('rect', { x: -gap / 2 + i * gap / n + 4, y: -22, width: gap / n - 8, height: 34, rx: 8, fill: fill(defs, plank), opacity: 0 }, g));
+  const rope = sv('path', { d: '', fill: 'none', stroke: '#ffe9c4', 'stroke-width': 7, opacity: 0 }, g);
+  let built = 0; g.build = q => { built = clamp(q); pl.forEach((p, i) => p.setAttribute('opacity', built * n > i ? 1 : 0)); rope.setAttribute('opacity', built > .99 ? 1 : 0); };
+  g.tick = t => { pl.forEach((p, i) => { const sag = Math.sin(Math.PI * (i + .5) / n) * 26 * (1 + .15 * Math.sin(t * 2)); p.setAttribute('transform', `translate(0,${sag.toFixed(1)})`); }); rope.setAttribute('d', `M${-gap / 2},-90 Q0,${(-20 + 10 * Math.sin(t * 2)).toFixed(1)} ${gap / 2},-90`); };
+  g.build(0); g.tick(0); return g;
+}
+/** a generic stethoscope lying in a loop; g.tick(t) glints the chest piece */
+function stetho(L, { x = 960, y = 700, s = 1, col = '#2a2f55' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 230, 300, 26, .3);
+  sv('path', { d: 'M-200,-260 Q-260,-40 -120,60 Q0,140 60,40 Q120,-60 220,30 Q300,120 240,220', fill: 'none', stroke: col, 'stroke-width': 28, 'stroke-linecap': 'round' }, g);
+  sv('path', { d: 'M-200,-260 Q-190,-330 -140,-330 M-200,-260 Q-260,-330 -300,-300', fill: 'none', stroke: '#9aa6c8', 'stroke-width': 14, 'stroke-linecap': 'round' }, g);
+  sv('circle', { cx: 240, cy: 250, r: 70, fill: fill(defs, '#c9cbe8') }, g); sv('circle', { cx: 240, cy: 250, r: 46, fill: '#e9ecff' }, g);
+  const gl = sv('circle', { cx: 222, cy: 232, r: 14, fill: '#ffffff' }, g); g.tick = t => gl.setAttribute('opacity', (.4 + .6 * Math.abs(Math.sin(t * 1.5))).toFixed(2)); return g;
+}
+
 C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer,
   logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope, gauge, report, card,
   tee, priceTag, rack, truck, ship, till, shelf,
@@ -915,5 +1008,6 @@ C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longSh
   car, balloon, keys, monthTrack,
   fingerprint, kiosk, atm, statement,
   taxi, meter, splitter, fence, book,
-  parcel, van, pump, doorstep, progress };
+  parcel, van, pump, doorstep, progress,
+  hospital, bed, envelope, umbrella, gapBars, bridge, stetho };
 })();

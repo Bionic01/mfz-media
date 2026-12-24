@@ -1,0 +1,33 @@
+{
+ "duration": 492.98,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_three",
+   "start": 55.52
+  },
+  {
+   "key": "ch2_gap",
+   "start": 129.426
+  },
+  {
+   "key": "ch3_compare",
+   "start": 199.666
+  },
+  {
+   "key": "ch4_law",
+   "start": 288.937
+  },
+  {
+   "key": "ch5_you",
+   "start": 367.764
+  },
+  {
+   "key": "ch6_recap",
+   "start": 453.02
+  }
+ ]
+}

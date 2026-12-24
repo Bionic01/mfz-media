@@ -1,0 +1,137 @@
+# main23 shot list (generated from scene.js and the real word timings)
+
+Each row: start-end, the words, what we see (props and labels from the cut's build). Real pictures marked [REAL].
+131 shots; shots with a real logo, photo, document or source receipt: 26 (1 in 5.0).
+Sound: whooshes only on the 7 chapter changes; a soft pop on every third cut; stamps on key numbers. Music: doc style, seed 23, 78 bpm (its own bed).
+
+-    0.0-   5.8 | A hospital plan can pay your whole hospital bill, and still leave you owing 20,000 rand | envelope, lindiwe · HOSPITAL PLAN: PAID ✓
+-    5.8-   7.5 | to the doctors who treated you. | doctor, doctor2, hospital
+-    7.5-  12.7 | Medical aid might pay some of that. Only gap cover is built to pay the rest. | umbrella · SOME OF IT / THE REST
+-   12.7-  16.5 | Meet Lindiwe. She's thirty-one, she lives in Pretoria, and | [REAL] lindiwe · LINDIWE · 31 · PRETORIA
+-   16.5-  19.7 | on a Tuesday night her stomach pain gets so bad that | house, lindiwe · TUESDAY, 9 PM
+-   19.7-  22.2 | her sister drives her to a private hospital. | car, hospital
+-   22.2-  25.5 | It's her appendix. By midnight she's in theatre. | [REAL]  · APPENDIX / BY MIDNIGHT: THEATRE
+-   25.5-  28.2 | She's on a hospital plan, so she's not worried. | bed, umbrella · NOT WORRIED
+-   28.2-  32.2 | Two weeks later, a letter arrives. The hospital is paid. | envelope · 2 WEEKS LATER
+-   32.2-  36.3 | But the surgeon and the anaesthetist want 20,000 rand more. | doctor, doctor2, envelope
+-   36.3-  38.6 | How can that happen when she's covered? And | lindiwe · ? / BUT SHE WAS COVERED…
+-   38.6-  41.0 | would a different kind of cover have saved her? | umbrella · WHICH ONE SAVES HER?
+-   41.0-  47.4 | By the end of this video you'll know exactly what medical aid, a hospital plan and gap cov | umbrella · 1 · WHAT EACH ONE PAYS FOR
+-   47.4-  50.1 | why that 20,000 rand gap exists, | [REAL]  · 2 · WHY THE GAP EXISTS / R20 000
+-   50.1-  51.4 | and five checks to do | stetho · 3 · FIVE CHECKS BEFORE JANUARY
+-   51.4-  53.8 | before January's price increases. | [REAL]  · JANUARY ↑
+-   53.8-  55.5 | Let's start from zero. | coin
+-   55.5-  58.2 | First, the three things people mix up. |  · MIXED UP
+-   58.2-  61.2 | Medical aid is membership of a medical scheme. | hall, lindiwe, mcard
+-   61.2-  64.5 | You pay every month, and the scheme pays for your care. | lindiwe, link, node · YOU PAY MONTHLY / IT PAYS FOR CARE
+-   64.5-  68.0 | A full medical aid pays in hospital and out of it: | hospital, house, umbrella · IN HOSPITAL / OUT OF HOSPITAL
+-   68.0-  70.4 | doctor visits, medicine, check-ups. | [REAL] 
+-   70.4-  73.8 | That out-of-hospital part is called day-to-day cover. | listPhone · DAY-TO-DAY COVER
+-   73.8-  79.1 | About 9.2 million people in South Africa belong to one of 70 medical schemes, |  · 9.2 MILLION / IN 70 MEDICAL SCHEMES
+-   79.1-  81.0 | by the regulator's latest count. | [REAL] 
+-   81.0-  86.2 | Each of them is on one option of a scheme, from a basic hospital plan to full cover. | umbrella · BASIC HOSPITAL PLAN / FULL COVER / →
+-   86.2-  90.6 | A hospital plan is also a medical scheme option, just a smaller one. | hospital, umbrella · A SMALLER MEDICAL SCHEME OPTION
+-   90.6-  92.9 | It pays when you are admitted to hospital. | [REAL]  · ADMITTED / PAID
+-   92.9-  96.0 | Go to casualty with food poisoning and get sent home, and | hospital, lindiwe · CASUALTY, THEN HOME / NOT ADMITTED
+-   96.0-  98.9 | a hospital plan usually won't pay that visit. | envelope, umbrella · ✕
+-   98.9- 101.8 | Your GP and your pharmacy are on you. | [REAL] shelf · ON YOU
+-  101.8- 105.4 | Gap cover is different again. It isn't medical aid at all. | umbrella · NOT MEDICAL AID
+-  105.4- 109.0 | It's short-term insurance that sits on top of your medical aid, and | umbrella · SHORT-TERM INSURANCE ON TOP
+-  109.0- 112.7 | you can only take it out if you already belong to a medical scheme. | [REAL]  · ONE PROVIDER’S RULE: SEE YOUR POLICY
+-  112.7- 119.2 | It pays one thing: the gap between what your scheme pays a doctor and what the doctor actu | gapBars · THE GAP / WHAT YOUR SCHEME PAYS / WHAT THE DOCTOR CHARGES
+-  119.2- 123.2 | It doesn't pay your hospital bill, and it doesn't replace your medical aid. | hospital · ✕ HOSPITAL BILL / ✕ NOT YOUR MEDICAL AID
+-  123.2- 126.3 | So that's two kinds of membership, and one top-up. | mcard, shield · 2 MEMBERSHIPS + 1 TOP-UP
+-  126.3- 129.4 | Now, why is there a gap at all? | bridge · WHY A GAP?
+-  129.4- 134.7 | Every scheme has its own price list for doctors. It's called the scheme rate. | doctor, rateSheet · THE SCHEME RATE
+-  134.7- 140.9 | When you read "we pay 100%", it means 100% of that price list. | listPhone · 100% OF… / THE PRICE LIST ✓ / YOUR BILL ✕
+-  140.9- 143.4 | Not 100% of your bill. | envelope · NOT 100% OF THIS
+-  143.4- 149.0 | But specialists set their own fees. Surgeons, anaesthetists and other specialists | doctor, doctor2, person · OWN FEES
+-  149.0- 152.3 | often charge two to five times the scheme rate, |  · 2× TO 5× THE RATE
+-  152.3- 153.7 | sometimes more. | [REAL] 
+-  153.7- 156.1 | Let's put numbers on Lindiwe's night. | [REAL] lindiwe · LINDIWE’S NIGHT, IN RAND
+-  156.1- 161.1 | Say the scheme rate for her surgeon and anaesthetist together is 10,000 rand. | rateSheet · R10 000 / THE SCHEME RATE
+-  161.1- 164.7 | They charge three times that: 30,000 rand. | doctor, gapBars · 3× = R30 000
+-  164.7- 169.5 | Her hospital plan pays 100% of the rate. That's 10,000 rand. | gapBars, umbrella
+-  169.5- 172.7 | Lindiwe owes the other 20,000 rand. | lindiwe · R20 000 / SHE OWES
+-  172.7- 174.6 | That isn't a rare case. | envelope, person · NOT RARE
+-  174.6- 180.6 | Research by a gap cover company, reported in November, found that some ordinary operations | [REAL]  · ORDINARY OPERATIONS
+-  180.6- 184.1 | gaps of 20,000 rand to 50,000 rand. | envelope · TO
+-  184.1- 188.1 | And only one in five medical aid members has gap cover. | person, umbrella · 1 IN 5 / HAS GAP COVER
+-  188.1- 190.6 | So now the lesson of this video. | lens · THE LESSON
+-  190.6- 195.2 | Your cover pays the scheme's price. The doctor sends you their price. | gapBars · THE DOCTOR SENDS THEIR PRICE
+-  195.2- 199.7 | The space between those two prices is yours, unless you've covered it. | bridge · THIS SPACE IS YOURS / …UNLESS YOU COVER IT
+-  199.7- 202.5 | Now let's run Lindiwe's night three ways. | threeWays · ONE NIGHT · THREE WAYS
+-  202.5- 208.1 | Way one: a fuller medical aid that pays specialists at 200% of the rate. | umbrella · 200% / OF THE RATE, FOR SPECIALISTS
+-  208.1- 213.7 | It pays 20,000 rand of the 30,000 rand. She owes 10,000 rand. | gapBars · 1 · FULLER MEDICAL AID
+-  213.7- 215.9 | Better, but still a big bill. | envelope, lindiwe
+-  215.9- 219.1 | And that fuller plan costs much more every month. | coin, monthTrack · MUCH MORE · EVERY MONTH
+-  219.1- 222.7 | Way two: her hospital plan at 100%. | gapBars · 2 · HOSPITAL PLAN AT 100%
+-  222.7- 226.3 | The hospital is paid, she owes 20,000 rand. | envelope, hospital · HOSPITAL: PAID
+-  226.3- 230.3 | Way three: the same hospital plan, plus gap cover. | umbrella · 3 · PLAN + GAP COVER
+-  230.3- 235.7 | The plan pays its 10,000 rand. The gap cover pays the 20,000 rand shortfall, | gapBars · GAP COVER PAYS THE SHORTFALL
+-  235.7- 237.4 | up to its own limits. | umbrella · LIMITS APPLY
+-  237.4- 239.3 | She owes close to nothing. | lindiwe, shield · ≈ R0
+-  239.3- 241.1 | What does gap cover cost? | priceTag, umbrella
+-  241.1- 244.8 | We checked one large provider's 2027 price list. | [REAL]  · ONE LARGE PROVIDER · 2027
+-  244.8- 247.9 | Its basic cover starts at 58 rand a month, | priceTag, umbrella
+-  247.9- 251.7 | and its fullest cover starts at 295 rand. | umbrella · FROM R295 / A MONTH, ONE PERSON
+-  251.7- 256.9 | Say Lindiwe pays 300 rand a month. That's 3,600 rand a year, | monthTrack · R300 × 12 = R3 600 / A YEAR
+-  256.9- 260.1 | to protect herself from a 20,000 rand letter. | envelope, shield · VS
+-  260.1- 266.8 | And there's a ceiling. The law caps gap cover payouts at 226,881 rand | [REAL]  · R226 881 / THE LEGAL CAP
+-  266.8- 268.5 | per person per year, | lindiwe · PER PERSON / PER YEAR
+-  268.5- 270.5 | from April 2026. | [REAL]  · SINCE 1 APRIL 2026 / RAISED EACH YEAR WITH INFLATION
+-  270.5- 273.7 | Plenty for most operations, but not unlimited. | gapBars · CEILING: R226 881 / NOT UNLIMITED
+-  273.7- 277.6 | Without the gap cover, how long would 20,000 rand take her? | hourglass · HOW LONG?
+-  277.6- 282.9 | The same research says a typical earner has about 850 rand a month left over. | jar · R850 A MONTH / LEFT OVER, FOR A TYPICAL EARNER
+-  282.9- 288.9 | At 850 rand a month, that's almost two years of paying off one night. | monthTrack · ≈ 2 YEARS FOR ONE NIGHT
+-  288.9- 294.1 | Before you decide, there's one thing every plan must do, even the cheapest. | gavel · EVERY PLAN MUST…
+-  294.1- 299.7 | By law, every medical scheme option has to pay for the Prescribed Minimum Benefits. | shield · PRESCRIBED MINIMUM BENEFITS / EVERY OPTION
+-  299.7- 306.0 | That's a list of 271 conditions and 27 chronic illnesses, plus emergencies. |  · 271 / CONDITIONS / 27
+-  306.0- 307.9 | A hospital plan included. | [REAL]  · HOSPITAL PLANS TOO
+-  307.9- 309.1 | There's a catch. | warn · THE CATCH
+-  309.1- 314.5 | To get them paid in full, you usually have to use the doctors and hospitals your scheme ch | shield · IF YOU USE THE SCHEME’S CHOSEN / DOCTORS AND HOSPITALS
+-  314.5- 320.2 | called designated service providers. Go elsewhere, and you may pay part of it yourself. | hospital · THE SCHEME’S CHOICE ✓ / ELSEWHERE: YOU MAY PAY PART / DESIGNATED SERVICE PROVIDERS
+-  320.2- 324.5 | And chronic conditions on the list must be registered with your scheme first. | listPhone · REGISTER FIRST
+-  324.5- 329.2 | And here's why this matters now. From January, prices go up. | [REAL]  · FROM JANUARY / PRICES ↑
+-  329.2- 331.8 | The Council for Medical Schemes, the regulator, | [REAL]  · THE REGULATOR
+-  331.8- 337.1 | asked schemes to anchor their 2027 increases at 3.8%. | [REAL]  · 3.8%
+-  337.1- 339.0 | Most went for about double. |  · ASKED: 3.8% / MOST: ABOUT DOUBLE / ×2
+-  339.0- 345.0 | Discovery Health's average is 8.2%. Bonitas averages 8.7%. | [REAL]  · 8.2% / 8.7% / AVERAGE 2027 INCREASES
+-  345.0- 348.3 | Some options rise as much as 17%. | [REAL]  · UP TO 17%
+-  348.3- 352.0 | South Africans already paid 25.4 billion rand | coin · R25.4 BILLION / OUT OF POCKET IN 2025, ON TOP OF CONTRIBUTIONS
+-  352.0- 355.2 | out of their own pockets for healthcare in 2025, | [REAL]  · PAID DIRECTLY BY MEMBERS / 2025
+-  355.2- 357.4 | on top of their monthly contributions. | statement
+-  357.4- 359.4 | That's the Council's own number. | [REAL] 
+-  359.4- 363.8 | So when prices jump, a lot of people downgrade to a hospital plan. | lindiwe, umbrella · DOWNGRADE
+-  363.8- 367.8 | That can be smart. But it moves more of the risk onto you. | umbrella · CAN BE SMART ✓ / MORE RISK ON YOU
+-  367.8- 371.3 | So what does this mean for you? Here are five checks. | lindiwe · WHAT THIS MEANS FOR YOU
+-  371.3- 377.0 | Check one: count your day-to-day costs. Add up last year's doctor visits and medicine. | statement · CHECK 1 / COUNT YOUR DAY-TO-DAY COSTS
+-  377.0- 381.3 | If it's small, a hospital plan plus your own savings can make sense. | jar, umbrella · + / SMALL COSTS: CAN MAKE SENSE
+-  381.3- 386.1 | If you have a chronic condition or small children, day-to-day cover may be worth it. | person · CHRONIC CONDITION OR SMALL CHILDREN? / DAY-TO-DAY MAY BE WORTH IT
+-  386.1- 390.9 | Check two: find your plan's specialist rate. It's in your benefit guide: | book · CHECK 2 / FIND YOUR SPECIALIST RATE
+-  390.9- 394.6 | 100%, 200% or 300%. | gapBars · THE RATE SETS YOUR GAP
+-  394.6- 397.5 | That number tells you how big your gap can get. | lens · HIGHER RATE = SMALLER GAP
+-  397.5- 401.4 | Check three: price gap cover against one bad night. |  · CHECK 3
+-  401.4- 405.1 | Compare a year of gap cover with a 20,000 rand shortfall. | envelope, monthTrack · VS / A YEAR OF GAP COVER
+-  405.1- 408.0 | And read what it covers, because policies differ. | book, lens · POLICIES DIFFER
+-  408.0- 410.8 | Check four: use the scheme's network. | hospital · CHECK 4 / USE THE SCHEME’S NETWORK
+-  410.8- 414.5 | Ask which hospitals and doctors are its designated providers, | [REAL] listPhone
+-  414.5- 419.3 | and before a planned operation, ask your doctors for a quote and call your scheme. | envelope, lindiwe, phone · ASK YOUR DOCTORS FOR A QUOTE / CALL YOUR SCHEME
+-  419.3- 421.9 | Check five: don't leave it too late. | hourglass · CHECK 5 / DON’T LEAVE IT TOO LATE
+-  421.9- 427.7 | New members can wait three months for general cover, and up to twelve months for a conditi | monthTrack · UP TO 3 MONTHS: GENERAL WAIT / UP TO 12 MONTHS: A CONDITION YOU HAVE
+-  427.7- 432.0 | Join for the first time after age thirty-five, or after a long break, | person · 35+ / FIRST TIME, OR A LONG BREAK
+-  432.0- 435.7 | and you can pay a late-joiner penalty on top, for good. |  · LATE-JOINER PENALTY / ON TOP OF YOUR CONTRIBUTION, FOR GOOD
+-  435.7- 440.3 | One more thing. SARS gives a tax credit for medical scheme contributions: | [REAL]  · A TAX CREDIT FOR MEDICAL SCHEME CONTRIBUTIONS
+-  440.3- 444.9 | in this tax year, 376 rand a month for the main member. | coin · R376 / MONTH / MAIN MEMBER · 2027 TAX YEAR
+-  444.9- 448.5 | Hospital plans count, because they're medical scheme options. | mcard · COUNTS ✓
+-  448.5- 453.0 | It doesn't cut your premium, but it reduces the tax you pay. | listPhone · LESS TAX, SAME PREMIUM
+-  453.0- 457.3 | Let's recap. Medical aid pays in and out of hospital. | umbrella
+-  457.3- 459.8 | A hospital plan pays when you're admitted. | [REAL] umbrella · WHEN ADMITTED
+-  459.8- 464.2 | Gap cover pays the difference between the scheme's price and the doctor's price. | gapBars · GAP COVER PAYS THE DIFFERENCE
+-  464.2- 467.6 | Lindiwe's 20,000 rand lived in that difference. | bridge · R20 000 LIVED HERE
+-  467.6- 470.6 | This is general information, not financial advice. | stetho · GENERAL INFORMATION,<br>NOT FINANCIAL ADVICE
+-  470.6- 475.6 | Your plan's own rules decide what it pays, so check your benefit guide before you choose. | book · YOUR PLAN’S RULES DECIDE / CHECK BEFORE YOU CHOOSE
+-  475.6- 478.1 | And a cash buffer helps with any of these. | jar · A CASH BUFFER HELPS
+-  478.1- 484.5 | Our guide to savings accounts, money market funds and fixed deposits shows where to keep i | listPhone · WHERE YOUR CASH EARNS MOST
+-  484.5- 487.3 | If this helped, subscribe to Money From Zero. | coin, phone · MONEY FROM ZERO / SUBSCRIBE
+-  487.3- 494.3 | New Shorts every day, and a full guide like this every week. | phone · NEW SHORTS EVERY DAY / A FULL GUIDE EVERY WEEK
