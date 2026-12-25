@@ -1,0 +1,83 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 25 Dec 2026",
+ "duration": 50.62,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 5.59,
+   "n": 11,
+   "text": "Forgot a R150 debit order? That's R1,800 a year."
+  },
+  {
+   "key": "what",
+   "start": 5.83,
+   "end": 12.55,
+   "n": 16,
+   "text": "An old gym contract. A free trial that started charging. Cover you replaced, but never cancelled."
+  },
+  {
+   "key": "three",
+   "start": 12.67,
+   "end": 16.23,
+   "n": 8,
+   "text": "Three like that is R5,400 a year."
+  },
+  {
+   "key": "check",
+   "start": 16.55,
+   "end": 22.07,
+   "n": 18,
+   "text": "So in the first week of January, open your bank app or statement, and list every debit order."
+  },
+  {
+   "key": "ask",
+   "start": 22.47,
+   "end": 25.11,
+   "n": 9,
+   "text": "For each one, ask: do I still use this?"
+  },
+  {
+   "key": "cancel",
+   "start": 25.51,
+   "end": 29.51,
+   "n": 14,
+   "text": "If not, contact the company to cancel it, and keep proof that you did."
+  },
+  {
+   "key": "dispute",
+   "start": 29.99,
+   "end": 34.39,
+   "n": 17,
+   "text": "And if a debit order went off that you never agreed to, dispute it with your bank."
+  },
+  {
+   "key": "days",
+   "start": 34.63,
+   "end": 38.71,
+   "n": 13,
+   "text": "Since April 2026, you have 60 days from the day it went off."
+  },
+  {
+   "key": "debi",
+   "start": 39.19,
+   "end": 44.79,
+   "n": 14,
+   "text": "One catch: a DebiCheck order you approved, taken as agreed, usually can't be reversed."
+  },
+  {
+   "key": "guide",
+   "start": 45.27,
+   "end": 49.11,
+   "n": 12,
+   "text": "Our 50/30/20 budget guide shows where that money should go."
+  },
+  {
+   "key": "loop",
+   "start": 49.19,
+   "end": 50.07,
+   "n": 2,
+   "text": "So remember:"
+  }
+ ]
+}

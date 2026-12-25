@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.83,Cap,,0,0,0,,{\fad(40,0)}Forgot a {\c&H33BEF7&}R150{\c&HDFEEF4&}
+Dialogue: 0,0:00:01.83,0:00:02.87,Cap,,0,0,0,,{\fad(40,0)}debit order?
+Dialogue: 0,0:00:02.87,0:00:05.03,Cap,,0,0,0,,{\fad(40,0)}That's {\c&H33BEF7&}R1 800{\c&HDFEEF4&} a
+Dialogue: 0,0:00:05.03,0:00:05.83,Cap,,0,0,0,,{\fad(40,0)}year.
+Dialogue: 0,0:00:05.83,0:00:06.55,Cap,,0,0,0,,{\fad(40,0)}An old gym
+Dialogue: 0,0:00:06.55,0:00:07.51,Cap,,0,0,0,,{\fad(40,0)}contract.
+Dialogue: 0,0:00:07.51,0:00:08.31,Cap,,0,0,0,,{\fad(40,0)}A free trial
+Dialogue: 0,0:00:08.31,0:00:08.87,Cap,,0,0,0,,{\fad(40,0)}that started
+Dialogue: 0,0:00:08.87,0:00:09.83,Cap,,0,0,0,,{\fad(40,0)}charging.
+Dialogue: 0,0:00:09.83,0:00:10.39,Cap,,0,0,0,,{\fad(40,0)}Cover you
+Dialogue: 0,0:00:10.39,0:00:11.35,Cap,,0,0,0,,{\fad(40,0)}replaced, but
+Dialogue: 0,0:00:11.35,0:00:12.67,Cap,,0,0,0,,{\fad(40,0)}never cancelled.
+Dialogue: 0,0:00:12.67,0:00:13.43,Cap,,0,0,0,,{\fad(40,0)}Three like that
+Dialogue: 0,0:00:13.43,0:00:15.59,Cap,,0,0,0,,{\fad(40,0)}is {\c&H33BEF7&}R5 400{\c&HDFEEF4&} a
+Dialogue: 0,0:00:15.59,0:00:16.55,Cap,,0,0,0,,{\fad(40,0)}year.
+Dialogue: 0,0:00:16.55,0:00:17.67,Cap,,0,0,0,,{\fad(40,0)}So in the first
+Dialogue: 0,0:00:17.67,0:00:18.75,Cap,,0,0,0,,{\fad(40,0)}week of January,
+Dialogue: 0,0:00:18.75,0:00:19.43,Cap,,0,0,0,,{\fad(40,0)}open your bank
+Dialogue: 0,0:00:19.43,0:00:19.83,Cap,,0,0,0,,{\fad(40,0)}app or
+Dialogue: 0,0:00:19.83,0:00:20.67,Cap,,0,0,0,,{\fad(40,0)}statement, and
+Dialogue: 0,0:00:20.67,0:00:21.75,Cap,,0,0,0,,{\fad(40,0)}list every debit
+Dialogue: 0,0:00:21.75,0:00:22.47,Cap,,0,0,0,,{\fad(40,0)}order.
+Dialogue: 0,0:00:22.47,0:00:23.43,Cap,,0,0,0,,{\fad(40,0)}For each one,
+Dialogue: 0,0:00:23.43,0:00:23.99,Cap,,0,0,0,,{\fad(40,0)}ask:
+Dialogue: 0,0:00:23.99,0:00:24.79,Cap,,0,0,0,,{\fad(40,0)}do I still use
+Dialogue: 0,0:00:24.79,0:00:25.51,Cap,,0,0,0,,{\fad(40,0)}this?
+Dialogue: 0,0:00:25.51,0:00:26.71,Cap,,0,0,0,,{\fad(40,0)}If not, contact
+Dialogue: 0,0:00:26.71,0:00:27.43,Cap,,0,0,0,,{\fad(40,0)}the company to
+Dialogue: 0,0:00:27.43,0:00:28.31,Cap,,0,0,0,,{\fad(40,0)}cancel it, and
+Dialogue: 0,0:00:28.31,0:00:29.11,Cap,,0,0,0,,{\fad(40,0)}keep proof that
+Dialogue: 0,0:00:29.11,0:00:29.96,Cap,,0,0,0,,{\fad(40,0)}you did.
+Dialogue: 0,0:00:29.99,0:00:30.71,Cap,,0,0,0,,{\fad(40,0)}And if a debit
+Dialogue: 0,0:00:30.71,0:00:31.43,Cap,,0,0,0,,{\fad(40,0)}order went off
+Dialogue: 0,0:00:31.43,0:00:32.07,Cap,,0,0,0,,{\fad(40,0)}that you never
+Dialogue: 0,0:00:32.07,0:00:32.99,Cap,,0,0,0,,{\fad(40,0)}agreed to,
+Dialogue: 0,0:00:32.99,0:00:33.67,Cap,,0,0,0,,{\fad(40,0)}dispute it with
+Dialogue: 0,0:00:33.67,0:00:34.63,Cap,,0,0,0,,{\fad(40,0)}your bank.
+Dialogue: 0,0:00:34.63,0:00:35.27,Cap,,0,0,0,,{\fad(40,0)}Since April
+Dialogue: 0,0:00:35.27,0:00:36.91,Cap,,0,0,0,,{\fad(40,0)}2026, you have
+Dialogue: 0,0:00:36.91,0:00:37.83,Cap,,0,0,0,,{\fad(40,0)}60 days from the
+Dialogue: 0,0:00:37.83,0:00:39.16,Cap,,0,0,0,,{\fad(40,0)}day it went off.
+Dialogue: 0,0:00:39.19,0:00:40.15,Cap,,0,0,0,,{\fad(40,0)}One catch:
+Dialogue: 0,0:00:40.15,0:00:40.87,Cap,,0,0,0,,{\fad(40,0)}a DebiCheck
+Dialogue: 0,0:00:40.87,0:00:41.27,Cap,,0,0,0,,{\fad(40,0)}order you
+Dialogue: 0,0:00:41.27,0:00:42.35,Cap,,0,0,0,,{\fad(40,0)}approved, taken
+Dialogue: 0,0:00:42.35,0:00:43.27,Cap,,0,0,0,,{\fad(40,0)}as agreed,
+Dialogue: 0,0:00:43.27,0:00:44.23,Cap,,0,0,0,,{\fad(40,0)}usually can't be
+Dialogue: 0,0:00:44.23,0:00:45.24,Cap,,0,0,0,,{\fad(40,0)}reversed.
+Dialogue: 0,0:00:45.27,0:00:46.47,Cap,,0,0,0,,{\fad(40,0)}Our 50/30/20
+Dialogue: 0,0:00:46.47,0:00:47.11,Cap,,0,0,0,,{\fad(40,0)}budget guide
+Dialogue: 0,0:00:47.11,0:00:47.91,Cap,,0,0,0,,{\fad(40,0)}shows where that
+Dialogue: 0,0:00:47.91,0:00:49.19,Cap,,0,0,0,,{\fad(40,0)}money should go.
+Dialogue: 0,0:00:49.19,0:00:50.52,Cap,,0,0,0,,{\fad(40,0)}So remember:
