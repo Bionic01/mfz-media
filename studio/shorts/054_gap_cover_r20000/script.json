@@ -1,0 +1,13 @@
+[
+["hook", "R20,000 or nothing? Same operation.", "20,000 rand or nothing? Same operation."],
+["bill", "Your surgeon and anaesthetist charge R30,000.", "Your surgeon and anaesthetist charge 30,000 rand."],
+["pays", "Your hospital plan pays 100%.", "Your hospital plan pays 100 percent."],
+["rate", "But 100% of the scheme's rate, say R10,000. Not of the bill.", "But 100 percent of the scheme's rate, say 10,000 rand. Not of the bill."],
+["owe", "So you owe the doctors R20,000.", "So you owe the doctors 20,000 rand."],
+["add", "Now add gap cover. It pays that shortfall, up to its own limits. In this example, you owe nothing.", "Now add gap cover. It pays that shortfall, up to its own limits. In this example, you owe nothing."],
+["cost", "One big provider's gap cover starts at R58 a month, and its fullest cover at R295.", "One big provider's gap cover starts at 58 rand a month, and its fullest cover at 295 rand."],
+["few", "Yet only one in five medical aid members has it.", "Yet only one in five medical aid members has it."],
+["note", "And it only works on top of a medical scheme. It doesn't replace one.", "And it only works on top of a medical scheme. It doesn't replace one."],
+["guide", "Our full guide runs one operation three ways, with five checks before you choose.", "Our full guide runs one operation three ways, with five checks before you choose."],
+["loop", "So, which would you rather owe:", "So, which would you rather owe:"]
+]
