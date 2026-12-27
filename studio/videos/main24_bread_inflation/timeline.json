@@ -1,0 +1,33 @@
+{
+ "duration": 554.31,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_lesson",
+   "start": 65.36
+  },
+  {
+   "key": "ch2_journey",
+   "start": 91.28
+  },
+  {
+   "key": "ch3_inflation",
+   "start": 185.433
+  },
+  {
+   "key": "ch4_savings",
+   "start": 308.059
+  },
+  {
+   "key": "ch5_for_you",
+   "start": 415.979
+  },
+  {
+   "key": "ch6_recap",
+   "start": 503.645
+  }
+ ]
+}

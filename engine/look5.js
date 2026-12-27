@@ -1000,6 +1000,110 @@ function stetho(L, { x = 960, y = 700, s = 1, col = '#2a2f55' } = {}) {
   const gl = sv('circle', { cx: 222, cy: 232, r: 14, fill: '#ffffff' }, g); g.tick = t => gl.setAttribute('opacity', (.4 + .6 * Math.abs(Math.sin(t * 1.5))).toFixed(2)); return g;
 }
 
+// ---------------- added 27 Dec 2026 (main24 bread and inflation): food-price and savings props ----------------
+/** a sliced loaf in a clear bag with a twist tie (generic, no brand). kind 'white' | 'brown'. g.keep(q) keeps a share of the slices
+    (the rest slide off and fade: what a fixed amount of money still buys), g.tick(t) shimmers the bag. */
+function loaf(L, { x = 960, y = 800, s = 1, kind = 'white', slices = 10, bag = true, w = 560, h = 300 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 8, w * .58, 26, .35);
+  const crust = kind === 'brown' ? '#8a4f24' : '#d9903f', crumb = kind === 'brown' ? '#c89a62' : '#fff1cf';
+  const body = (x0, x1) => `M${x0},0 L${x0},${-h * .62} C${x0},${-h * 1.02} ${x0 + (x1 - x0) * .2},${-h * 1.04} ${(x0 + x1) / 2},${-h * 1.04} C${x1 - (x1 - x0) * .2},${-h * 1.04} ${x1},${-h * 1.02} ${x1},${-h * .62} L${x1},0Z`;
+  const cp = C.uid('lf'); const clip = sv('clipPath', { id: cp }, defs); const cr = sv('rect', { x: -w / 2 - 4, y: -h * 1.2, width: w + 8, height: h * 1.3 }, clip);
+  const lg = sv('g', { 'clip-path': `url(#${cp})` }, g);
+  sv('path', { d: body(-w / 2, w / 2), fill: fill(defs, crust) }, lg);
+  sv('path', { d: `M${-w / 2 + 26},${-h * .12} L${w / 2 - 26},${-h * .12}`, stroke: dk(crust, .25), 'stroke-width': 10, opacity: .35, 'stroke-linecap': 'round' }, lg);
+  for (let i = 1; i < slices; i++) { const xx = -w / 2 + i * w / slices; sv('path', { d: `M${xx},${-h * .04} L${xx},${-h * .9}`, stroke: dk(crust, .3), 'stroke-width': 4, opacity: .45 }, lg); }
+  sv('path', { d: `M${-w / 2 + 40},${-h * .86} Q0,${-h * 1.0} ${w / 2 - 40},${-h * .86}`, stroke: lit(crust, .45), 'stroke-width': 16, fill: 'none', 'stroke-linecap': 'round', opacity: .55 }, lg);
+  const face = sv('g', {}, g); sv('path', { d: body(-26, 26), fill: dk(crust, .1) }, face); sv('path', { d: `M-18,-8 L-18,${-h * .6} C-18,${-h * .92} -8,${-h * .95} 0,${-h * .95} C8,${-h * .95} 18,${-h * .92} 18,${-h * .6} L18,-8Z`, fill: crumb }, face);
+  const off = []; for (let i = 0; i < 3; i++) { const e = sv('g', {}, g); sv('rect', { x: -10, y: -h * .9, width: 20, height: h * .88, rx: 9, fill: crumb, stroke: crust, 'stroke-width': 7 }, e); off.push(e); }
+  let shine = null;
+  if (bag) { sv('rect', { x: -w / 2 - 24, y: -h - 34, width: w + 100, height: h + 44, rx: 44, fill: '#e8f6ff', opacity: .14 }, g);
+    sv('rect', { x: w / 2 + 70, y: -h / 2 - 34, width: 26, height: 46, rx: 8, fill: '#ffd84a' }, g);
+    shine = sv('rect', { x: -w / 2, y: -h - 26, width: 70, height: h + 28, rx: 30, fill: '#ffffff', opacity: .16 }, g); }
+  g.keep = q => { q = clamp(q); const ww = w * q; cr.setAttribute('width', (ww + 4).toFixed(1)); const ex = -w / 2 + ww;
+    face.setAttribute('transform', `translate(${(ex - 4).toFixed(1)},0)`); face.setAttribute('opacity', q < .995 ? 1 : 0);
+    off.forEach((e, i) => { const k = clamp((1 - q) * 6 - i * .6); e.setAttribute('opacity', (k * (1 - clamp((1 - q) * 2 - .6))).toFixed(2)); e.setAttribute('transform', `translate(${(ex + 50 + i * 60).toFixed(1)},${(k * 20).toFixed(1)}) rotate(${(k * (25 + i * 15)).toFixed(1)},0,0)`); }); };
+  g.tick = t => { if (shine) shine.setAttribute('x', (-w / 2 + ((t * 120) % (w + 200)) - 100).toFixed(1)); };
+  g.keep(1); return g;
+}
+/** a round biscuit tin with a lid (where cash "sits still"). g.open(q) lifts the lid, g.tick(t) glints; put a note in g.inside */
+function tin(L, { x = 960, y = 820, s = 1, col = '#3a8ad8', band = '#ffd84a', r = 260, h = 220 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, r * 1.05, 26, .35);
+  sv('path', { d: `M${-r},${-h} L${-r},0 A${r},${r * .28} 0 0 0 ${r},0 L${r},${-h}Z`, fill: fill(defs, col) }, g);
+  sv('rect', { x: -r, y: -h * .62, width: r * 2, height: 34, fill: band, opacity: .9 }, g);
+  sv('ellipse', { cx: 0, cy: -h, rx: r, ry: r * .28, fill: dk(col, .45) }, g);
+  g.inside = sv('g', { transform: `translate(0,${-h - 10})` }, g);
+  const lid = sv('g', {}, g); sv('ellipse', { cx: 0, cy: -h - 6, rx: r * 1.04, ry: r * .3, fill: fill(defs, lit(col, .12)) }, lid);
+  sv('rect', { x: -r * 1.04, y: -h - 36, width: r * 2.08, height: 30, fill: dk(col, .1) }, lid); sv('ellipse', { cx: 0, cy: -h - 36, rx: r * 1.04, ry: r * .3, fill: fill(defs, lit(col, .22)) }, lid);
+  sv('ellipse', { cx: 0, cy: -h - 36, rx: r * .55, ry: r * .14, fill: 'none', stroke: band, 'stroke-width': 10 }, lid);
+  const gl = sv('ellipse', { cx: -r * .55, cy: -h * .5, rx: 18, ry: 60, fill: '#fff', opacity: .3 }, g);
+  g.open = q => { const k = E.outB(clamp(q)); lid.setAttribute('transform', `translate(${(k * r * .9).toFixed(1)},${(-k * r * .7).toFixed(1)}) rotate(${(k * 28).toFixed(1)},0,${-h})`); };
+  g.tick = t => gl.setAttribute('opacity', (.15 + .25 * Math.abs(Math.sin(t * 1.2))).toFixed(2));
+  g.open(0); return g;
+}
+/** a strip of wheat stalks that sway in the wind (field shots). g.tick(t) */
+function wheat(L, { x = 960, y = 1000, s = 1, n = 18, w = 1400, h = 420, col = '#f2c14e', seed = 5 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const rr = rnd(seed); const st = [];
+  for (let i = 0; i < n; i++) { const e = sv('g', {}, g); const xx = -w / 2 + (i + .5) * w / n + (rr() - .5) * 30; const hh = h * (.75 + rr() * .35);
+    sv('path', { d: `M0,0 Q6,${-hh * .5} 0,${-hh}`, stroke: dk(col, .25), 'stroke-width': 7, fill: 'none', 'stroke-linecap': 'round' }, e);
+    for (let k = 0; k < 6; k++) { const yy = -hh + k * 26; [-1, 1].forEach(sd => sv('ellipse', { cx: sd * 12, cy: yy, rx: 10, ry: 20, fill: fill(defs, k % 2 ? col : lit(col, .15)), transform: `rotate(${sd * 28},${sd * 12},${yy})` }, e)); }
+    sv('path', { d: `M0,${-hh - 10} l-8,-60 M0,${-hh - 10} l8,-60`, stroke: lit(col, .3), 'stroke-width': 3 }, e);
+    st.push({ e, xx, ph: rr() * 6 }); }
+  g.tick = t => st.forEach(o => o.e.setAttribute('transform', `translate(${o.xx.toFixed(1)},0) rotate(${(Math.sin(t * 1.4 + o.ph + o.xx * .004) * 5).toFixed(2)})`));
+  g.tick(0); return g;
+}
+/** a flour mill: two silos and a mill house with a turning gear and puffs of flour. g.tick(t) */
+function mill(L, { x = 960, y = 980, s = 1, col = '#e9e4ff', roof = '#3a8ad8' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, 520, 34, .35);
+  [-360, -200].forEach(xx => { sv('rect', { x: xx - 70, y: -560, width: 140, height: 560, rx: 20, fill: fill(defs, dk(col, .05)) }, g); sv('ellipse', { cx: xx, cy: -560, rx: 70, ry: 26, fill: fill(defs, lit(roof, .2)) }, g); for (let k = 1; k < 5; k++) sv('rect', { x: xx - 70, y: -560 + k * 110, width: 140, height: 8, fill: dk(col, .18) }, g); });
+  sv('rect', { x: -120, y: -400, width: 520, height: 400, rx: 18, fill: fill(defs, col) }, g); sv('path', { d: 'M-140,-400 L140,-520 L420,-400Z', fill: fill(defs, roof) }, g);
+  for (let r = 0; r < 2; r++) for (let c = 0; c < 4; c++) sv('rect', { x: -80 + c * 120, y: -330 + r * 130, width: 70, height: 80, rx: 10, fill: '#ffd84a', opacity: .85 }, g);
+  const gear = sv('g', { transform: 'translate(300,-470)' }, g); for (let k = 0; k < 8; k++) sv('rect', { x: -14, y: -80, width: 28, height: 50, rx: 6, fill: dk(roof, .2), transform: `rotate(${k * 45})` }, gear); sv('circle', { r: 52, fill: fill(defs, dk(roof, .1)) }, gear); sv('circle', { r: 16, fill: '#fff' }, gear);
+  const puffs = [0, 1, 2, 3].map(i => sv('circle', { cx: 0, cy: 0, r: 30, fill: '#ffffff', opacity: .5 }, g));
+  g.tick = t => { gear.setAttribute('transform', `translate(300,-470) rotate(${(t * 40) % 360})`); puffs.forEach((p, i) => { const u = (t * .45 + i / 4) % 1; p.setAttribute('cx', (-280 + u * 60).toFixed(1)); p.setAttribute('cy', (-600 - u * 220).toFixed(1)); p.setAttribute('r', (20 + u * 60).toFixed(1)); p.setAttribute('opacity', ((1 - u) * .5).toFixed(2)); }); };
+  g.tick(0); return g;
+}
+/** a bakery oven with a glowing window and loaves on a tray. g.tick(t) pulses the heat, g.bake(q) browns the loaves */
+function oven(L, { x = 960, y = 960, s = 1, col = '#c9cbe8', heat = '#ff8f3a' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 0, 460, 30, .35);
+  sv('rect', { x: -420, y: -640, width: 840, height: 640, rx: 40, fill: fill(defs, col) }, g); sv('rect', { x: -420, y: -700, width: 840, height: 90, rx: 30, fill: fill(defs, dk(col, .2)) }, g);
+  [-300, -200, -100].forEach((xx, i) => sv('circle', { cx: xx, cy: -655, r: 22, fill: ['#3fe68a', '#ffd84a', '#ff3d5a'][i] }, g));
+  const win = sv('rect', { x: -330, y: -540, width: 660, height: 380, rx: 30, fill: heat, opacity: .85 }, g);
+  const glow = sv('rect', { x: -330, y: -540, width: 660, height: 380, rx: 30, fill: orbFill(defs, '#ffe08a'), opacity: .5 }, g);
+  const loaves = [-200, 0, 200].map(xx => sv('path', { d: `M${xx - 80},-220 L${xx - 80},-290 Q${xx},-360 ${xx + 80},-290 L${xx + 80},-220Z`, fill: '#ffe7b0' }, g));
+  sv('rect', { x: -320, y: -222, width: 640, height: 14, rx: 7, fill: '#5a5f80' }, g); sv('rect', { x: -360, y: -120, width: 720, height: 40, rx: 20, fill: fill(defs, dk(col, .15)) }, g);
+  g.bake = q => loaves.forEach(l => l.setAttribute('fill', mix('#ffe7b0', '#c97a2e', clamp(q))));
+  g.tick = t => { glow.setAttribute('opacity', (.35 + .25 * Math.sin(t * 2.2)).toFixed(2)); win.setAttribute('opacity', (.8 + .1 * Math.sin(t * 3.1)).toFixed(2)); };
+  g.bake(.6); g.tick(0); return g;
+}
+/** the loaf's price built up stop by stop: a stacked column (bottom first) with labels to the right. parts: [{label, val, col, h}] (h = height share).
+    g.set(q) reveals the parts in order (q 0-1), g.tick(t) breathes the top. Labels never overlap: each sits at its own block's middle. */
+function priceStack(L, { x = 760, y = 960, s = 1, w = 260, H = 720, parts = [], total = '' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, 6, w * .7, 20, .3);
+  const sum = parts.reduce((a, p) => a + (p.h || 1), 0); let yy = 0; const blocks = [];
+  sv('rect', { x: -w / 2, y: -H, width: w, height: H, rx: 24, fill: 'none', stroke: '#ffffff', 'stroke-width': 4, 'stroke-dasharray': '14 12', opacity: .35 }, g);
+  parts.forEach((p, i) => { const hh = H * (p.h || 1) / sum; const e = sv('g', {}, g);
+    sv('rect', { x: -w / 2, y: -yy - hh, width: w, height: hh - 6, rx: 18, fill: fill(defs, p.col) }, e);
+    const lab = sv('g', {}, e); txt(lab, p.label, { x: w / 2 + 40, y: -yy - hh / 2 + (p.val ? -6 : 14), 'font-size': 44, fill: '#ffffff', 'text-anchor': 'start' });
+    if (p.val) txt(lab, p.val, { x: w / 2 + 40, y: -yy - hh / 2 + 46, 'font-size': 40, fill: p.col === '#ffffff' ? '#ffd84a' : lit(p.col, .35), 'text-anchor': 'start' });
+    blocks.push({ e, hh, y0: yy }); yy += hh; });
+  const tt = total ? txt(g, total, { x: 0, y: -H - 40, 'font-size': 78, fill: '#ffd84a' }) : null;
+  g.set = q => { blocks.forEach((b, i) => { const v = clamp(q * blocks.length - i); b.e.setAttribute('opacity', v.toFixed(3)); b.e.setAttribute('transform', `translate(0,${(-(1 - E.outB(v)) * 60).toFixed(1)})`); }); if (tt) tt.setAttribute('opacity', clamp(q * blocks.length - blocks.length + .5).toFixed(2)); };
+  g.tick = t => { if (tt) tt.setAttribute('transform', `translate(0,${(Math.sin(t * 2) * 4).toFixed(1)})`); };
+  g.set(1); return g;
+}
+/** two (or more) rate bars side by side: e.g. YOUR INTEREST vs INFLATION. bars: [{label, val (number, %), col}]. g.set(q) grows them,
+    g.verdict(text, col) writes a pill above; values print as "5.4%". Max sets the scale. */
+function rateBars(L, { x = 960, y = 900, s = 1, bars = [], max = 8, H = 520, w = 200, gap = 120 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const n = bars.length; const tot = n * w + (n - 1) * gap; const els = [];
+  sv('rect', { x: -tot / 2 - 40, y: -4, width: tot + 80, height: 10, rx: 5, fill: '#ffffff', opacity: .5 }, g);
+  bars.forEach((b, i) => { const xx = -tot / 2 + i * (w + gap); const hh = H * b.val / max;
+    const r = sv('rect', { x: xx, y: 0, width: w, height: 0, rx: 22, fill: fill(defs, b.col) }, g);
+    const v = txt(g, (b.text || ((b.val > 0 && b.plus ? '+' : '') + b.val.toFixed(b.val % 1 ? (String(b.val).split('.')[1] || '').length : 0) + '%')), { x: xx + w / 2, y: -20, 'font-size': 70, fill: b.vcol || '#ffffff' });
+    txt(g, b.label, { x: xx + w / 2, y: hh < 0 ? -40 : 70, 'font-size': 38, fill: '#ffffff' }); els.push({ r, v, hh }); });
+  g.set = q => els.forEach((e, i) => { const k = E.outC(clamp(q * 1.25 - i * .25)); const hh = Math.abs(e.hh) * k; if (e.hh >= 0) { e.r.setAttribute('y', (-hh).toFixed(1)); e.v.setAttribute('y', (-hh - 26).toFixed(1)); } else { e.r.setAttribute('y', '6'); e.v.setAttribute('y', (hh + 80).toFixed(1)); } e.r.setAttribute('height', hh.toFixed(1)); e.v.setAttribute('opacity', k.toFixed(2)); });
+  g.set(1); return g;
+}
+
 C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer,
   logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope, gauge, report, card,
   tee, priceTag, rack, truck, ship, till, shelf,
@@ -1009,5 +1113,6 @@ C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longSh
   fingerprint, kiosk, atm, statement,
   taxi, meter, splitter, fence, book,
   parcel, van, pump, doorstep, progress,
-  hospital, bed, envelope, umbrella, gapBars, bridge, stetho };
+  hospital, bed, envelope, umbrella, gapBars, bridge, stetho,
+  loaf, tin, wheat, mill, oven, priceStack, rateBars };
 })();

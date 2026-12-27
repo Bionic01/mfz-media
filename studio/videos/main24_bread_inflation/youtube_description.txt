@@ -1,0 +1,55 @@
+In 2000 a white loaf cost R2.95 on average. Today it costs R19.69. So R100 that bought 33 loaves then buys five today. We follow one loaf from the wheat field to the shop shelf to see where your R20 goes (less than R4 is wheat; R2.57 of a white loaf is VAT), how Stats SA measures inflation (5.4% in November 2026), why bread hardly moved this year while fuel rose 45.2%, and the one number that tells you if your savings are shrinking: your real interest rate.
+
+Chapters
+0:00 R2.95 then, R19.69 now
+0:25 Thembi's biscuit tin
+1:05 The lesson: money that sits still shrinks
+1:31 One loaf, from field to shelf
+1:51 Less than R4 is wheat
+2:31 The VAT on white bread
+3:05 How inflation is measured: 5.4%
+3:37 The twist: food hardly moved
+4:04 Fuel +45.2%
+4:29 26 years of bread prices
+4:51 The rule of 72
+5:08 The one number for your savings
+6:16 Your real interest rate
+6:55 What this means for you: 4 things
+8:23 Recap
+
+The numbers (Thembi is an illustration, not a real person):
+- R100 / R2.95 = 33 loaves (2000); R100 / R19.69 = 5 loaves (Oct 2026).
+- VAT in a R19.69 white loaf: R19.69 x 15/115 = R2.57. Brown bread is zero-rated.
+- 72 / 5.4 = about 13 years for prices to double.
+- R1,000 for a year with prices up 5.4%: in a tin it buys what R949 buys today; at 2% (nominal) it becomes R1,020 (about 3% less buying power); in a 32-day notice deposit at 6.45% (nominal, 6.64% effective) it becomes R1,066 (about 1% ahead).
+- Ten years, if prices rose 5.4% a year and rates stayed the same: tin R591, notice deposit about R1,124 in today's money.
+- Brown loaf R17.56 vs white R19.69: R2.13 less; 30 loaves = about R64.
+Rates change and differ by bank and amount: check your own account.
+
+Sources
+- Stats SA, CPI November 2026 (P0141, 15 Dec 2026; 5.4%, food 1.3%, cereals -0.8%, fuel 45.2%): https://www.statssa.gov.za/publications/P0141/P0141November2026.pdf
+- NAMC, Food Basket Price Monthly, Nov 2026 (bread prices, Oct 2026): https://www.namc.co.za/wp-content/uploads/2026/12/FINAL-Food-Basket-Price-Monthly-Report-November-2026.pdf
+- BusinessTech, R100 in 2000 vs today; R2.95 loaf in 2000 (16 Aug 2026): https://businesstech.co.za/news/lifestyle/870197/heres-what-r100-could-buy-you-in-2000-vs-today/
+- BusinessTech, loaf R13.51 (Dec 2019), R18.68 (Jul 2024) (19 Jul 2026): https://businesstech.co.za/news/business-opinion/866607/a-single-loaf-of-bread-could-reach-r45-in-south-africa/
+- TimesLIVE, Grain SA: wheat under 20% of a loaf (7 Jul 2026): https://www.timeslive.co.za/news/south-africa/2026-07-07-grain-sa-says-farmers-not-to-blame-for-high-food-prices/
+- Grain SA, about half our wheat is imported: https://sagrainmag.co.za/2020/09/09/bread-price-not-affected-by-wheat-import-tariff/
+- EWN, Agbiz's Wandile Sihlobo on 2027 food prices, record crop, 80-90% by road (17 Dec 2026): https://www.ewn.co.za/2026/12/17/bumper-harvests-helped-moderate-food-inflation-this-year-but-expect-rising-prices-in-2027
+- BusinessTech, highest since Feb 2024 (15 Dec 2026): https://businesstech.co.za/news/lifestyle/888863/inflation-hits-its-highest-point-in-almost-three-years/
+- SARS, VAT at 15%: https://www.sars.gov.za/tax-types/value-added-tax/
+- SARS, brown bread zero-rated (BGR 46): https://www.sars.gov.za/lapd-intr-r-bgr-2017-09-bgr46-supply-of-brown-bread
+- National Treasury, white bread not zero-rated (PQ 85, 2024): https://www.treasury.gov.za/publications/other/MinAnsw/2024/PQ%2085%20_%20Vand%20den%20Berg%20_%20CW158E%20-%20FINAL.pdf
+- Capitec, savings rates effective 3 Jul 2026: https://www.capitecbank.co.za/personal/save/save-fees-and-rates/
+
+Photos (Unsplash License): Jacques Nel (Johannesburg), Zakhele Soldat (homes in Gauteng), Devon Janse van Rensburg (near Franschhoek), Tanya Chuvpylova, Kai Pilger and Marc Wieland (wheat), Tatev Ayvazyan (flour), Jeremy Yap, Tommaso Urli, Louise Lyshøj and Mike Kenneally (bread), Annie Vo (a supermarket), ERIC ZHU (trolleys), Spencer Plouzek (an aisle), Ashraf Ali (pen and calculator), Oxa Roxa (padlock), Maddi Bazzocco (calendar), SumUp (card payment). Documents: Stats SA's CPI release and NAMC's food basket table. Loaves, mills, bakeries, trucks, shops, tins and phones are our own generic drawings.
+
+Logos and brand names belong to their owners and are shown only to identify the companies discussed. This video is not sponsored or endorsed by any of them.
+
+Next: our guide to savings accounts, money market and fixed deposits shows where your cash earns the most.
+
+Is your savings rate above or below 5.4%? Tell me in the comments.
+
+New Shorts every day. Full guides every week. Subscribe to Money From Zero and learn money from zero.
+
+General information and education only, not financial advice.
+
+#Inflation #BreadPrice #SouthAfrica

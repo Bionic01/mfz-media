@@ -1,0 +1,21 @@
+# Worked numbers for main24 (bread and inflation story). Thembi is an illustration.
+w2000, w_oct25, w_oct26, b_oct26 = 2.95, 19.14, 19.69, 17.56   # white/brown 700g: Stats SA 2000 (via BusinessTech 16 Aug 2026); NAMC urban averages Oct 2025/Oct 2026 (NAMC Nov 2026 report)
+print("loaves for R100 in 2000:", 100/w2000, "-> whole:", int(100//w2000))
+print("loaves for R100 now:", 100/w_oct26, "-> whole:", int(100//w_oct26))
+print("lost loaves:", int(100//w2000) - int(100//w_oct26))
+print("loaf price multiple 2000->2026:", w_oct26/w2000, "rise %:", (w_oct26/w2000-1)*100)
+print("general prices R100 (2000) = R385 (2026): x", 3.85, "| bread grew faster:", w_oct26/w2000 > 3.85)
+print("buying power left of R100 (bread):", 100*w2000/w_oct26, "% ; general:", 100/3.85*100/100)
+print("white loaf y/y %:", (w_oct26/w_oct25-1)*100)
+print("VAT inside a R19.69 white loaf:", w_oct26*15/115, "| brown is zero-rated")
+print("brown cheaper by:", w_oct26-b_oct26, "| 30 loaves:", 30*(w_oct26-b_oct26))
+print("wheat share <20% of R19.69:", .2*w_oct26)
+cpi = .054
+print("R100 a year ago costs now:", 100*(1+cpi))
+print("rule of 72 at 5.4%:", 72/5.4, "| check 1.054^13 =", 1.054**13)
+print("R1,000 in a tin, real value after 1 yr:", 1000/(1+cpi))
+sav = 1000*(1+.02/12)**12; print("everyday 2% NACM:", sav, "real:", sav/(1+cpi))
+note = 1000*(1+.0645/12)**12; print("32-day notice 6.45% NACM:", note, "eff %:", ((1+.0645/12)**12-1)*100, "real:", note/(1+cpi))
+print("real rates: tin", (1/(1+cpi)-1)*100, "| 2%:", (1.0202/1.054-1)*100, "| 6.64%:", (1.0664/1.054-1)*100)
+for yrs in (5,10):
+    print(yrs, "yrs tin real:", 1000/(1+cpi)**yrs, "| notice:", 1000*1.0664**yrs/(1+cpi)**yrs)
