@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.19,Cap,,0,0,0,,{\fad(40,0)}Medical aid?
+Dialogue: 0,0:00:01.19,0:00:03.35,Cap,,0,0,0,,{\fad(40,0)}That's {\c&H33BEF7&}R376{\c&HDFEEF4&} a
+Dialogue: 0,0:00:03.35,0:00:05.03,Cap,,0,0,0,,{\fad(40,0)}month less tax.
+Dialogue: 0,0:00:05.03,0:00:05.75,Cap,,0,0,0,,{\fad(40,0)}It's the medical
+Dialogue: 0,0:00:05.75,0:00:06.95,Cap,,0,0,0,,{\fad(40,0)}tax credit.
+Dialogue: 0,0:00:06.95,0:00:07.99,Cap,,0,0,0,,{\fad(40,0)}This tax year,
+Dialogue: 0,0:00:07.99,0:00:10.31,Cap,,0,0,0,,{\fad(40,0)}SARS takes {\c&H33BEF7&}R376{\c&HDFEEF4&}
+Dialogue: 0,0:00:10.31,0:00:11.27,Cap,,0,0,0,,{\fad(40,0)}a month off your
+Dialogue: 0,0:00:11.27,0:00:11.99,Cap,,0,0,0,,{\fad(40,0)}income tax when
+Dialogue: 0,0:00:11.99,0:00:12.71,Cap,,0,0,0,,{\fad(40,0)}you pay medical
+Dialogue: 0,0:00:12.71,0:00:13.15,Cap,,0,0,0,,{\fad(40,0)}aid for
+Dialogue: 0,0:00:13.15,0:00:14.07,Cap,,0,0,0,,{\fad(40,0)}yourself.
+Dialogue: 0,0:00:14.07,0:00:14.55,Cap,,0,0,0,,{\fad(40,0)}Add one
+Dialogue: 0,0:00:14.55,0:00:15.43,Cap,,0,0,0,,{\fad(40,0)}dependant, and
+Dialogue: 0,0:00:15.43,0:00:17.71,Cap,,0,0,0,,{\fad(40,0)}it's {\c&H33BEF7&}R752.{\c&HDFEEF4&}
+Dialogue: 0,0:00:17.71,0:00:18.23,Cap,,0,0,0,,{\fad(40,0)}Each extra
+Dialogue: 0,0:00:18.23,0:00:19.19,Cap,,0,0,0,,{\fad(40,0)}dependant adds
+Dialogue: 0,0:00:19.19,0:00:21.03,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R254.{\c&HDFEEF4&}
+Dialogue: 0,0:00:21.03,0:00:22.23,Cap,,0,0,0,,{\fad(40,0)}So for you, a
+Dialogue: 0,0:00:22.23,0:00:23.19,Cap,,0,0,0,,{\fad(40,0)}partner and two
+Dialogue: 0,0:00:23.19,0:00:24.31,Cap,,0,0,0,,{\fad(40,0)}children, that's
+Dialogue: 0,0:00:24.31,0:00:27.07,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R1 260{\c&HDFEEF4&} a month.
+Dialogue: 0,0:00:27.07,0:00:29.91,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R15 120{\c&HDFEEF4&} a year
+Dialogue: 0,0:00:29.91,0:00:31.11,Cap,,0,0,0,,{\fad(40,0)}less tax.
+Dialogue: 0,0:00:31.11,0:00:31.91,Cap,,0,0,0,,{\fad(40,0)}If your employer
+Dialogue: 0,0:00:31.91,0:00:32.31,Cap,,0,0,0,,{\fad(40,0)}pays your
+Dialogue: 0,0:00:32.31,0:00:32.99,Cap,,0,0,0,,{\fad(40,0)}medical aid
+Dialogue: 0,0:00:32.99,0:00:33.91,Cap,,0,0,0,,{\fad(40,0)}through payroll,
+Dialogue: 0,0:00:33.91,0:00:34.35,Cap,,0,0,0,,{\fad(40,0)}it should
+Dialogue: 0,0:00:34.35,0:00:34.87,Cap,,0,0,0,,{\fad(40,0)}already be in
+Dialogue: 0,0:00:34.87,0:00:35.83,Cap,,0,0,0,,{\fad(40,0)}your payslip.
+Dialogue: 0,0:00:35.83,0:00:36.71,Cap,,0,0,0,,{\fad(40,0)}If not, say
+Dialogue: 0,0:00:36.71,0:00:36.96,Cap,,0,0,0,,{\fad(40,0)}you're
+Dialogue: 0,0:00:36.87,0:00:37.91,Cap,,0,0,0,,{\fad(40,0)}self-employed,
+Dialogue: 0,0:00:37.91,0:00:38.63,Cap,,0,0,0,,{\fad(40,0)}you claim it on
+Dialogue: 0,0:00:38.63,0:00:39.91,Cap,,0,0,0,,{\fad(40,0)}your tax return.
+Dialogue: 0,0:00:39.91,0:00:40.87,Cap,,0,0,0,,{\fad(40,0)}One catch:
+Dialogue: 0,0:00:40.87,0:00:41.99,Cap,,0,0,0,,{\fad(40,0)}it only lowers
+Dialogue: 0,0:00:41.99,0:00:43.11,Cap,,0,0,0,,{\fad(40,0)}tax you owe.
+Dialogue: 0,0:00:43.11,0:00:43.91,Cap,,0,0,0,,{\fad(40,0)}If you pay no
+Dialogue: 0,0:00:43.91,0:00:45.19,Cap,,0,0,0,,{\fad(40,0)}income tax, SARS
+Dialogue: 0,0:00:45.19,0:00:45.75,Cap,,0,0,0,,{\fad(40,0)}won't pay it
+Dialogue: 0,0:00:45.75,0:00:46.39,Cap,,0,0,0,,{\fad(40,0)}out.
+Dialogue: 0,0:00:46.39,0:00:47.31,Cap,,0,0,0,,{\fad(40,0)}Our full guide
+Dialogue: 0,0:00:47.31,0:00:48.15,Cap,,0,0,0,,{\fad(40,0)}compares medical
+Dialogue: 0,0:00:48.15,0:00:48.95,Cap,,0,0,0,,{\fad(40,0)}aid, hospital
+Dialogue: 0,0:00:48.95,0:00:49.99,Cap,,0,0,0,,{\fad(40,0)}plans and gap
+Dialogue: 0,0:00:49.99,0:00:50.75,Cap,,0,0,0,,{\fad(40,0)}cover.
+Dialogue: 0,0:00:50.75,0:00:51.67,Cap,,0,0,0,,{\fad(40,0)}So next time you
+Dialogue: 0,0:00:51.67,0:00:52.07,Cap,,0,0,0,,{\fad(40,0)}open your
+Dialogue: 0,0:00:52.07,0:00:52.95,Cap,,0,0,0,,{\fad(40,0)}payslip,
+Dialogue: 0,0:00:52.95,0:00:53.96,Cap,,0,0,0,,{\fad(40,0)}remember:

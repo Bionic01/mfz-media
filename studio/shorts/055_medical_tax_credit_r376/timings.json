@@ -1,0 +1,83 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 27 Dec 2026",
+ "duration": 54.06,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.83,
+   "n": 9,
+   "text": "Medical aid? That's R376 a month less tax."
+  },
+  {
+   "key": "what",
+   "start": 5.03,
+   "end": 13.83,
+   "n": 25,
+   "text": "It's the medical tax credit. This tax year, SARS takes R376 a month off your income tax when you pay medical aid for yourself."
+  },
+  {
+   "key": "dep",
+   "start": 14.07,
+   "end": 17.59,
+   "n": 7,
+   "text": "Add one dependant, and it's R752."
+  },
+  {
+   "key": "extra",
+   "start": 17.71,
+   "end": 20.95,
+   "n": 6,
+   "text": "Each extra dependant adds R254."
+  },
+  {
+   "key": "family",
+   "start": 21.03,
+   "end": 27.03,
+   "n": 13,
+   "text": "So for you, a partner and two children, that's R1,260 a month."
+  },
+  {
+   "key": "year",
+   "start": 27.07,
+   "end": 30.91,
+   "n": 6,
+   "text": "R15,120 a year less tax."
+  },
+  {
+   "key": "payroll",
+   "start": 31.11,
+   "end": 35.67,
+   "n": 16,
+   "text": "If your employer pays your medical aid through payroll, it should already be in your payslip."
+  },
+  {
+   "key": "claim",
+   "start": 35.83,
+   "end": 39.67,
+   "n": 12,
+   "text": "If not, say you're self-employed, you claim it on your tax return."
+  },
+  {
+   "key": "catch",
+   "start": 39.91,
+   "end": 46.19,
+   "n": 19,
+   "text": "One catch: it only lowers tax you owe. If you pay no income tax, SARS won't pay it out."
+  },
+  {
+   "key": "guide",
+   "start": 46.39,
+   "end": 50.63,
+   "n": 11,
+   "text": "Our full guide compares medical aid, hospital plans and gap cover."
+  },
+  {
+   "key": "loop",
+   "start": 50.75,
+   "end": 53.51,
+   "n": 8,
+   "text": "So next time you open your payslip, remember:"
+  }
+ ]
+}

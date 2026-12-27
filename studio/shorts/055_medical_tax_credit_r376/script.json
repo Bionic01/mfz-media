@@ -1,0 +1,13 @@
+[
+["hook", "Medical aid? That's R376 a month less tax.", "Medical aid? That's 376 rand a month less tax."],
+["what", "It's the medical tax credit. This tax year, SARS takes R376 a month off your income tax when you pay medical aid for yourself.", "It's the medical tax credit. This tax year, SARS takes 376 rand a month off your income tax when you pay medical aid for yourself."],
+["dep", "Add one dependant, and it's R752.", "Add one dependant, and it's 752 rand."],
+["extra", "Each extra dependant adds R254.", "Each extra dependant adds 254 rand."],
+["family", "So for you, a partner and two children, that's R1,260 a month.", "So for you, a partner and two children, that's 1,260 rand a month."],
+["year", "R15,120 a year less tax.", "15,120 rand a year less tax."],
+["payroll", "If your employer pays your medical aid through payroll, it should already be in your payslip.", "If your employer pays your medical aid through payroll, it should already be in your payslip."],
+["claim", "If not, say you're self-employed, you claim it on your tax return.", "If not, say you're self-employed, you claim it on your tax return."],
+["catch", "One catch: it only lowers tax you owe. If you pay no income tax, SARS won't pay it out.", "One catch: it only lowers tax you owe. If you pay no income tax, SARS won't pay it out."],
+["guide", "Our full guide compares medical aid, hospital plans and gap cover.", "Our full guide compares medical aid, hospital plans and gap cover."],
+["loop", "So next time you open your payslip, remember:", "So next time you open your payslip, remember:"]
+]
