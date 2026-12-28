@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.03,Cap,,0,0,0,,{\fad(40,0)}Same {\c&H33BEF7&}R100.{\c&HDFEEF4&}
+Dialogue: 0,0:00:02.03,0:00:03.59,Cap,,0,0,0,,{\fad(40,0)}33 loaves then,
+Dialogue: 0,0:00:03.59,0:00:04.79,Cap,,0,0,0,,{\fad(40,0)}5 now.
+Dialogue: 0,0:00:04.79,0:00:06.39,Cap,,0,0,0,,{\fad(40,0)}In 2000, a white
+Dialogue: 0,0:00:06.39,0:00:08.31,Cap,,0,0,0,,{\fad(40,0)}loaf cost {\c&H33BEF7&}R2.95{\c&HDFEEF4&}
+Dialogue: 0,0:00:08.31,0:00:09.27,Cap,,0,0,0,,{\fad(40,0)}on average.
+Dialogue: 0,0:00:09.27,0:00:10.95,Cap,,0,0,0,,{\fad(40,0)}So {\c&H33BEF7&}R100{\c&HDFEEF4&} bought
+Dialogue: 0,0:00:10.95,0:00:12.39,Cap,,0,0,0,,{\fad(40,0)}33 loaves.
+Dialogue: 0,0:00:12.39,0:00:13.03,Cap,,0,0,0,,{\fad(40,0)}Today the
+Dialogue: 0,0:00:13.03,0:00:13.59,Cap,,0,0,0,,{\fad(40,0)}average is
+Dialogue: 0,0:00:13.59,0:00:15.67,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R19.69.{\c&HDFEEF4&}
+Dialogue: 0,0:00:15.67,0:00:17.03,Cap,,0,0,0,,{\fad(40,0)}The same {\c&H33BEF7&}R100{\c&HDFEEF4&}
+Dialogue: 0,0:00:17.03,0:00:18.31,Cap,,0,0,0,,{\fad(40,0)}buys 5.
+Dialogue: 0,0:00:18.31,0:00:19.75,Cap,,0,0,0,,{\fad(40,0)}That's 28 loaves
+Dialogue: 0,0:00:19.75,0:00:20.51,Cap,,0,0,0,,{\fad(40,0)}gone.
+Dialogue: 0,0:00:20.51,0:00:21.19,Cap,,0,0,0,,{\fad(40,0)}The note didn't
+Dialogue: 0,0:00:21.19,0:00:21.91,Cap,,0,0,0,,{\fad(40,0)}change.
+Dialogue: 0,0:00:21.91,0:00:23.27,Cap,,0,0,0,,{\fad(40,0)}The prices did.
+Dialogue: 0,0:00:23.27,0:00:23.67,Cap,,0,0,0,,{\fad(40,0)}That's
+Dialogue: 0,0:00:23.67,0:00:24.87,Cap,,0,0,0,,{\fad(40,0)}inflation:
+Dialogue: 0,0:00:24.87,0:00:25.67,Cap,,0,0,0,,{\fad(40,0)}prices rise a
+Dialogue: 0,0:00:25.67,0:00:26.39,Cap,,0,0,0,,{\fad(40,0)}little every
+Dialogue: 0,0:00:26.39,0:00:27.43,Cap,,0,0,0,,{\fad(40,0)}year, so each
+Dialogue: 0,0:00:27.43,0:00:28.31,Cap,,0,0,0,,{\fad(40,0)}rand buys a
+Dialogue: 0,0:00:28.31,0:00:29.43,Cap,,0,0,0,,{\fad(40,0)}little less.
+Dialogue: 0,0:00:29.43,0:00:30.71,Cap,,0,0,0,,{\fad(40,0)}Stats SA put it
+Dialogue: 0,0:00:30.71,0:00:32.23,Cap,,0,0,0,,{\fad(40,0)}at {\c&H33BEF7&}5.4%{\c&HDFEEF4&} in
+Dialogue: 0,0:00:32.23,0:00:33.19,Cap,,0,0,0,,{\fad(40,0)}November.
+Dialogue: 0,0:00:33.19,0:00:34.79,Cap,,0,0,0,,{\fad(40,0)}To buy what {\c&H33BEF7&}R100{\c&HDFEEF4&}
+Dialogue: 0,0:00:34.79,0:00:36.19,Cap,,0,0,0,,{\fad(40,0)}bought in 2000,
+Dialogue: 0,0:00:36.19,0:00:37.03,Cap,,0,0,0,,{\fad(40,0)}you'd need about
+Dialogue: 0,0:00:37.03,0:00:39.51,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R385{\c&HDFEEF4&} today.
+Dialogue: 0,0:00:39.51,0:00:40.23,Cap,,0,0,0,,{\fad(40,0)}So money that
+Dialogue: 0,0:00:40.23,0:00:41.27,Cap,,0,0,0,,{\fad(40,0)}sits still
+Dialogue: 0,0:00:41.27,0:00:42.28,Cap,,0,0,0,,{\fad(40,0)}shrinks.
+Dialogue: 0,0:00:42.31,0:00:42.79,Cap,,0,0,0,,{\fad(40,0)}Check one
+Dialogue: 0,0:00:42.79,0:00:43.59,Cap,,0,0,0,,{\fad(40,0)}number:
+Dialogue: 0,0:00:43.59,0:00:44.07,Cap,,0,0,0,,{\fad(40,0)}does your
+Dialogue: 0,0:00:44.07,0:00:44.87,Cap,,0,0,0,,{\fad(40,0)}savings rate
+Dialogue: 0,0:00:44.87,0:00:46.23,Cap,,0,0,0,,{\fad(40,0)}beat inflation?
+Dialogue: 0,0:00:46.23,0:00:47.11,Cap,,0,0,0,,{\fad(40,0)}Our full story
+Dialogue: 0,0:00:47.11,0:00:48.23,Cap,,0,0,0,,{\fad(40,0)}follows one loaf
+Dialogue: 0,0:00:48.23,0:00:49.11,Cap,,0,0,0,,{\fad(40,0)}from the field
+Dialogue: 0,0:00:49.11,0:00:50.23,Cap,,0,0,0,,{\fad(40,0)}to the shelf.
+Dialogue: 0,0:00:50.23,0:00:51.11,Cap,,0,0,0,,{\fad(40,0)}Because the same
+Dialogue: 0,0:00:51.11,0:00:53.32,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R100{\c&HDFEEF4&} can buy

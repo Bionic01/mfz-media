@@ -1,0 +1,76 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 28 Dec 2026",
+ "duration": 53.42,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.39,
+   "n": 8,
+   "text": "Same R100. 33 loaves then, 5 now."
+  },
+  {
+   "key": "then",
+   "start": 4.79,
+   "end": 12.31,
+   "n": 17,
+   "text": "In 2000, a white loaf cost R2.95 on average. So R100 bought 33 loaves."
+  },
+  {
+   "key": "now",
+   "start": 12.39,
+   "end": 18.23,
+   "n": 13,
+   "text": "Today the average is R19.69. The same R100 buys 5."
+  },
+  {
+   "key": "lost",
+   "start": 18.31,
+   "end": 22.87,
+   "n": 11,
+   "text": "That's 28 loaves gone. The note didn't change. The prices did."
+  },
+  {
+   "key": "why",
+   "start": 23.27,
+   "end": 29.23,
+   "n": 15,
+   "text": "That's inflation: prices rise a little every year, so each rand buys a little less."
+  },
+  {
+   "key": "cpi",
+   "start": 29.43,
+   "end": 32.95,
+   "n": 10,
+   "text": "Stats SA put it at 5.4% in November."
+  },
+  {
+   "key": "r385",
+   "start": 33.19,
+   "end": 39.43,
+   "n": 14,
+   "text": "To buy what R100 bought in 2000, you'd need about R385 today."
+  },
+  {
+   "key": "lesson",
+   "start": 39.51,
+   "end": 45.99,
+   "n": 15,
+   "text": "So money that sits still shrinks. Check one number: does your savings rate beat inflation?"
+  },
+  {
+   "key": "guide",
+   "start": 46.23,
+   "end": 49.83,
+   "n": 12,
+   "text": "Our full story follows one loaf from the field to the shelf."
+  },
+  {
+   "key": "loop",
+   "start": 50.23,
+   "end": 52.87,
+   "n": 7,
+   "text": "Because the same R100 can buy"
+  }
+ ]
+}
