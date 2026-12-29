@@ -1,0 +1,12 @@
+[
+["hook", "R2.57 VAT on white bread. R0 on brown.", "2 rand 57 VAT on white bread. Zero on brown."],
+["price", "A white loaf costs R19.69 on average. And 15% VAT is already inside that price.", "A white loaf costs 19 rand 69 on average. And 15 percent VAT is already inside that price."],
+["math", "We worked it out: the price, times 15, divided by 115. That's R2.57 for SARS.", "We worked it out: the price, times 15, divided by 115. That's 2 rand 57 for SARS."],
+["brown", "Brown bread pays no VAT at all. The VAT Act zero-rates it.", "Brown bread pays no VAT at all. The VAT Act zero-rates it."],
+["cheaper", "It's cheaper on the shelf too: R17.56 on average. That's R2.13 less a loaf.", "It's cheaper on the shelf too: 17 rand 56 on average. That's 2 rand 13 less a loaf."],
+["year", "One loaf a week? White costs you over R110 more a year.", "One loaf a week? White costs you over 110 rand more a year."],
+["twist", "Here's the twist. Since 2019, white bread flour is zero-rated too. The flour. Not the loaf.", "Here's the twist. Since 2019, white bread flour is zero-rated too. The flour. Not the loaf."],
+["rule", "And the sum works on any price with VAT: times 15, divided by 115.", "And the sum works on any price with VAT: times 15, divided by 115."],
+["guide", "Our full story follows one loaf from the field to the shelf.", "Our full story follows one loaf from the field to the shelf."],
+["loop", "So next time you buy bread, remember:", "So next time you buy bread, remember:"]
+]

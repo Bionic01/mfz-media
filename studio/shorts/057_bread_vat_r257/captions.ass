@@ -1,0 +1,63 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.39,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R2.57{\c&HDFEEF4&} VAT on
+Dialogue: 0,0:00:02.39,0:00:03.51,Cap,,0,0,0,,{\fad(40,0)}white bread.
+Dialogue: 0,0:00:03.51,0:00:05.11,Cap,,0,0,0,,{\fad(40,0)}Zero on brown.
+Dialogue: 0,0:00:05.11,0:00:05.83,Cap,,0,0,0,,{\fad(40,0)}A white loaf
+Dialogue: 0,0:00:05.83,0:00:08.07,Cap,,0,0,0,,{\fad(40,0)}costs {\c&H33BEF7&}R19.69{\c&HDFEEF4&} on
+Dialogue: 0,0:00:08.07,0:00:08.87,Cap,,0,0,0,,{\fad(40,0)}average.
+Dialogue: 0,0:00:08.87,0:00:10.99,Cap,,0,0,0,,{\fad(40,0)}And {\c&H33BEF7&}15%{\c&HDFEEF4&} VAT is
+Dialogue: 0,0:00:10.99,0:00:11.83,Cap,,0,0,0,,{\fad(40,0)}already inside
+Dialogue: 0,0:00:11.83,0:00:12.79,Cap,,0,0,0,,{\fad(40,0)}that price.
+Dialogue: 0,0:00:12.79,0:00:13.27,Cap,,0,0,0,,{\fad(40,0)}We worked it
+Dialogue: 0,0:00:13.27,0:00:13.91,Cap,,0,0,0,,{\fad(40,0)}out:
+Dialogue: 0,0:00:13.91,0:00:14.99,Cap,,0,0,0,,{\fad(40,0)}the price, times
+Dialogue: 0,0:00:14.99,0:00:16.47,Cap,,0,0,0,,{\fad(40,0)}15, divided by
+Dialogue: 0,0:00:16.47,0:00:17.87,Cap,,0,0,0,,{\fad(40,0)}115.
+Dialogue: 0,0:00:17.87,0:00:19.67,Cap,,0,0,0,,{\fad(40,0)}That's {\c&H33BEF7&}R2.57{\c&HDFEEF4&} for
+Dialogue: 0,0:00:19.67,0:00:20.55,Cap,,0,0,0,,{\fad(40,0)}SARS.
+Dialogue: 0,0:00:20.55,0:00:21.59,Cap,,0,0,0,,{\fad(40,0)}Brown bread pays
+Dialogue: 0,0:00:21.59,0:00:22.99,Cap,,0,0,0,,{\fad(40,0)}no VAT at all.
+Dialogue: 0,0:00:22.99,0:00:23.75,Cap,,0,0,0,,{\fad(40,0)}The VAT Act
+Dialogue: 0,0:00:23.75,0:00:24.99,Cap,,0,0,0,,{\fad(40,0)}zero-rates it.
+Dialogue: 0,0:00:24.99,0:00:25.67,Cap,,0,0,0,,{\fad(40,0)}It's cheaper on
+Dialogue: 0,0:00:25.67,0:00:26.79,Cap,,0,0,0,,{\fad(40,0)}the shelf too:
+Dialogue: 0,0:00:26.79,0:00:28.47,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R17.56{\c&HDFEEF4&} on
+Dialogue: 0,0:00:28.47,0:00:29.19,Cap,,0,0,0,,{\fad(40,0)}average.
+Dialogue: 0,0:00:29.19,0:00:30.79,Cap,,0,0,0,,{\fad(40,0)}That's {\c&H33BEF7&}R2.13{\c&HDFEEF4&}
+Dialogue: 0,0:00:30.79,0:00:31.99,Cap,,0,0,0,,{\fad(40,0)}less a loaf.
+Dialogue: 0,0:00:31.99,0:00:33.27,Cap,,0,0,0,,{\fad(40,0)}One loaf a week?
+Dialogue: 0,0:00:33.27,0:00:34.19,Cap,,0,0,0,,{\fad(40,0)}White costs you
+Dialogue: 0,0:00:34.19,0:00:36.31,Cap,,0,0,0,,{\fad(40,0)}over {\c&H33BEF7&}R110{\c&HDFEEF4&} more a
+Dialogue: 0,0:00:36.31,0:00:37.11,Cap,,0,0,0,,{\fad(40,0)}year.
+Dialogue: 0,0:00:37.11,0:00:37.47,Cap,,0,0,0,,{\fad(40,0)}Here's the
+Dialogue: 0,0:00:37.47,0:00:38.39,Cap,,0,0,0,,{\fad(40,0)}twist.
+Dialogue: 0,0:00:38.39,0:00:39.75,Cap,,0,0,0,,{\fad(40,0)}Since 2019,
+Dialogue: 0,0:00:39.75,0:00:40.31,Cap,,0,0,0,,{\fad(40,0)}white bread
+Dialogue: 0,0:00:40.31,0:00:40.95,Cap,,0,0,0,,{\fad(40,0)}flour is
+Dialogue: 0,0:00:40.95,0:00:42.35,Cap,,0,0,0,,{\fad(40,0)}zero-rated too.
+Dialogue: 0,0:00:42.35,0:00:43.27,Cap,,0,0,0,,{\fad(40,0)}The flour.
+Dialogue: 0,0:00:43.27,0:00:44.31,Cap,,0,0,0,,{\fad(40,0)}Not the loaf.
+Dialogue: 0,0:00:44.31,0:00:44.87,Cap,,0,0,0,,{\fad(40,0)}And the sum
+Dialogue: 0,0:00:44.87,0:00:45.67,Cap,,0,0,0,,{\fad(40,0)}works on any
+Dialogue: 0,0:00:45.67,0:00:47.11,Cap,,0,0,0,,{\fad(40,0)}price with VAT:
+Dialogue: 0,0:00:47.11,0:00:48.19,Cap,,0,0,0,,{\fad(40,0)}times 15,
+Dialogue: 0,0:00:48.19,0:00:50.43,Cap,,0,0,0,,{\fad(40,0)}divided by 115.
+Dialogue: 0,0:00:50.43,0:00:51.27,Cap,,0,0,0,,{\fad(40,0)}Our full story
+Dialogue: 0,0:00:51.27,0:00:52.31,Cap,,0,0,0,,{\fad(40,0)}follows one loaf
+Dialogue: 0,0:00:52.31,0:00:53.15,Cap,,0,0,0,,{\fad(40,0)}from the field
+Dialogue: 0,0:00:53.15,0:00:54.23,Cap,,0,0,0,,{\fad(40,0)}to the shelf.
+Dialogue: 0,0:00:54.23,0:00:54.95,Cap,,0,0,0,,{\fad(40,0)}So next time you
+Dialogue: 0,0:00:54.95,0:00:55.91,Cap,,0,0,0,,{\fad(40,0)}buy bread,
+Dialogue: 0,0:00:55.91,0:00:56.92,Cap,,0,0,0,,{\fad(40,0)}remember:

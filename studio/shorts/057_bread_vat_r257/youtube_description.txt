@@ -1,0 +1,25 @@
+TITLE: R2.57 VAT in white bread. R0 in brown #VAT
+
+A 700g white loaf costs R19.69 on average (October 2026), and 15% VAT is already inside that price: R19.69 x 15 / 115 = R2.57 for SARS. Brown bread pays no VAT at all: the VAT Act zero-rates it. It's cheaper on the shelf too, R17.56 on average, R2.13 less a loaf, so one loaf a week costs over R110 more a year in white. The twist: since 1 April 2019 white bread wheat flour is zero-rated too. The flour, not the loaf. And the sum works on any price with VAT: times 15, divided by 115.
+
+About the numbers: R19.69 x 15 / 115 = R2.568; R19.69 - R17.56 = R2.13; 52 x R2.13 = R110.76 (an illustration). Prices are Stats SA urban averages via NAMC; your shop's prices will differ.
+
+Full story: "Inflation in South Africa: Why Bread Went From R2.95 to R19.69" on the Money From Zero channel (one loaf from the wheat field to the shelf, and the one number that tells you if your savings are shrinking).
+
+Sources
+- NAMC, Food Basket Price Monthly, Nov 2026 (white R19.69, brown R17.56, Oct 2026): https://www.namc.co.za/wp-content/uploads/2026/12/FINAL-Food-Basket-Price-Monthly-Report-November-2026.pdf
+- SARS, VAT at 15%: https://www.sars.gov.za/tax-types/value-added-tax/
+- SARS, BGR 46, brown bread zero-rated: https://www.sars.gov.za/lapd-intr-r-bgr-2017-09-bgr46-supply-of-brown-bread
+- National Treasury, PQ 85 (2024), white bread flour zero-rated from 1 April 2019: https://www.treasury.gov.za/publications/other/MinAnsw/2024/PQ%2085%20_%20Vand%20den%20Berg%20_%20CW158E%20-%20FINAL.pdf
+
+Photos (Unsplash License): Mike Kenneally and Louise Lyshøj (bread). Loaves, flour bag, receipt and coins are our own drawings.
+
+Logos belong to their owners and are shown only to identify the companies discussed. Not sponsored or endorsed by them.
+
+White or brown in your house? Tell me in the comments.
+
+New Shorts every day. Full step-by-step guides every week. Subscribe to learn money from zero.
+
+General information and education only, not financial advice.
+
+#VAT #BreadPrice #SouthAfrica
