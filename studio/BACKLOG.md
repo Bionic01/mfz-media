@@ -102,7 +102,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 
 ## Shorts from main24 (bread and inflation, live 30 Dec 16:00): build at least 3 of 4 as Shorts
 - ~~Built (same money, two outcomes): "R100 bought 33 loaves. Now it buys 5" (R2.95 in 2000 vs R19.69 in Oct 2026; Stats SA via BusinessTech, NAMC).~~ USED: Short 056, 30 Dec 2026 (built; frame 1 SAME R100 / 33 LOAVES -> 5; also carries CPI 5.4% (Stats SA logo), 'R100 in 2000 = about R385 today' and 'does your savings rate beat inflation?' with a 5.4% line, so the 2%-savings Short needs the real-rate maths (R1,000 at 2% vs 6.45%), not the plain question).
-- Built: "R2.57 of your white loaf is VAT" (R19.69 x 15/115; brown bread is zero-rated: SARS BGR 46; white bread not: Treasury PQ 85) and the R2.13 cheaper brown loaf (NAMC Oct 2026).
+- ~~Built: "R2.57 of your white loaf is VAT" (R19.69 x 15/115; brown bread is zero-rated: SARS BGR 46; white bread not: Treasury PQ 85) and the R2.13 cheaper brown loaf (NAMC Oct 2026).~~ USED: Short 057, 31 Dec 2026 (built; frame 1 R2.57 VAT ON WHITE BREAD / R2.57 vs R0 badges / SAME SHELF. DIFFERENT TAX.; also carries R2.13 less a loaf, over R110 a year at one loaf a week, white bread flour zero-rated since 2019 and the 'x 15 / 115' rule for any price). Two main24 Shorts in a row (056, 057): the next Short should switch topic (the 2%-savings real-rate Short can come later).
 - Built: "Your savings at 2% are shrinking" (real rate: 2% vs 5.4% CPI = about -3% buying power; 32-day notice 6.45% about +1%; Capitec rates effective 3 Jul 2026, check on the day).
 - Re-cut (one whole point): the rule of 72 (4:51-5:08): 72 / 5.4 = about 13 years for prices to double.
 
