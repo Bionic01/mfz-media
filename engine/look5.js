@@ -1104,6 +1104,70 @@ function rateBars(L, { x = 960, y = 900, s = 1, bars = [], max = 8, H = 520, w =
   g.set(1); return g;
 }
 
+// ---------------- added 29 Dec 2026 (main25 provisional tax): side-hustle and tax props ----------------
+/** a photographer's camera (generic, no brand): flash(q) fires the flash burst (0..1), tick(t) turns a glint across the lens */
+function camera(L, { x = 960, y = 540, s = 1, col = '#2a2f4a', strap = '#ff5fa2', parent = null } = {}) {
+  const defs = L.defs; const g = parent ? sv('g', {}, parent) : grp(L, x, y, s); if (parent) T(g, x, y, 0, s);
+  groundShadow(g, defs, 0, 190, 230, 30, .3);
+  sv('path', { d: 'M-250,-40 Q-300,120 -200,170 M250,-40 Q300,120 200,170', stroke: strap, 'stroke-width': 18, fill: 'none', 'stroke-linecap': 'round' }, g);
+  sv('rect', { x: -110, y: -170, width: 150, height: 70, rx: 18, fill: fill(defs, dk(col, .1)) }, g);
+  const fl = sv('rect', { x: 70, y: -150, width: 80, height: 46, rx: 10, fill: '#e9f4ff' }, g);
+  sv('rect', { x: -250, y: -120, width: 500, height: 300, rx: 46, fill: fill(defs, col) }, g);
+  sv('rect', { x: -250, y: -120, width: 500, height: 18, rx: 9, fill: lit(col, .35), opacity: .6 }, g);
+  sv('rect', { x: -250, y: -40, width: 70, height: 200, rx: 30, fill: dk(col, .25) }, g);
+  sv('circle', { cx: 170, cy: -60, r: 16, fill: '#ff3d5a' }, g);
+  sv('circle', { cx: 20, cy: 40, r: 128, fill: ballFill(defs, '#4a4f6a') }, g);
+  sv('circle', { cx: 20, cy: 40, r: 98, fill: '#11142a' }, g);
+  sv('circle', { cx: 20, cy: 40, r: 70, fill: ballFill(defs, '#2a4fd0') }, g);
+  sv('circle', { cx: 20, cy: 40, r: 34, fill: '#0a0c1c' }, g);
+  const gl = sv('g', {}, g); sv('ellipse', { cx: 0, cy: -48, rx: 26, ry: 12, fill: '#ffffff', opacity: .55 }, gl);
+  const burst = sv('g', { opacity: 0 }, g); sv('circle', { cx: 110, cy: -127, r: 260, fill: orbFill(defs, '#ffffff', .9) }, burst);
+  for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2; sv('rect', { x: 110 + Math.cos(a) * 90 - 6, y: -127 + Math.sin(a) * 90 - 40, width: 12, height: 80, rx: 6, fill: '#fff8d8', transform: `rotate(${(a * 180 / Math.PI + 90).toFixed(1)},${(110 + Math.cos(a) * 90).toFixed(1)},${(-127 + Math.sin(a) * 90).toFixed(1)})` }, burst); }
+  g.flash = q => { const k = q <= 0 || q >= 1 ? 0 : Math.sin(q * Math.PI); burst.setAttribute('opacity', k.toFixed(3)); fl.setAttribute('fill', k > .1 ? '#ffffff' : '#e9f4ff'); };
+  g.tick = t => gl.setAttribute('transform', `translate(20,40) rotate(${(-40 + Math.sin(t * .9) * 30).toFixed(1)})`);
+  g.flash(0); return g;
+}
+/** the income-tax staircase: brackets as steps (width = size of the bracket, height = rate). steps [{to, rate, col}].
+ *  set(q) builds the steps left to right; fill(base, extra, q) pours the salary (blue) and the extra income (gold) along the floor of
+ *  the steps up to base + extra; hl(i) lifts and outlines step i; tick(t) pulses the highlight. Labels sit on the step faces. */
+function taxStairs(L, { x = 960, y = 880, s = 1, W = 1500, k = 15, steps = [], max = null, baseCol = '#47e3ff', extraCol = '#f7be33', fmt = v => 'R' + Math.round(v).toLocaleString('en-ZA').replace(/[,\u00a0]/g, ' ') } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const top = max || steps[steps.length - 1].to; const sc = W / top; let x0 = -W / 2, prev = 0;
+  const els = steps.map((st, i) => { const w = (st.to - prev) * sc, h = st.rate * k; const e = sv('g', {}, g);
+    const r = sv('rect', { x: x0, y: -h, width: w - 8, height: h, rx: 16, fill: fill(defs, st.col || ['#5a6ad8', '#8a5ad8', '#c24a9a', '#e0604a'][i % 4]) }, e);
+    sv('rect', { x: x0, y: -h, width: w - 8, height: 12, rx: 6, fill: '#ffffff', opacity: .3 }, e);
+    const rt = txt(e, st.rate + '%', { x: x0 + (w - 8) / 2, y: -h + Math.min(90, h * .62), 'font-size': Math.min(84, Math.max(48, w * .3)), fill: '#ffffff' });
+    const lb = txt(e, 'UP TO ' + fmt(st.to), { x: x0 + (w - 8) / 2, y: 54, 'font-size': 30, fill: '#ffffff', opacity: .85 });
+    const ring = sv('rect', { x: x0 - 8, y: -h - 8, width: w + 8, height: h + 16, rx: 20, fill: 'none', stroke: extraCol, 'stroke-width': 8, opacity: 0 }, e);
+    const o = { e, r, x0, w, h, ring, lo: prev, hi: st.to }; x0 += w; prev = st.to; return o; });
+  const pour = sv('g', {}, g); const fb = sv('rect', { x: -W / 2, y: -26, width: 0, height: 26, rx: 13, fill: baseCol }, pour); const fx = sv('rect', { x: -W / 2, y: -26, width: 0, height: 26, rx: 13, fill: extraCol }, pour);
+  const tagB = txt(pour, '', { x: 0, y: -40, 'font-size': 34, fill: baseCol }); const tagX = txt(pour, '', { x: 0, y: -40, 'font-size': 34, fill: extraCol });
+  let hlI = -1;
+  g.set = q => els.forEach((o, i) => { const kk = E.outB(clamp(q * els.length - i)); o.e.setAttribute('opacity', kk > 0 ? 1 : 0); o.e.setAttribute('transform', `translate(0,${((1 - kk) * 60).toFixed(1)})`); });
+  g.fill = (base, extra = 0, q = 1, labels = true) => { const b = Math.min(base, top) * sc, e = Math.min(base + extra, top) * sc - b; const kb = clamp(q * 2), ke = clamp(q * 2 - 1);
+    fb.setAttribute('width', Math.max(0, b * kb).toFixed(1)); fx.setAttribute('x', (-W / 2 + b).toFixed(1)); fx.setAttribute('width', Math.max(0, e * ke).toFixed(1));
+    tagB.textContent = labels && kb > .95 ? fmt(base) : ''; tagB.setAttribute('x', (-W / 2 + b / 2).toFixed(1)); tagB.setAttribute('y', '-44');
+    tagX.textContent = labels && extra && ke > .95 ? '+ ' + fmt(extra) : ''; tagX.setAttribute('x', (-W / 2 + b + Math.max(e / 2, 90)).toFixed(1)); tagX.setAttribute('y', '-96');
+    };
+  g.hl = i => { hlI = i; els.forEach((o, j) => o.ring.setAttribute('opacity', j === i ? 1 : 0)); };
+  g.tick = t => { if (hlI >= 0) els[hlI].ring.setAttribute('opacity', (.6 + .4 * Math.sin(t * 4)).toFixed(2)); };
+  g.set(1); g.fill(0, 0, 0); return g;
+}
+/** a wall calendar page: month band, big day number, weekday, a dot grid of days; circle(q) draws a ring round the day; tick(t) sways it on its pin */
+function wallCal(L, { x = 960, y = 540, s = 1, month = 'FEBRUARY', day = '26', wd = 'FRIDAY', col = '#ff3d5a', ring = '#ff3d5a', note = '', w = 520, h = 600 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const body = sv('g', {}, g);
+  longShadow(body, defs, -w / 2, -h / 2, w, h, { len: 200, a: .22 });
+  sv('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx: 30, fill: fill(defs, '#f6f4ff', { k: .08 }) }, body);
+  sv('rect', { x: -w / 2, y: -h / 2, width: w, height: 130, rx: 30, fill: fill(defs, col) }, body); sv('rect', { x: -w / 2, y: -h / 2 + 90, width: w, height: 40, fill: col }, body);
+  [-1, 1].forEach(sg => { sv('circle', { cx: sg * w * .28, cy: -h / 2, r: 18, fill: '#2a2f4a' }, body); sv('rect', { x: sg * w * .28 - 6, y: -h / 2 - 34, width: 12, height: 44, rx: 6, fill: '#8a8fb8' }, body); });
+  txt(body, month, { x: 0, y: -h / 2 + 92, 'font-size': 64, fill: '#ffffff', 'letter-spacing': 3 });
+  txt(body, day, { x: 0, y: 100, 'font-size': 250, fill: '#1b1533' }); txt(body, wd, { x: 0, y: 214, 'font-size': 48, fill: '#6a6488', 'letter-spacing': 4 });
+  if (note) txt(body, note, { x: 0, y: h / 2 - 34, 'font-size': 34, fill: col });
+  const rg = sv('ellipse', { cx: 0, cy: 18, rx: 190, ry: 136, fill: 'none', stroke: ring, 'stroke-width': 16, 'stroke-linecap': 'round', 'stroke-dasharray': 1100, 'stroke-dashoffset': 1100, transform: 'rotate(-10,0,18)' }, body);
+  g.circle = q => rg.setAttribute('stroke-dashoffset', (1100 * (1 - E.ioC(clamp(q)))).toFixed(1));
+  g.tick = t => body.setAttribute('transform', `rotate(${(Math.sin(t * 1.1) * 1.6).toFixed(2)},0,${-h / 2})`);
+  g.circle(0); return g;
+}
+
 C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer,
   logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope, gauge, report, card,
   tee, priceTag, rack, truck, ship, till, shelf,
@@ -1114,5 +1178,6 @@ C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longSh
   taxi, meter, splitter, fence, book,
   parcel, van, pump, doorstep, progress,
   hospital, bed, envelope, umbrella, gapBars, bridge, stetho,
-  loaf, tin, wheat, mill, oven, priceStack, rateBars };
+  loaf, tin, wheat, mill, oven, priceStack, rateBars,
+  camera, taxStairs, wallCal };
 })();

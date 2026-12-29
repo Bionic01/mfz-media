@@ -1,0 +1,51 @@
+Earn R60,000 from a side hustle on top of your salary and about R15,600 of it is income tax that your payslip doesn't cover. That's provisional tax: your normal income tax, paid in advance. We follow Kagiso, who earns R25,000 a month in an office and photographs weddings on weekends, through his tax year: who has to pay provisional tax, how to work out your own amount in three steps, the two dates in the next eight weeks (22 January to file, 26 February to pay), the penalties, and how to file and pay on SARS eFiling.
+
+Chapters
+0:00 R60,000 extra, R15,600 tax
+0:56 Provisional tax is not a new tax
+1:19 Who has to pay it (and 3 exceptions)
+2:05 Step 1: tax is on profit
+2:28 Step 2: find your tax bracket
+2:59 Step 3: multiply
+3:48 The dates: August and February
+4:30 A missed August payment: the 10% penalty
+4:51 22 January: file last year's return
+5:20 Trap 1: guessing too low
+6:08 Trap 2: not filing
+6:21 Trap 3: spending the tax
+6:38 How to file and pay on eFiling
+7:27 The 26% habit
+7:57 Recap
+
+The numbers (Kagiso is an illustration, not a real person; 2027 tax year, 1 March 2026 to 28 February 2027, SARS tables, under 65):
+- Side takings R80,000 - business costs R20,000 = R60,000 profit.
+- Salary R300,000 a year sits in the 26% bracket (R245,101 to R383,100), so the extra R60,000 is taxed at 26%: R15,600.
+- Check with SARS's full tables: tax on R300,000 = R44,118 + 26% x R54,900 - R17,820 rebate = R40,572; on R360,000 = R56,172; difference R15,600.
+- R260 per R1,000 of profit; R1,300 a month on R5,000 a month of profit.
+- Payments: R7,800 by 31 August 2026 and R7,800 by Friday 26 February 2027 (28 February 2027 is a Sunday). Optional top-up by the end of September 2027.
+- 10% late-payment penalty on a missed R7,800 = R780, plus interest.
+- 90% of R360,000 = R324,000. 26% of a R4,000 wedding = R1,040.
+Your bracket may differ (18%, 31%, 36% or more), and medical credits, other income and deductions change the result.
+
+Sources
+- SARS, Provisional Tax (who is a provisional taxpayer, payment dates, deemed nil estimate): https://www.sars.gov.za/types-of-tax/provisional-tax/
+- SARS, Rates of tax for individuals, 2027 tax year: https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/
+- SARS, Changes for Filing Season 2026 (provisional taxpayers: 22 January 2027): https://www.sars.gov.za/latest-news/changes-for-filing-season-2026/
+- SARS, Guide for Provisional Tax 2027, GEN-PT-01-G01 rev. 28 (10% late payment; 20% underestimation; 90% / basic amount test): https://www.sars.gov.za/gen-pt-01-g01-guide-for-provisional-tax-external-guide/
+- SARS, How to eFile your Provisional Tax Return, GEN-PT-01-G02: https://www.sars.gov.za/gen-pt-01-g02-how-to-efile-your-provisional-tax-return-external-guide/
+- Parliament, National Assembly passes three tax bills, 3 Dec 2026 (R1.8 million threshold; still needs the NCOP): https://www.parliament.gov.za/press-releases/media-statement-national-assembly-passes-three-bills-ease-tax-burden-households-and-small-businesses
+- PMG, Tax Administration Laws Amendment Bill B33-2026: https://pmg.org.za/bill/1383/
+
+Photos (Unsplash License): Jacques Nel (Johannesburg), Zakhele Soldat (homes in Gauteng), Manuel Pappacena (camera lens), Micah & Sammie Chaffin and Thomas Beaman (wedding rings), Camilo Rueda López (papers), Ashraf Ali (pen and calculator), Maddi Bazzocco (calendar), SumUp (card payment), Oxa Roxa (padlock). Documents: crops of SARS's own provisional tax guides. Forms, phones, payslips, calendars and people are our own drawings, not SARS screens.
+
+Logos and brand names belong to their owners and are shown only to identify the companies discussed. This video is not sponsored or endorsed by any of them.
+
+Next: where should your 26% sit while it waits? Our guide to savings accounts, money market funds and fixed deposits shows where cash earns the most.
+
+Do you have a side hustle? What's your tax bracket? Tell me in the comments.
+
+New Shorts every day. Full guides every week. Subscribe to Money From Zero and learn money from zero.
+
+General information and education only, not financial advice. If your situation is complicated, a registered tax practitioner can check your numbers.
+
+#ProvisionalTax #SideHustle #SARS

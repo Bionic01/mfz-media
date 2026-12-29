@@ -1,0 +1,33 @@
+{
+ "duration": 534.41,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_who",
+   "start": 56.907
+  },
+  {
+   "key": "ch2_amount",
+   "start": 125.586
+  },
+  {
+   "key": "ch3_dates",
+   "start": 228.546
+  },
+  {
+   "key": "ch4_traps",
+   "start": 320.31
+  },
+  {
+   "key": "ch5_how",
+   "start": 403.256
+  },
+  {
+   "key": "ch6_recap",
+   "start": 477.976
+  }
+ ]
+}
