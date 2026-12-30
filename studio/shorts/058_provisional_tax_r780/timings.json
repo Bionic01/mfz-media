@@ -1,0 +1,69 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 30 Dec 2026",
+ "duration": 49.9,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.39,
+   "n": 8,
+   "text": "Same tax. Pay it late: R780 more."
+  },
+  {
+   "key": "who",
+   "start": 4.63,
+   "end": 10.31,
+   "n": 18,
+   "text": "Earn money on the side, on top of your salary? SARS usually sees you as a provisional taxpayer."
+  },
+  {
+   "key": "example",
+   "start": 10.79,
+   "end": 16.15,
+   "n": 15,
+   "text": "Say you earn R300,000 a year, and your side hustle makes R60,000 profit."
+  },
+  {
+   "key": "tax",
+   "start": 16.63,
+   "end": 23.91,
+   "n": 16,
+   "text": "That's still the 26% bracket: about R15,600 of extra tax your payslip doesn't cover."
+  },
+  {
+   "key": "split",
+   "start": 24.31,
+   "end": 32.87,
+   "n": 23,
+   "text": "You pay it in advance, in two halves: R7,800 by the end of August, and R7,800 by the end of February."
+  },
+  {
+   "key": "date",
+   "start": 33.27,
+   "end": 35.59,
+   "n": 6,
+   "text": "This year, that's Friday the 26th."
+  },
+  {
+   "key": "penalty",
+   "start": 35.99,
+   "end": 41.75,
+   "n": 14,
+   "text": "Miss a payment, and SARS adds a 10% penalty: R780, plus interest."
+  },
+  {
+   "key": "guide",
+   "start": 42.15,
+   "end": 45.91,
+   "n": 14,
+   "text": "Our full guide shows how to work out your own amount in three steps."
+  },
+  {
+   "key": "loop",
+   "start": 46.31,
+   "end": 49.35,
+   "n": 8,
+   "text": "So mark the 26th of February, and remember:"
+  }
+ ]
+}

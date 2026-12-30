@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.19,Cap,,0,0,0,,{\fad(40,0)}Same tax.
+Dialogue: 0,0:00:01.19,0:00:02.44,Cap,,0,0,0,,{\fad(40,0)}Pay it late:
+Dialogue: 0,0:00:02.47,0:00:04.63,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R780{\c&HDFEEF4&} more.
+Dialogue: 0,0:00:04.63,0:00:05.23,Cap,,0,0,0,,{\fad(40,0)}Earn money on
+Dialogue: 0,0:00:05.23,0:00:06.39,Cap,,0,0,0,,{\fad(40,0)}the side, on top
+Dialogue: 0,0:00:06.39,0:00:07.51,Cap,,0,0,0,,{\fad(40,0)}of your salary?
+Dialogue: 0,0:00:07.51,0:00:08.31,Cap,,0,0,0,,{\fad(40,0)}SARS usually
+Dialogue: 0,0:00:08.31,0:00:09.11,Cap,,0,0,0,,{\fad(40,0)}sees you as a
+Dialogue: 0,0:00:09.11,0:00:09.67,Cap,,0,0,0,,{\fad(40,0)}provisional
+Dialogue: 0,0:00:09.67,0:00:10.76,Cap,,0,0,0,,{\fad(40,0)}taxpayer.
+Dialogue: 0,0:00:10.79,0:00:11.51,Cap,,0,0,0,,{\fad(40,0)}Say you earn
+Dialogue: 0,0:00:11.51,0:00:13.31,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R300 000{\c&HDFEEF4&} a year,
+Dialogue: 0,0:00:13.31,0:00:13.96,Cap,,0,0,0,,{\fad(40,0)}and your side
+Dialogue: 0,0:00:13.96,0:00:14.63,Cap,,0,0,0,,{\fad(40,0)}hustle makes
+Dialogue: 0,0:00:14.63,0:00:16.60,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R60 000{\c&HDFEEF4&} profit.
+Dialogue: 0,0:00:16.63,0:00:17.51,Cap,,0,0,0,,{\fad(40,0)}That's still the
+Dialogue: 0,0:00:17.51,0:00:19.27,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}26%{\c&HDFEEF4&} bracket:
+Dialogue: 0,0:00:19.27,0:00:21.43,Cap,,0,0,0,,{\fad(40,0)}about {\c&H33BEF7&}R15 600{\c&HDFEEF4&} of
+Dialogue: 0,0:00:21.43,0:00:22.63,Cap,,0,0,0,,{\fad(40,0)}extra tax your
+Dialogue: 0,0:00:22.63,0:00:23.67,Cap,,0,0,0,,{\fad(40,0)}payslip doesn't
+Dialogue: 0,0:00:23.67,0:00:24.31,Cap,,0,0,0,,{\fad(40,0)}cover.
+Dialogue: 0,0:00:24.31,0:00:24.95,Cap,,0,0,0,,{\fad(40,0)}You pay it in
+Dialogue: 0,0:00:24.95,0:00:26.15,Cap,,0,0,0,,{\fad(40,0)}advance, in two
+Dialogue: 0,0:00:26.15,0:00:27.03,Cap,,0,0,0,,{\fad(40,0)}halves:
+Dialogue: 0,0:00:27.03,0:00:28.79,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R7 800{\c&HDFEEF4&} by the
+Dialogue: 0,0:00:28.79,0:00:29.91,Cap,,0,0,0,,{\fad(40,0)}end of August,
+Dialogue: 0,0:00:29.91,0:00:31.83,Cap,,0,0,0,,{\fad(40,0)}and {\c&H33BEF7&}R7 800{\c&HDFEEF4&} by
+Dialogue: 0,0:00:31.83,0:00:32.31,Cap,,0,0,0,,{\fad(40,0)}the end of
+Dialogue: 0,0:00:32.31,0:00:33.27,Cap,,0,0,0,,{\fad(40,0)}February.
+Dialogue: 0,0:00:33.27,0:00:33.99,Cap,,0,0,0,,{\fad(40,0)}This year,
+Dialogue: 0,0:00:33.99,0:00:34.71,Cap,,0,0,0,,{\fad(40,0)}that's Friday
+Dialogue: 0,0:00:34.71,0:00:35.99,Cap,,0,0,0,,{\fad(40,0)}the 26th.
+Dialogue: 0,0:00:35.99,0:00:36.87,Cap,,0,0,0,,{\fad(40,0)}Miss a payment,
+Dialogue: 0,0:00:36.87,0:00:37.91,Cap,,0,0,0,,{\fad(40,0)}and SARS adds a
+Dialogue: 0,0:00:37.91,0:00:39.51,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}10%{\c&HDFEEF4&} penalty:
+Dialogue: 0,0:00:39.51,0:00:41.27,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R780,{\c&HDFEEF4&} plus
+Dialogue: 0,0:00:41.27,0:00:42.15,Cap,,0,0,0,,{\fad(40,0)}interest.
+Dialogue: 0,0:00:42.15,0:00:43.11,Cap,,0,0,0,,{\fad(40,0)}Our full guide
+Dialogue: 0,0:00:43.11,0:00:43.67,Cap,,0,0,0,,{\fad(40,0)}shows how to
+Dialogue: 0,0:00:43.67,0:00:44.31,Cap,,0,0,0,,{\fad(40,0)}work out your
+Dialogue: 0,0:00:44.31,0:00:45.11,Cap,,0,0,0,,{\fad(40,0)}own amount in
+Dialogue: 0,0:00:45.11,0:00:46.31,Cap,,0,0,0,,{\fad(40,0)}three steps.
+Dialogue: 0,0:00:46.31,0:00:47.67,Cap,,0,0,0,,{\fad(40,0)}So mark the 26th
+Dialogue: 0,0:00:47.67,0:00:48.63,Cap,,0,0,0,,{\fad(40,0)}of February, and
+Dialogue: 0,0:00:48.63,0:00:49.80,Cap,,0,0,0,,{\fad(40,0)}remember:
