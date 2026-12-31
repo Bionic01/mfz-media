@@ -1,0 +1,71 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:01.37,Cap,,0,0,0,,{\fad(40,0)}Made {\c&H33BEF7&}R1 000{\c&HDFEEF4&} on
+Dialogue: 0,0:00:01.37,0:00:02.28,Cap,,0,0,0,,{\fad(40,0)}the side?
+Dialogue: 0,0:00:02.28,0:00:04.11,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R260{\c&HDFEEF4&} of it isn't
+Dialogue: 0,0:00:04.11,0:00:04.95,Cap,,0,0,0,,{\fad(40,0)}yours.
+Dialogue: 0,0:00:04.95,0:00:05.83,Cap,,0,0,0,,{\fad(40,0)}If you also earn
+Dialogue: 0,0:00:05.83,0:00:07.08,Cap,,0,0,0,,{\fad(40,0)}a salary, SARS
+Dialogue: 0,0:00:07.08,0:00:07.69,Cap,,0,0,0,,{\fad(40,0)}taxes your
+Dialogue: 0,0:00:07.69,0:00:08.23,Cap,,0,0,0,,{\fad(40,0)}side-hustle
+Dialogue: 0,0:00:08.23,0:00:09.06,Cap,,0,0,0,,{\fad(40,0)}profit at your
+Dialogue: 0,0:00:09.06,0:00:10.13,Cap,,0,0,0,,{\fad(40,0)}top rate.
+Dialogue: 0,0:00:10.13,0:00:10.82,Cap,,0,0,0,,{\fad(40,0)}Say you earn
+Dialogue: 0,0:00:10.82,0:00:12.72,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R300 000{\c&HDFEEF4&} a year.
+Dialogue: 0,0:00:12.72,0:00:14.09,Cap,,0,0,0,,{\fad(40,0)}That's the {\c&H33BEF7&}26%{\c&HDFEEF4&}
+Dialogue: 0,0:00:14.09,0:00:14.86,Cap,,0,0,0,,{\fad(40,0)}bracket.
+Dialogue: 0,0:00:14.86,0:00:16.30,Cap,,0,0,0,,{\fad(40,0)}So every {\c&H33BEF7&}R1 000{\c&HDFEEF4&}
+Dialogue: 0,0:00:16.30,0:00:17.37,Cap,,0,0,0,,{\fad(40,0)}of profit, after
+Dialogue: 0,0:00:17.37,0:00:18.21,Cap,,0,0,0,,{\fad(40,0)}your costs,
+Dialogue: 0,0:00:18.21,0:00:19.96,Cap,,0,0,0,,{\fad(40,0)}carries {\c&H33BEF7&}R260{\c&HDFEEF4&} of
+Dialogue: 0,0:00:19.96,0:00:20.87,Cap,,0,0,0,,{\fad(40,0)}tax.
+Dialogue: 0,0:00:20.87,0:00:22.02,Cap,,0,0,0,,{\fad(40,0)}Make {\c&H33BEF7&}R5 000{\c&HDFEEF4&} a
+Dialogue: 0,0:00:22.02,0:00:22.55,Cap,,0,0,0,,{\fad(40,0)}month on the
+Dialogue: 0,0:00:22.55,0:00:23.16,Cap,,0,0,0,,{\fad(40,0)}side?
+Dialogue: 0,0:00:23.16,0:00:25.22,Cap,,0,0,0,,{\fad(40,0)}About {\c&H33BEF7&}R1 300{\c&HDFEEF4&} of
+Dialogue: 0,0:00:25.22,0:00:25.90,Cap,,0,0,0,,{\fad(40,0)}it belongs to
+Dialogue: 0,0:00:25.90,0:00:26.74,Cap,,0,0,0,,{\fad(40,0)}SARS.
+Dialogue: 0,0:00:26.74,0:00:27.54,Cap,,0,0,0,,{\fad(40,0)}And your payslip
+Dialogue: 0,0:00:27.54,0:00:28.49,Cap,,0,0,0,,{\fad(40,0)}doesn't take it:
+Dialogue: 0,0:00:28.49,0:00:29.25,Cap,,0,0,0,,{\fad(40,0)}your employer
+Dialogue: 0,0:00:29.25,0:00:30.25,Cap,,0,0,0,,{\fad(40,0)}only taxes the
+Dialogue: 0,0:00:30.25,0:00:31.16,Cap,,0,0,0,,{\fad(40,0)}salary.
+Dialogue: 0,0:00:31.16,0:00:31.73,Cap,,0,0,0,,{\fad(40,0)}So the bill
+Dialogue: 0,0:00:31.73,0:00:32.68,Cap,,0,0,0,,{\fad(40,0)}comes later, as
+Dialogue: 0,0:00:32.68,0:00:33.71,Cap,,0,0,0,,{\fad(40,0)}provisional tax,
+Dialogue: 0,0:00:33.71,0:00:34.89,Cap,,0,0,0,,{\fad(40,0)}in two halves:
+Dialogue: 0,0:00:34.89,0:00:35.58,Cap,,0,0,0,,{\fad(40,0)}August and
+Dialogue: 0,0:00:35.58,0:00:36.56,Cap,,0,0,0,,{\fad(40,0)}February.
+Dialogue: 0,0:00:36.57,0:00:37.56,Cap,,0,0,0,,{\fad(40,0)}The habit:
+Dialogue: 0,0:00:37.56,0:00:38.40,Cap,,0,0,0,,{\fad(40,0)}the day a client
+Dialogue: 0,0:00:38.40,0:00:39.39,Cap,,0,0,0,,{\fad(40,0)}pays you, move
+Dialogue: 0,0:00:39.39,0:00:40.45,Cap,,0,0,0,,{\fad(40,0)}26 cents of
+Dialogue: 0,0:00:40.45,0:00:41.45,Cap,,0,0,0,,{\fad(40,0)}every rand into
+Dialogue: 0,0:00:41.45,0:00:41.98,Cap,,0,0,0,,{\fad(40,0)}a separate
+Dialogue: 0,0:00:41.98,0:00:43.20,Cap,,0,0,0,,{\fad(40,0)}savings pocket.
+Dialogue: 0,0:00:43.20,0:00:44.11,Cap,,0,0,0,,{\fad(40,0)}Earn less?
+Dialogue: 0,0:00:44.11,0:00:44.87,Cap,,0,0,0,,{\fad(40,0)}Your rate may be
+Dialogue: 0,0:00:44.87,0:00:46.09,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}18%.{\c&HDFEEF4&}
+Dialogue: 0,0:00:46.09,0:00:46.82,Cap,,0,0,0,,{\fad(40,0)}More?
+Dialogue: 0,0:00:46.82,0:00:48.60,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}31%{\c&HDFEEF4&} or higher.
+Dialogue: 0,0:00:48.61,0:00:49.37,Cap,,0,0,0,,{\fad(40,0)}Find yours on
+Dialogue: 0,0:00:49.37,0:00:50.13,Cap,,0,0,0,,{\fad(40,0)}SARS's tax
+Dialogue: 0,0:00:50.13,0:00:51.04,Cap,,0,0,0,,{\fad(40,0)}tables.
+Dialogue: 0,0:00:51.05,0:00:51.77,Cap,,0,0,0,,{\fad(40,0)}Our full guide
+Dialogue: 0,0:00:51.77,0:00:52.42,Cap,,0,0,0,,{\fad(40,0)}on provisional
+Dialogue: 0,0:00:52.42,0:00:53.26,Cap,,0,0,0,,{\fad(40,0)}tax shows the
+Dialogue: 0,0:00:53.26,0:00:54.40,Cap,,0,0,0,,{\fad(40,0)}three steps.
+Dialogue: 0,0:00:54.40,0:00:55.46,Cap,,0,0,0,,{\fad(40,0)}So remember:
+Dialogue: 0,0:00:55.46,0:00:56.57,Cap,,0,0,0,,{\fad(40,0)}made {\c&H33BEF7&}R1 000{\c&HDFEEF4&} on
+Dialogue: 0,0:00:56.57,0:00:57.74,Cap,,0,0,0,,{\fad(40,0)}the side?

@@ -104,7 +104,7 @@ _Re-planned 15 Nov 2026 (16:06): **one how-to, then one story, alternating.** Ro
 
 ## Shorts from main25 (provisional tax for side hustles, live Fri 1 Jan 16:00): build at least 3 of 4 as Shorts
 - ~~Built (same money, two outcomes): pay on time vs late: same R7,800, late = +R780 (10% para 27 penalty) plus interest.~~ USED: Short 058, 1 Jan 2027 (built; frame 1 SAME R7 800 TAX / PAY IT LATE: / R7 800 vs R8 580 + INTEREST / R780 MORE; also carries 'income other than a salary = usually provisional', R300,000 + R60,000 still in the 26% bracket = R15,600, two halves 31 Aug / Fri 26 Feb, and the three-step guide pointer; does NOT carry the 22 January filing date or the 'R260 per R1,000' habit).
-- Built: "26c of every side-hustle rand" (find your bracket: R260 per R1,000 of profit; R1,300 a month on R5,000; put it away the day you're paid; SARS 2027 tables).
+- ~~Built: "26c of every side-hustle rand" (find your bracket: R260 per R1,000 of profit; R1,300 a month on R5,000; put it away the day you're paid; SARS 2027 tables).~~ USED: Short 059, 2 Jan 2027 (built; frame 1 R1 000 ON THE SIDE? / R260 ISN'T YOURS over a 100-coin grid with 26 coral; also carries PAYE covers the salary only, provisional tax in two halves (Aug/Feb, no dates), the tax-pocket habit and 18% / 31%+ for other brackets). Two main25 Shorts in a row (058, 059): the next Short should switch topic; the 22 January filing-date Short has passed its use-by date after 22 Jan.
 - Built: the 22 January filing date (provisional taxpayers not auto-assessed: 13 July 2026 to 22 January 2027; SARS Changes for Filing Season 2026) and the 'deemed nil' rule if the final return is late; check on the day.
 
 ## Shorts from main24 (bread and inflation, live 30 Dec 16:00): build at least 3 of 4 as Shorts
