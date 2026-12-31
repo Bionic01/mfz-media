@@ -1,0 +1,33 @@
+Nomsa taps her card to pay R200 for groceries. Beep. Approved. It took about as long as a blink. But in that moment her payment travelled through three companies and back, and one of them will charge the shop R5.29 for it. Nomsa paid nothing extra.
+
+So who really pays for a tap? Where does that money go? And why can your money leave your account in seconds, but take days to come back when something goes wrong?
+
+Here's the lesson we'll prove in this story. A tap is free for you, but it is not free. And it's fast in only one direction. That's why the most important second of every tap is the one before it.
+
+We're going to freeze Nomsa's tap and follow it, step by step. By the end you'll know exactly what your bank sees, who gets paid, and four habits that keep your card safe. Let's start from zero.
+
+Nomsa is standing at Sipho's corner shop in Johannesburg. Bread, milk, maize meal, a bag of oranges. Sipho types R200 into a small card machine and turns it towards her.
+
+Freeze it there.
+
+Inside Nomsa's card is a tiny chip and a thin antenna that talks to the machine by short-range radio. Visa says the card has to come within two to five centimetres of the machine, so you can't pay by accident from across the shop.
+
+And what does the chip say? Not her balance, and not her PIN. It sends her card details along with a code that is made for this one payment. Visa calls it a one-time code. Copy that code, and it's useless for the next payment.
+
+Why didn't Nomsa type a PIN? Because the amount was small. South African banks ask for your PIN on taps over R500. Under that, a tap usually goes straight through.
+
+That's the first clue to our lesson. The smaller the amount, the fewer questions anyone asks. Remember that, because it comes back at the end.
+
+Now the message leaves the shop. It makes four stops, and it has to come back before Nomsa's groceries are packed.
+
+Stop one is the company behind the card machine. Sipho uses Yoco, which says more than 250,000 businesses use its machines. In banking language, this side is called the acquirer: it signs up the shop.
+
+Stop two is the card network, the name printed on Nomsa's card: Visa or Mastercard. The network doesn't hold anyone's money. It's the road system. It knows which bank issued every card and carries the message there.
+
+Stop three is Nomsa's own bank, the issuer. This is where the real decision happens. Is the card real? Is it blocked? Is there R200 in the account? Does this look like something Nomsa would normally buy?
+
+The South African Reserve Bank calls this a four-party card scheme. Nomsa's bank deals with Nomsa. Sipho's side deals with Sipho. The network connects them.
+
+And stop four? The answer travels all the way back. Approved. The machine beeps, and Sipho hands over the bag.
+
+But here's what surprises most people. No money has moved yet. Nomsa's bank has only made a promise and set her R200 aside. Sipho hasn't been paid. So when does the money actually move, and who takes a cut on the way?

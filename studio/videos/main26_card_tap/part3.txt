@@ -1,0 +1,21 @@
+Now the second half: speed.
+
+Over the next day or so, the banks settle up. Nomsa's R200 really leaves her account. Sipho's machine company collects it, takes its fee and pays him. On Yoco's Core plan, a standard payout lands within one to two business days.
+
+Look at the timing. Nomsa's money was gone from her available balance in seconds. Sipho waits a day or two for his.
+
+Now imagine Sipho's finger slipped, and he typed R450 instead of R45. Under R500, so no PIN. Nomsa taps without looking. Approved, in seconds.
+
+Getting that R405 back is a different story. The easy way is a refund from Sipho, if he agrees. If he won't, Nomsa can dispute it with her bank. The Reserve Bank's word for that is a chargeback: her bank refunds her when she and the shop can't agree. But it's paperwork, questions and waiting.
+
+Money leaves in seconds. It comes back slowly. That's the whole lesson in one picture.
+
+So is tapping dangerous? Here's the twist.
+
+The South African Banking Risk Information Centre, SABRIC, says card fraud losses rose 18 percent in 2025, to R1.7 billion. But it points to card-not-present fraud as one of the biggest problems. That's when criminals use your card numbers online, without the card.
+
+In other words, thieves mostly aren't tapping your card in a queue. They're tricking people into giving away the numbers: the long number, the three digits on the back, and the one-time PIN your bank sends you.
+
+And if you tap twice by accident? Visa says you won't be billed twice.
+
+So the tap itself is well protected. The weak point is usually us: not looking at the screen, not checking the message, and giving the numbers to the wrong person.

@@ -1,0 +1,17 @@
+Let's follow the money, not the message.
+
+Sipho pays for every card payment. It's called the merchant service fee, and for a small shop it's a percentage of every sale. On Yoco's Core plan it's 2.30 percent on a local debit card, plus VAT. On Nomsa's R200, that's R4.60, or R5.29 with VAT. Sipho keeps R194.71.
+
+Now split that R4.60 open.
+
+Part of it goes to Nomsa's bank. It's called interchange, and in South Africa the Reserve Bank sets it. On a debit card tapped in a shop, it's 0.44 percent. That's 88 cents of Nomsa's R200 going to her own bank, for issuing her card and carrying the risk.
+
+If Nomsa had tapped a credit card, interchange is 1.48 percent. That's R2.96, more than half of Sipho's fee.
+
+The rest, R3.72 on a debit card, pays Yoco and the partners it works with, including the card network.
+
+Eighty-eight cents sounds like nothing. But Sipho takes about R20,000 a month on cards. At that rate he pays R460 a month, R529 with VAT. That's more than R6,300 a year, just to say yes to cards.
+
+And Nomsa? Her bank charges her nothing to tap. But nothing about this is free. Card fees are one of Sipho's costs, like rent and electricity, and shops pay their costs from what they charge. And Nomsa pays her bank a monthly fee for the account behind the card.
+
+So that's the first half of the lesson. A tap is free for you, but someone always pays for it.

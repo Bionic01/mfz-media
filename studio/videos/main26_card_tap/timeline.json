@@ -1,0 +1,33 @@
+{
+ "duration": 509.33,
+ "chapters": [
+  {
+   "key": "cold_open",
+   "start": 0.4
+  },
+  {
+   "key": "ch1_card",
+   "start": 53.68
+  },
+  {
+   "key": "ch2_journey",
+   "start": 113.88
+  },
+  {
+   "key": "ch3_fees",
+   "start": 195.281
+  },
+  {
+   "key": "ch4_settle",
+   "start": 299.203
+  },
+  {
+   "key": "ch5_fraud",
+   "start": 364.723
+  },
+  {
+   "key": "ch6_you",
+   "start": 413.679
+  }
+ ]
+}

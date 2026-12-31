@@ -1168,6 +1168,108 @@ function wallCal(L, { x = 960, y = 540, s = 1, month = 'FEBRUARY', day = '26', w
   g.circle(0); return g;
 }
 
+// ---------------- added 31 Dec 2026 (main26 card tap): card-payment props ----------------
+/** a generic handheld card machine (no brand): screen with an amount, a contactless mark, keypad, printer slot.
+ *  screen(state, amount): state 'amount' | 'tap' | 'wait' | 'ok' | 'pin' | 'no'; waves(q) pulses the contactless arcs (0..1 loop phase or -1 off);
+ *  tick(t) blinks the status light. col = body colour. */
+function cardMachine(L, { x = 960, y = 540, s = 1, col = '#23284a', amount = 'R200', state = 'amount', w = 330, h = 560, parent = null } = {}) {
+  const defs = L.defs; const g = parent ? sv('g', {}, parent) : grp(L, x, y, s); if (parent) T(g, x, y, 0, s);
+  groundShadow(g, defs, 0, h / 2 + 24, w * .55, 26, .3);
+  sv('rect', { x: -w * .32, y: -h / 2 - 34, width: w * .64, height: 50, rx: 14, fill: dk(col, .2) }, g);
+  const paper = sv('rect', { x: -w * .26, y: -h / 2 - 34, width: w * .52, height: 0, rx: 6, fill: '#f4f2ea' }, g);
+  sv('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx: 56, fill: fill(defs, col) }, g);
+  sv('rect', { x: -w / 2 + 10, y: -h / 2 + 8, width: w - 20, height: 14, rx: 7, fill: lit(col, .35), opacity: .5 }, g);
+  const sw = w - 56, sh = h * .4, sx = -sw / 2, sy = -h / 2 + 40;
+  const scr = sv('rect', { x: sx, y: sy, width: sw, height: sh, rx: 22, fill: '#eaf6ff' }, g);
+  const top = txt(g, '', { x: 0, y: sy + 58, 'font-size': 32, fill: '#4a5478', 'letter-spacing': 2 });
+  const mid = txt(g, '', { x: 0, y: sy + sh * .62, 'font-size': 84, fill: '#141a38' });
+  const icon = sv('g', { transform: `translate(0,${sy + sh * .6})` }, g);
+  const tick = sv('path', { d: 'M-46,0 L-12,34 L52,-34', stroke: '#1fbf6a', 'stroke-width': 18, fill: 'none', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, icon);
+  const cross = sv('path', { d: 'M-36,-36 L36,36 M36,-36 L-36,36', stroke: '#ff3d5a', 'stroke-width': 18, fill: 'none', 'stroke-linecap': 'round' }, icon);
+  const ok = sv('circle', { cx: 0, cy: 0, r: 70, fill: '#d6ffe8' }, icon); icon.insertBefore(ok, tick);
+  // contactless arcs on the screen bottom
+  const arcs = sv('g', { transform: `translate(0,${sy + sh - 44})` }, g); const ar = [0, 1, 2, 3].map(i => sv('path', { d: `M${-8 + i * 14},${-12 - i * 6} A${14 + i * 12},${14 + i * 12} 0 0,1 ${-8 + i * 14},${12 + i * 6}`, stroke: '#2a6ad8', 'stroke-width': 6, fill: 'none', 'stroke-linecap': 'round' }, arcs));
+  arcs.setAttribute('transform', `translate(-20,${sy + sh - 40})`);
+  // keypad
+  const kp = sv('g', {}, g); const ky0 = sy + sh + 40, kw = (sw - 40) / 3, khh = 52;
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 3; c++) { const kx = sx + c * (kw + 20), ky = ky0 + r * (khh + 16); const kc = r === 3 ? ['#ff5a6a', '#ffd84a', '#3fe68a'][c] : lit(col, .22);
+    sv('rect', { x: kx, y: ky, width: kw, height: khh, rx: 16, fill: kc }, kp); if (r < 3) txt(kp, String(r * 3 + c + 1), { x: kx + kw / 2, y: ky + 38, 'font-size': 30, fill: '#ffffff', opacity: .8 }); }
+  const led = sv('circle', { cx: w / 2 - 40, cy: -h / 2 + 24, r: 8, fill: '#3fe68a' }, g);
+  let st = state, amt = amount;
+  g.screen = (state2, amount2) => { st = state2 || st; if (amount2 !== undefined) amt = amount2;
+    const show = (e, v) => e.setAttribute('opacity', v ? 1 : 0);
+    top.textContent = { amount: 'AMOUNT', tap: 'TAP CARD', wait: 'CHECKING…', ok: 'APPROVED', pin: 'ENTER PIN', no: 'DECLINED' }[st] || '';
+    top.setAttribute('fill', st === 'ok' ? '#1fbf6a' : st === 'no' ? '#ff3d5a' : '#4a5478');
+    mid.textContent = st === 'pin' ? '• • • •' : (st === 'ok' || st === 'no') ? '' : amt; show(mid, st !== 'ok' && st !== 'no');
+    show(icon, st === 'ok' || st === 'no'); show(tick, st === 'ok'); show(ok, st === 'ok'); show(cross, st === 'no'); show(arcs, st === 'tap' || st === 'amount');
+    scr.setAttribute('fill', st === 'ok' ? '#e6fff0' : st === 'no' ? '#ffe8ec' : '#eaf6ff'); };
+  g.waves = q => ar.forEach((a, i) => a.setAttribute('opacity', q < 0 ? .5 : (.25 + .75 * clamp(1 - Math.abs(((q * 4) % 4) - i) / 1.2)).toFixed(2)));
+  g.print = q => paper.setAttribute('height', (q * 140).toFixed(1)) || paper.setAttribute('y', (-h / 2 - 34 - q * 120).toFixed(1));
+  g.tick = t => { led.setAttribute('opacity', (Math.sin(t * 5) > 0 ? 1 : .35).toFixed(2)); };
+  g.screen(st, amt); g.waves(-1); return g;
+}
+/** a big stopwatch: set(sec) moves the hand (one turn = 60 s by default, `turn`), freeze(q) frosts the glass and shows "FROZEN" ticks; tick(t) wobbles the crown */
+function stopwatch(L, { x = 960, y = 540, s = 1, col = '#ff8f3a', r = 220, turn = 60, label = '' } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); groundShadow(g, defs, 0, r + 40, r * .9, 30, .3);
+  const crown = sv('g', {}, g); sv('rect', { x: -34, y: -r - 70, width: 68, height: 44, rx: 12, fill: fill(defs, dk(col, .1)) }, crown); sv('rect', { x: -14, y: -r - 30, width: 28, height: 34, fill: dk(col, .25) }, crown);
+  sv('circle', { r: r + 26, fill: ballFill(defs, col) }, g); sv('circle', { r, fill: '#f6f8ff' }, g);
+  for (let i = 0; i < 60; i++) { const a = i / 60 * Math.PI * 2, big = i % 5 === 0; sv('line', { x1: Math.sin(a) * (r - 14), y1: -Math.cos(a) * (r - 14), x2: Math.sin(a) * (r - (big ? 44 : 26)), y2: -Math.cos(a) * (r - (big ? 44 : 26)), stroke: big ? '#1b1533' : '#9a96b8', 'stroke-width': big ? 8 : 4, 'stroke-linecap': 'round' }, g); }
+  const lab = txt(g, label, { x: 0, y: r * .45, 'font-size': 52, fill: '#1b1533' });
+  const hand = sv('g', {}, g); sv('path', { d: `M-8,30 L-4,${-r + 40} L4,${-r + 40} L8,30Z`, fill: '#ff3d5a' }, hand); sv('circle', { r: 18, fill: '#1b1533' }, g);
+  const frost = sv('g', { opacity: 0 }, g); sv('circle', { r, fill: '#bfe6ff', opacity: .45 }, frost);
+  for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2; sv('path', { d: `M0,0 L${(Math.cos(a) * r * .9).toFixed(1)},${(Math.sin(a) * r * .9).toFixed(1)}`, stroke: '#ffffff', 'stroke-width': 6, opacity: .7, 'stroke-linecap': 'round' }, frost); }
+  g.set = sec => hand.setAttribute('transform', `rotate(${(sec / turn * 360).toFixed(2)})`);
+  g.freeze = q => frost.setAttribute('opacity', clamp(q).toFixed(2));
+  g.label = t => { lab.textContent = t; };
+  g.tick = t => crown.setAttribute('transform', `translate(0,${(Math.sin(t * 3) * 2).toFixed(1)})`);
+  g.set(0); return g;
+}
+/** the card's chip up close: gold contact pads, an antenna coil looping round it and radio rings; code(t) flickers a one-time code under it; tick(t) pulses */
+function chipZoom(L, { x = 960, y = 540, s = 1, w = 420, h = 320, coil = '#47e3ff', codeLabel = true } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s);
+  const rings = [0, 1, 2].map(i => sv('ellipse', { cx: 0, cy: 0, rx: w * .7, ry: h * .7, fill: 'none', stroke: coil, 'stroke-width': 8, opacity: 0 }, g));
+  for (let i = 0; i < 4; i++) sv('rect', { x: -w / 2 - 70 - i * 26, y: -h / 2 - 60 - i * 26, width: w + 140 + i * 52, height: h + 120 + i * 52, rx: 40 + i * 14, fill: 'none', stroke: coil, 'stroke-width': 7, opacity: .85 - i * .15 }, g);
+  sv('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx: 44, fill: fill(defs, '#f7c948', { k: .3 }) }, g);
+  const pads = [[-1, -1], [1, -1], [-1, 0], [1, 0], [-1, 1], [1, 1]];
+  pads.forEach(([px, py]) => sv('rect', { x: px < 0 ? -w / 2 + 26 : 30, y: py * (h * .3) - h * .12, width: w / 2 - 56, height: h * .24, rx: 16, fill: fill(defs, '#ffe08a', { k: .25 }) }, g));
+  sv('rect', { x: -44, y: -h / 2 + 26, width: 88, height: h - 52, rx: 20, fill: fill(defs, '#e0a92a') }, g);
+  const code = txt(g, '', { x: 0, y: h / 2 + 150, 'font-size': 64, fill: '#ffffff', 'letter-spacing': 10 });
+  let seed = 7; const HEX = '0123456789ABCDEF';
+  g.code = (t, on = true) => { if (!codeLabel || !on) { code.textContent = ''; return; } const k = Math.floor(t * 6); let str = ''; for (let i = 0; i < 8; i++) str += HEX[Math.floor(Math.abs(Math.sin((k + 1) * (i + 3) * 12.9898 + seed)) * 16) % 16]; code.textContent = str; };
+  g.tick = t => rings.forEach((r, i) => { const q = ((t * .7 + i / 3) % 1); r.setAttribute('rx', (w * (.7 + q * .9)).toFixed(1)); r.setAttribute('ry', (h * (.7 + q * .9)).toFixed(1)); r.setAttribute('opacity', ((1 - q) * .6).toFixed(2)); });
+  return g;
+}
+/** a coin cut into slices that fly apart: parts [{v, label, col}] (values in any unit, the slices are proportional); split(q) 0..1 opens it; labels sit outside each slice */
+function feeSplit(L, { x = 960, y = 540, s = 1, r = 230, parts = [], center = '', gap = 70 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const tot = parts.reduce((a, p) => a + p.v, 0); let a0 = -Math.PI / 2;
+  const sl = parts.map(p => { const a1 = a0 + p.v / tot * Math.PI * 2, am = (a0 + a1) / 2; const e = sv('g', {}, g); const big = a1 - a0 > Math.PI ? 1 : 0;
+    const d = a1 - a0 >= Math.PI * 2 - 1e-6 ? `M0,${-r} A${r},${r} 0 1,1 -0.01,${-r}Z` : `M0,0 L${(Math.cos(a0) * r).toFixed(1)},${(Math.sin(a0) * r).toFixed(1)} A${r},${r} 0 ${big},1 ${(Math.cos(a1) * r).toFixed(1)},${(Math.sin(a1) * r).toFixed(1)}Z`;
+    sv('path', { d, fill: ballFill(defs, p.col) }, e); sv('path', { d, fill: 'none', stroke: '#ffffff', 'stroke-width': 4, opacity: .5 }, e);
+    const lb = txt(e, p.label, { x: Math.cos(am) * (r + 120), y: Math.sin(am) * (r + 120) + 16, 'font-size': 46, fill: '#ffffff' });
+    const o = { e, am, lb }; a0 = a1; return o; });
+  const c = txt(g, center, { x: 0, y: 30, 'font-size': 96, fill: '#2a1a05' });
+  g.split = q => { const k = E.outB(clamp(q)); sl.forEach(o => { o.e.setAttribute('transform', `translate(${(Math.cos(o.am) * gap * k).toFixed(1)},${(Math.sin(o.am) * gap * k).toFixed(1)})`); o.lb.setAttribute('opacity', clamp(q * 2 - .6).toFixed(2)); }); c.setAttribute('opacity', (1 - clamp(q * 2)).toFixed(2)); };
+  g.split(0); return g;
+}
+/** the payment route: stations in a row joined by a road; a glowing packet travels out (go(q), q 0..1 = first to last station) and back (q 1..2);
+ *  stations [{label, col}]; lit(i) rings station i; the packet's text via pkt(text, col). tick(t) runs dashes along the road. */
+function route(L, { x = 960, y = 600, s = 1, W = 1500, stations = [], r = 92 } = {}) {
+  const defs = L.defs; const g = grp(L, x, y, s); const n = stations.length; const xs = stations.map((_, i) => -W / 2 + i * W / (n - 1));
+  sv('rect', { x: -W / 2, y: -16, width: W, height: 32, rx: 16, fill: '#ffffff', opacity: .18 }, g);
+  const dash = sv('line', { x1: -W / 2, y1: 0, x2: W / 2, y2: 0, stroke: '#ffffff', 'stroke-width': 6, 'stroke-dasharray': '18 26', opacity: .6 }, g);
+  const st = stations.map((o, i) => { const e = sv('g', { transform: `translate(${xs[i]},0)` }, g);
+    const ring = sv('circle', { r: r + 18, fill: 'none', stroke: '#ffd84a', 'stroke-width': 10, opacity: 0 }, e);
+    sv('circle', { r, fill: ballFill(defs, o.col || '#5a6ad8') }, e); if (o.icon) txt(e, o.icon, { x: 0, y: 26, 'font-size': 76, fill: '#ffffff' });
+    txt(e, o.label, { x: 0, y: r + 70, 'font-size': 38, fill: '#ffffff', 'letter-spacing': 2 }); return { e, ring }; });
+  const pk = sv('g', {}, g); sv('circle', { r: 60, fill: orbFill(defs, '#ffd84a', .8) }, pk); sv('rect', { x: -46, y: -30, width: 92, height: 60, rx: 14, fill: fill(defs, '#ffd84a') }, pk);
+  const pt = txt(pk, '', { x: 0, y: 12, 'font-size': 30, fill: '#2a1a05' });
+  g.go = q => { const qq = q <= 1 ? q : 2 - q; const k = E.ioC(clamp(qq)); const xx = lerp(xs[0], xs[n - 1], k); pk.setAttribute('transform', `translate(${xx.toFixed(1)},${(-r - 70 - Math.abs(Math.sin(k * Math.PI * (n - 1))) * 40).toFixed(1)})`); pk.setAttribute('opacity', q < 0 ? 0 : 1); };
+  g.pkt = (text, col) => { pt.textContent = text; if (col) pk.children[1].setAttribute('fill', col); };
+  g.lit = i => st.forEach((o, j) => o.ring.setAttribute('opacity', j === i ? 1 : 0));
+  g.tick = t => dash.setAttribute('stroke-dashoffset', (-t * 60).toFixed(1));
+  g.xs = xs; g.go(-1); return g;
+}
+
 C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longShadow, groundShadow, set, grp, pop, figure, POSES, SK, phone, tower, shop, coin, note, doc, node, link, chart, jar, house, hall, lens, warn, shareCard, globe, big, tag, stamp, receipt, photo, disclaimer,
   logo, bankFront, vault, shield, chair, gavel, sheet, ice, rope, gauge, report, card,
   tee, priceTag, rack, truck, ship, till, shelf,
@@ -1179,5 +1281,6 @@ C.L5 = { PAL, ACC, accent, mix, lit, dk, fill, orbFill, ballFill, T, txt, longSh
   parcel, van, pump, doorstep, progress,
   hospital, bed, envelope, umbrella, gapBars, bridge, stetho,
   loaf, tin, wheat, mill, oven, priceStack, rateBars,
-  camera, taxStairs, wallCal };
+  camera, taxStairs, wallCal,
+  cardMachine, stopwatch, chipZoom, feeSplit, route };
 })();
