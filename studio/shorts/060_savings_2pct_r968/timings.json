@@ -1,0 +1,90 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 1 Jan 2027, atempo 1.04",
+ "duration": 57.62,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 3.381,
+   "n": 8,
+   "text": "Saving at 2%? Your money is shrinking."
+  },
+  {
+   "key": "prices",
+   "start": 3.612,
+   "end": 7.727,
+   "n": 11,
+   "text": "Stats SA says prices rose 5.4% in a year."
+  },
+  {
+   "key": "save",
+   "start": 7.996,
+   "end": 11.381,
+   "n": 11,
+   "text": "Put R1,000 in a Capitec savings account at 2%."
+  },
+  {
+   "key": "later",
+   "start": 11.765,
+   "end": 14.919,
+   "n": 8,
+   "text": "A year later, you have about R1,020."
+  },
+  {
+   "key": "buys",
+   "start": 14.996,
+   "end": 20.842,
+   "n": 16,
+   "text": "But if prices keep rising at that pace, it only buys what R968 buys today."
+  },
+  {
+   "key": "lost",
+   "start": 21.073,
+   "end": 24.688,
+   "n": 10,
+   "text": "You earned R20 and still lost about 3%."
+  },
+  {
+   "key": "same",
+   "start": 24.996,
+   "end": 31.419,
+   "n": 15,
+   "text": "Now the same R1,000, same bank, in a 32-day notice account at 6.45%."
+  },
+  {
+   "key": "notice",
+   "start": 31.612,
+   "end": 38.804,
+   "n": 16,
+   "text": "A year later: about R1,066. That buys about R1,012 of today's shopping. You're ahead."
+  },
+  {
+   "key": "diff",
+   "start": 38.996,
+   "end": 42.381,
+   "n": 11,
+   "text": "The only difference? 32 days' notice before you take it out."
+  },
+  {
+   "key": "rule",
+   "start": 42.765,
+   "end": 49.073,
+   "n": 15,
+   "text": "So check one number: your interest rate minus inflation. Below zero? Your savings are shrinking."
+  },
+  {
+   "key": "guide",
+   "start": 49.535,
+   "end": 55.073,
+   "n": 15,
+   "text": "Our full story on why bread costs R19.69 shows where inflation comes from."
+  },
+  {
+   "key": "loop",
+   "start": 55.15,
+   "end": 57.073,
+   "n": 5,
+   "text": "So: saving at 2%?"
+  }
+ ]
+}

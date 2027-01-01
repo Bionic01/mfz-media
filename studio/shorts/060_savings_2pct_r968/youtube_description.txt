@@ -1,0 +1,21 @@
+TITLE: Same R1,000 saved: R968 or R1,012 a year later #Savings
+
+Put R1,000 in a savings account at 2% and a year later you have about R1,020. But Stats SA says prices rose 5.4% in the year to November 2026. If prices keep rising at that pace, your R1,020 only buys what about R968 buys today: you earned R20 and still lost about 3% of your buying power. The same R1,000 at the same bank, in a 32-day notice account at 6.45%, grows to about R1,066, which buys about R1,012 of today's shopping: you're ahead. The only difference is that you give 32 days' notice before you take the money out, so it's not the place for money you may need tomorrow. The one number to check: your interest rate minus inflation. Below zero? Your savings are shrinking.
+
+About the numbers (an illustration): Capitec rates for R0 to R24,999, effective 3 July 2026: Access anytime savings plan 2.00%, 32-day notice 6.45%, both nominal, compounded monthly. R1,000 x (1 + 0.02/12)^12 = R1,020.18; / 1.054 = R967.92. R1,000 x (1 + 0.0645/12)^12 = R1,066.44; / 1.054 = R1,011.80. Rates change and differ by bank and balance: check yours.
+
+Full story: "Inflation in South Africa: Why Bread Went From R2.95 to R19.69" on the Money From Zero channel (where inflation comes from, how Stats SA measures it, and the real interest rate).
+
+Sources
+- Stats SA, Consumer Price Index November 2026 (P0141): https://www.statssa.gov.za/publications/P0141/P0141November2026.pdf
+- Capitec, Save fees and rates (effective 3 July 2026): https://www.capitecbank.co.za/personal/save/save-fees-and-rates/
+
+Logos belong to their owners and are shown only to identify the companies discussed. Not sponsored or endorsed by them.
+
+What rate does your savings account pay? Is it above 5.4%? Tell me in the comments.
+
+New Shorts every day. Full step-by-step guides every week. Subscribe to learn money from zero.
+
+General information and education only, not financial advice.
+
+#Savings #Inflation #InterestRates
