@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Barlow ExtraBold,96,&H00DFEEF4,&H00DFEEF4,&H00141212,&H96000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,400,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:02.23,Cap,,0,0,0,,{\fad(40,0)}You tap {\c&H33BEF7&}R200.{\c&HDFEEF4&}
+Dialogue: 0,0:00:02.23,0:00:03.03,Cap,,0,0,0,,{\fad(40,0)}The shop gets
+Dialogue: 0,0:00:03.03,0:00:05.83,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R194.71.{\c&HDFEEF4&}
+Dialogue: 0,0:00:05.83,0:00:06.87,Cap,,0,0,0,,{\fad(40,0)}The tap is free
+Dialogue: 0,0:00:06.87,0:00:07.63,Cap,,0,0,0,,{\fad(40,0)}for you.
+Dialogue: 0,0:00:07.63,0:00:08.63,Cap,,0,0,0,,{\fad(40,0)}For the shop, it
+Dialogue: 0,0:00:08.63,0:00:09.48,Cap,,0,0,0,,{\fad(40,0)}isn't.
+Dialogue: 0,0:00:09.51,0:00:10.55,Cap,,0,0,0,,{\fad(40,0)}On Yoco's Core
+Dialogue: 0,0:00:10.55,0:00:11.51,Cap,,0,0,0,,{\fad(40,0)}plan, a small
+Dialogue: 0,0:00:11.51,0:00:13.43,Cap,,0,0,0,,{\fad(40,0)}shop pays {\c&H33BEF7&}2.3%{\c&HDFEEF4&}
+Dialogue: 0,0:00:13.43,0:00:14.31,Cap,,0,0,0,,{\fad(40,0)}on a local debit
+Dialogue: 0,0:00:14.31,0:00:15.03,Cap,,0,0,0,,{\fad(40,0)}card.
+Dialogue: 0,0:00:15.03,0:00:16.63,Cap,,0,0,0,,{\fad(40,0)}On {\c&H33BEF7&}R200,{\c&HDFEEF4&} that's
+Dialogue: 0,0:00:16.63,0:00:18.15,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R4.60.{\c&HDFEEF4&}
+Dialogue: 0,0:00:18.15,0:00:19.07,Cap,,0,0,0,,{\fad(40,0)}Add VAT:
+Dialogue: 0,0:00:19.07,0:00:20.79,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R5.29.{\c&HDFEEF4&}
+Dialogue: 0,0:00:20.79,0:00:22.39,Cap,,0,0,0,,{\fad(40,0)}Of the {\c&H33BEF7&}R4.60,{\c&HDFEEF4&}
+Dialogue: 0,0:00:22.39,0:00:23.91,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}88c{\c&HDFEEF4&} goes to your
+Dialogue: 0,0:00:23.91,0:00:24.79,Cap,,0,0,0,,{\fad(40,0)}own bank.
+Dialogue: 0,0:00:24.79,0:00:25.19,Cap,,0,0,0,,{\fad(40,0)}That's the
+Dialogue: 0,0:00:25.19,0:00:25.95,Cap,,0,0,0,,{\fad(40,0)}Reserve Bank's
+Dialogue: 0,0:00:25.95,0:00:26.55,Cap,,0,0,0,,{\fad(40,0)}rate for debit
+Dialogue: 0,0:00:26.55,0:00:27.27,Cap,,0,0,0,,{\fad(40,0)}cards:
+Dialogue: 0,0:00:27.27,0:00:29.35,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}0.44%.{\c&HDFEEF4&}
+Dialogue: 0,0:00:29.35,0:00:30.19,Cap,,0,0,0,,{\fad(40,0)}The rest pays
+Dialogue: 0,0:00:30.19,0:00:30.95,Cap,,0,0,0,,{\fad(40,0)}the card machine
+Dialogue: 0,0:00:30.95,0:00:31.75,Cap,,0,0,0,,{\fad(40,0)}company and its
+Dialogue: 0,0:00:31.75,0:00:32.71,Cap,,0,0,0,,{\fad(40,0)}partners, like
+Dialogue: 0,0:00:32.71,0:00:33.27,Cap,,0,0,0,,{\fad(40,0)}Visa or
+Dialogue: 0,0:00:33.27,0:00:34.39,Cap,,0,0,0,,{\fad(40,0)}Mastercard.
+Dialogue: 0,0:00:34.39,0:00:35.27,Cap,,0,0,0,,{\fad(40,0)}A shop taking
+Dialogue: 0,0:00:35.27,0:00:36.63,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R20 000{\c&HDFEEF4&} a month
+Dialogue: 0,0:00:36.63,0:00:37.71,Cap,,0,0,0,,{\fad(40,0)}on cards pays
+Dialogue: 0,0:00:37.71,0:00:39.59,Cap,,0,0,0,,{\fad(40,0)}about {\c&H33BEF7&}R529{\c&HDFEEF4&} a
+Dialogue: 0,0:00:39.59,0:00:40.31,Cap,,0,0,0,,{\fad(40,0)}month.
+Dialogue: 0,0:00:40.31,0:00:40.95,Cap,,0,0,0,,{\fad(40,0)}That's over
+Dialogue: 0,0:00:40.95,0:00:43.48,Cap,,0,0,0,,{\fad(40,0)}{\c&H33BEF7&}R6 300{\c&HDFEEF4&} a year.
+Dialogue: 0,0:00:43.51,0:00:44.15,Cap,,0,0,0,,{\fad(40,0)}Other machines
+Dialogue: 0,0:00:44.15,0:00:45.19,Cap,,0,0,0,,{\fad(40,0)}and plans charge
+Dialogue: 0,0:00:45.19,0:00:46.15,Cap,,0,0,0,,{\fad(40,0)}different rates.
+Dialogue: 0,0:00:46.15,0:00:46.55,Cap,,0,0,0,,{\fad(40,0)}But for the
+Dialogue: 0,0:00:46.55,0:00:48.07,Cap,,0,0,0,,{\fad(40,0)}shop, no tap is
+Dialogue: 0,0:00:48.07,0:00:48.84,Cap,,0,0,0,,{\fad(40,0)}free.
+Dialogue: 0,0:00:48.87,0:00:49.83,Cap,,0,0,0,,{\fad(40,0)}Our full story
+Dialogue: 0,0:00:49.83,0:00:51.35,Cap,,0,0,0,,{\fad(40,0)}follows one tap,
+Dialogue: 0,0:00:51.35,0:00:52.63,Cap,,0,0,0,,{\fad(40,0)}stop by stop, in
+Dialogue: 0,0:00:52.63,0:00:53.95,Cap,,0,0,0,,{\fad(40,0)}slow motion.
+Dialogue: 0,0:00:53.95,0:00:54.95,Cap,,0,0,0,,{\fad(40,0)}So, next time
+Dialogue: 0,0:00:54.95,0:00:57.08,Cap,,0,0,0,,{\fad(40,0)}you tap {\c&H33BEF7&}R200...{\c&HDFEEF4&}

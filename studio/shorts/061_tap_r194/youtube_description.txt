@@ -1,0 +1,22 @@
+TITLE: You tap R200. The shop gets R194.71 #TapToPay
+
+Tapping your card costs you nothing, but it isn't free for the shop. On Yoco's Core plan, a small shop pays 2.3% on a local debit card. On a R200 tap that's R4.60, or R5.29 with VAT, so the shop gets R194.71. Of the R4.60, 88c goes to your own bank: that's the Reserve Bank's interchange rate for debit cards, 0.44%. The rest pays the card-machine company and its partners, including the card network (Visa or Mastercard). A shop that takes R20,000 a month on cards pays about R529 a month in fees, over R6,300 a year. Other card machines and plans charge different rates, but for the shop no tap is free.
+
+About the numbers (an illustration; read 2 Jan 2027): Yoco Core plan, in-person local debit cards, up to R50,000 of card sales a month: 2.30%, excluding VAT. R200 x 2.30% = R4.60; + 15% VAT = R5.29; R200 - R5.29 = R194.71. SARB debit card-present interchange 0.44% of R200 = R0.88; R4.60 - R0.88 = R3.72. R20,000 x 2.30% = R460 + VAT = R529 a month; x 12 = R6,348 a year.
+
+Full story: "Tap to Pay: Your R200 Takes Seconds, the Shop Pays R5.29" on the Money From Zero channel (one tap followed stop by stop in slow motion: the chip, the R500 PIN line, the four stops, when the money really moves, card fraud and four habits for every tap).
+
+Sources
+- Yoco, fees (Core plan rates): https://yoco.com/za/fees
+- SARB, Implemented interchange rates, last updated 5 Feb 2026: https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/interchange/ATM%20and%20Card%20Interchange%20rates%20as%20at%2005%20February%202026.pdf
+- Absa, contactless payments (no fee to tap): https://www.absa.co.za/self-service/tools-to-do-your-banking/contactless-payments/
+
+Logos belong to their owners and are shown only to identify the companies discussed. Not sponsored or endorsed by them.
+
+Does your corner shop take cards? Do you tap or pay cash? Tell me in the comments.
+
+New Shorts every day. Full step-by-step guides every week. Subscribe to learn money from zero.
+
+General information and education only, not financial advice.
+
+#TapToPay #CardFees #MoneyFromZero

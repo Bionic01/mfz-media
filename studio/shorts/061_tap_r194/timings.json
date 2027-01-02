@@ -1,0 +1,90 @@
+{
+ "voice": "Sizwe (ElevenLabs eleven_v4, qp5KnBkVXn1iOyKYgIDA) single take, 2 Jan 2027, no atempo",
+ "duration": 57.18,
+ "lines": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 5.75,
+   "n": 10,
+   "text": "You tap R200. The shop gets R194.71."
+  },
+  {
+   "key": "free",
+   "start": 5.83,
+   "end": 9.03,
+   "n": 11,
+   "text": "The tap is free for you. For the shop, it isn't."
+  },
+  {
+   "key": "yoco",
+   "start": 9.51,
+   "end": 14.83,
+   "n": 15,
+   "text": "On Yoco's Core plan, a small shop pays 2.3% on a local debit card."
+  },
+  {
+   "key": "fee",
+   "start": 15.03,
+   "end": 20.71,
+   "n": 12,
+   "text": "On R200, that's R4.60. Add VAT: R5.29."
+  },
+  {
+   "key": "bank",
+   "start": 20.79,
+   "end": 24.63,
+   "n": 12,
+   "text": "Of the R4.60, 88 cents goes to your own bank."
+  },
+  {
+   "key": "sarb",
+   "start": 24.79,
+   "end": 29.11,
+   "n": 10,
+   "text": "That's the Reserve Bank's rate for debit cards: 0.44%."
+  },
+  {
+   "key": "rest",
+   "start": 29.35,
+   "end": 33.99,
+   "n": 14,
+   "text": "The rest pays the card machine company and its partners, like Visa or Mastercard."
+  },
+  {
+   "key": "month",
+   "start": 34.39,
+   "end": 39.99,
+   "n": 15,
+   "text": "A shop taking R20,000 a month on cards pays about R529 a month."
+  },
+  {
+   "key": "year",
+   "start": 40.31,
+   "end": 43.03,
+   "n": 6,
+   "text": "That's over R6,300 a year."
+  },
+  {
+   "key": "other",
+   "start": 43.51,
+   "end": 48.39,
+   "n": 15,
+   "text": "Other machines and plans charge different rates. But for the shop, no tap is free."
+  },
+  {
+   "key": "guide",
+   "start": 48.87,
+   "end": 53.83,
+   "n": 12,
+   "text": "Our full story follows one tap, stop by stop, in slow motion."
+  },
+  {
+   "key": "loop",
+   "start": 53.95,
+   "end": 56.63,
+   "n": 7,
+   "text": "So, next time you tap R200..."
+  }
+ ]
+}
